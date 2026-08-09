@@ -51,6 +51,17 @@ linear distances for both events: absolute errors were **0.0173463 σ vs 0.30649
 an artifact-audited, target-unseen result for exactly two fixed events — not a population-accuracy,
 generalization, detector-calibration, or discovery claim.
 
+The prespecified fixed-16 extension (§5r) then retained eight independent-file candidates per channel,
+with no replacement after an NA. Stage P produced 15 quadratic predictions and one NA; Stage T produced
+14 exact-ray targets and two NAs; because one event was NA in both stages, the mechanically fixed
+`PREDICTED ∩ TARGETED` comparison contained **14 paired events** (4e 8, 4mu 6). Quadratic relative error
+was smaller than linear relative error for **14/14** paired events, with median
+`DeltaE = E_lin - E_quad = 0.0794076`; the observed quadratic relative errors ranged from **0.0404% to
+1.945%**, versus **0.868% to 15.832%** for the linear approximation. All 14 signed quadratic residuals
+were positive. This is strong fixed-cohort evidence that the quadratic correction improved the exact-ray
+approximation over the audited range, but it is not a population-wide bias, calibration, global-distance,
+or cross-dataset generalization result.
+
 ---
 
 ## 1. Research question
@@ -102,6 +113,7 @@ Two nested questions.
 | 30 | **Official JHUGenMELA interference audit (101)** | Full same-flavour ME and two forced-pairing different-flavour controls for all fixed 101 events; mismatch 42 vs match 59 comparison; no additional `cmsRun` | [`REPORT.md`](./mela-interference-101/REPORT.md), [`results_101.csv`](./mela-interference-101/results_101.csv), [`group_comparison.csv`](./mela-interference-101/group_comparison.csv) |
 | 31 | **Fixed-three-event local hybrid-covariance benchmark and 4mu completion test** | Separate 4e/4mu treatment in `(ln pT, eta, phi)` with available within-lepton covariance; one missing-electron event remains NA; the initially unaccepted 4mu SLSQP was completed only after a new 12D analytic Jacobian passed finite-difference checks | Local Codex artifacts `detector-aware-3event-benchmark` and `muon-182137-analytic-jacobian-completion-test` (not bundled in this README snapshot) |
 | 32 | **Prospective two-event quadratic exact-ray audit (Stages P/T/C)** | Fixed one independent-file 4e event and one independent-file 4mu event before target generation; Stage P saved quadratic predictions, Stage T independently generated exact ray targets, and Stage C compared sealed artifacts without scoring | Local Codex artifacts `prospective-two-event-quadratic-ray-audit-v3`, `prospective-two-event-quadratic-ray-audit-stage-t-v1`, and `prospective-two-event-quadratic-ray-audit-stage-c-v1` (not bundled in this README snapshot) |
+| 33 | **Fixed-16 prospective quadratic exact-ray extension (Stages P/T/C)** | Retained eight candidates per channel with no NA substitution; sealed prediction and target stages independently; mechanically compared `PREDICTED ∩ TARGETED`; 14 paired events, all 14 improved | Local Codex artifacts `fixed16-quadratic-ray-audit-stage-p-v2`, `fixed16-quadratic-ray-audit-stage-t-v2`, and `fixed16-quadratic-ray-audit-stage-c-v1` (not bundled in this README snapshot) |
 
 ---
 
@@ -118,6 +130,7 @@ Two nested questions.
 | Independent-file replication (§5l) | **different** AODSIM file, same H→ZZ MC dataset | first **1,000** raw events; 0 EventID overlap with the fixed 101 | 121 eligible → 62 4e (**248 electrons**) + 59 4mu |
 | JHUGenMELA interference audit (§5n) | stored reconstructed four-vectors from the same fixed 101 AODSIM events | exactly 101 same-flavour events; decay-only raw ME; no additional `cmsRun` | **42** mismatch + **59** match; 404 lepton rows |
 | Local hybrid-covariance benchmark (§5o) | saved selected-lepton kinematics and covariance content from the same fixed AODSIM sample | exactly 3 preselected EventIDs; no additional `cmsRun` | 2 × 4e + 1 × 4mu; one 4e accepted, one missing-error 4e NA, one 4mu completed adaptively |
+| Fixed-16 quadratic extension (§5r) | independent AODSIM file from the same H→ZZ MC dataset; frozen local hybrid covariance and fixed rays | eight smallest eligible `d_lin` events per channel after fixed exclusions; no replacement | 16 fixed: Stage P 15 predicted / 1 NA; Stage T 14 targeted / 2 NA; Stage C 14 paired / 2 NA |
 
 Fixed physics constants used throughout Stage 4: `mZ = 91.2 GeV`, score `S = ((mZ1−91.2)/10)²`,
 softmax `T = 1.0`, reco–gen `DeltaR < 0.1` ([`truth_summary.json`](./stage4_cms_open_data/truth_validation/outputs/fixed_1000/truth_summary.json)).
@@ -939,6 +952,65 @@ one event per channel, no population error rate, coverage, calibration, channel 
 generalization performance can be estimated. These remain fixed-ray, frozen local hybrid-covariance
 sensitivities, not global shortest detector-covariance distances or measured pairing-error probabilities.
 
+### 5r. Fixed-16 prospective quadratic exact-ray extension
+
+The extension was fixed before its exact targets were generated. It retained the **eight smallest
+eligible `d_lin` events per channel** after excluding the previously known target and the two pilot
+events. The fixed ranges were **7.1660–13.6458 σ for 4e** and **11.0305–20.0789 σ for 4mu**. All 16
+EventIDs and their order were retained throughout; an event-level NA was never removed, replaced, or
+used to redefine the denominator.
+
+The computation again used three sealed stages:
+
+1. **Stage P (prediction):** used **160/160 event-score evaluations** and **320/320 pairing-score
+   calls**. It produced 15 `PREDICTED` rows and one NA (`1:121:36059`, selected-pair mass-minus-MZ sign
+   changed from the origin). The two deterministic passes matched exactly, target semantic parsing was
+   zero, and wall time was 0.855 s.
+2. **Stage T (target):** used **1228/1632 event-score evaluations** and **2456/3264 pairing-score
+   calls**. It produced 14 `TARGETED` rows and two NAs (`1:122:36334` and `1:121:36059`, both active-pair
+   switches from the origin). The two 614-evaluation passes matched exactly, prediction semantic parsing
+   was zero, and wall time was 3.755 s.
+3. **Stage C (comparison):** mechanically formed the primary set
+   `Stage-P PREDICTED ∩ Stage-T TARGETED`, preserving all 16 formal rows. The overlap of the Stage-P and
+   Stage-T NA sets left **14 paired events** and **2 formal NA rows**. Stage C parsed each sealed JSON
+   once, performed the in-memory comparison twice with exact agreement, made zero score calls, and
+   completed in 0.128 s.
+
+The primary event-level quantities were fixed as
+
+```text
+E_lin  = abs(d_lin  - d_ray) / d_ray
+E_quad = abs(d_quad - d_ray) / d_ray
+DeltaE = E_lin - E_quad
+signed quadratic residual = (d_quad - d_ray) / d_ray
+```
+
+| Fixed-cohort result | Value |
+|---|---:|
+| Formal rows | 16 |
+| Primary paired denominator | 14 |
+| Paired channel counts | 4e 8; 4mu 6 |
+| `IMPROVED / TIED / WORSE` | **14 / 0 / 0** |
+| Median `DeltaE` | **0.0794076141** |
+| Linear relative-error range | **0.00868198–0.158321** (0.868%–15.832%) |
+| Quadratic relative-error range | **0.000403737–0.0194545** (0.0404%–1.945%) |
+| `DeltaE` range | **0.00544707–0.146539** |
+| Signed quadratic residual | **positive for 14/14 paired events** |
+
+The sealed prediction, target, and comparison JSON SHA-256 values are respectively
+`C70EBE2D8C8F091592CDE19F3CC00CE7D4C67174BE76A1BB31DF8952A658BD1E`,
+`827D97C0F90555BC7479B514A11C00A9A269BDCBAAD206EF054D4BEDE4289E98`, and
+`1B16667EB45549218F2F9CF1582CD3FC4D4F357DF6E9279252494FBCC46210CC`. The Stage-C artifact manifest
+contains 13 entries with zero mismatches and has SHA-256
+`4A568B2B2394EF2BE46D80B20F6C9A538F28A1AEC8C98EE927F8B6A60607A423`.
+
+This prospectively fixed cohort gives substantially stronger evidence than the two-event pilot that the
+quadratic correction improves the fixed-ray approximation in the selected near-distance independent-file
+range. It still does not establish population accuracy, coverage, calibration, a global shortest
+detector-covariance distance, or transport to another process, detector condition, dataset, or real data.
+The 14/14 positive residuals are a reproducible cohort pattern and a hypothesis for external validation;
+they are not by themselves proof of a population-wide overprediction bias.
+
 ---
 
 ## 6. Figures
@@ -1038,6 +1110,11 @@ python run_stage3.py             # → outputs/stage3/
   reproduction JSON. `render_report.py` reads those stored files only and cannot rerun the event score.
   The benchmark and completion-test folders are local Codex outputs and are not bundled in this README
   snapshot.
+- **Fixed-16 quadratic extension (§5r):** the local Codex folders
+  `fixed16-quadratic-ray-audit-stage-p-v2`, `fixed16-quadratic-ray-audit-stage-t-v2`, and
+  `fixed16-quadratic-ray-audit-stage-c-v1` hold the separately sealed prediction, target, and comparison
+  records. Stage C is a pure JSON comparison with zero score calls; its 13-entry artifact closure has
+  zero mismatches. These folders are not bundled in this README snapshot.
 - Every artifact folder carries `summary.json` / `manifest.json` / `artifact_sha256.txt` for
   input/output auditing. The fixed real‑data candidate file SHA‑256 is
   `D9F9830F8CBC45AC8A4A60A19D6164070303A4F90EC93A570D568D680C96462D`.
@@ -1137,17 +1214,20 @@ Relative links above assume this consolidated tree (rename your dated Codex fold
 │   ├── source_provenance.txt
 │   └── artifact_sha256.txt
 ├── detector-aware-3event-benchmark/  # immutable first attempt; partial_score_cap_violation
-└── muon-182137-analytic-jacobian-completion-test/
-    ├── PLAN.md
-    ├── REPORT.md
-    ├── compute_summary.json
-    ├── debug_result.json
-    ├── formal_result.json
-    ├── reproduction_result.json
-    ├── score_ledger.jsonl
-    ├── compute_analytic_retry.py
-    ├── render_report.py
-    └── artifact_sha256.txt
+├── muon-182137-analytic-jacobian-completion-test/
+│   ├── PLAN.md
+│   ├── REPORT.md
+│   ├── compute_summary.json
+│   ├── debug_result.json
+│   ├── formal_result.json
+│   ├── reproduction_result.json
+│   ├── score_ledger.jsonl
+│   ├── compute_analytic_retry.py
+│   ├── render_report.py
+│   └── artifact_sha256.txt
+├── fixed16-quadratic-ray-audit-stage-p-v2/  # sealed fixed-16 predictions
+├── fixed16-quadratic-ray-audit-stage-t-v2/  # sealed fixed-16 exact-ray targets
+└── fixed16-quadratic-ray-audit-stage-c-v1/  # fixed paired comparison and integrity closure
 ```
 
 ---
@@ -1239,6 +1319,14 @@ Relative links above assume this consolidated tree (rename your dated Codex fold
   human memory or every possible external source. The exact target is along the fixed ray under a frozen
   local hybrid covariance, not a global shortest boundary. No preregistered population-level success
   threshold was tested.
+- The fixed-16 §5r extension is larger and prospectively sealed, but it is still a deliberately selected
+  near-distance cohort: the eight smallest eligible `d_lin` events in each channel after fixed exclusions,
+  not a random or population-representative sample. Its 14 paired rows cannot supply population coverage,
+  a calibrated error distribution, or transport beyond the same H→ZZ MC dataset. The 14/14 positive
+  signed residuals are an observed cohort pattern, not proof of a universal overprediction bias. The two
+  NA rows remain part of the formal fixed denominator and were not replaced. As in §5q, the targets are
+  exact only along the fixed rays under a frozen local hybrid covariance; they are not global shortest
+  boundaries in a complete detector covariance.
 
 ---
 
@@ -1283,11 +1371,13 @@ Relative links above assume this consolidated tree (rename your dated Codex fold
    §5k–§5l `z` and flip number remains a local-linear-Gaussian model value, and every §5o distance remains
    a local sensitivity rather than a measured pairing-error probability. Any cross-seed-path proxy must
    be treated as an explicit sensitivity model rather than a recovery of the official uncertainty.
-5. **The two-event prospective quadratic pilot is now complete (§5q).** Treat its 2/2 result as a
-   successful protocol demonstration and a descriptive two-event observation, not as validation of a
-   population model. Any accuracy claim would require a separately fixed, materially larger target-unseen
-   sample, prespecified aggregate metrics and success/failure thresholds, and preferably validation beyond
-   this single H→ZZ MC dataset. Do not add events to the completed two-event pilot after seeing its targets.
+5. **The two-event pilot (§5q) and fixed-16 extension (§5r) are now complete.** The extension found
+   14/14 improvements under the mechanically fixed paired rule and retained both NA rows without
+   substitution. Treat this as strong fixed-cohort evidence for the quadratic fixed-ray approximation,
+   not as population calibration. The next informative test is a newly sealed sample from another
+   AODSIM file and preferably another production condition or dataset, using the same metrics and no
+   target-informed replacement. It should test both quadratic improvement and whether the 14/14 positive
+   residual direction reproduces. Do not add events to either completed cohort after seeing its targets.
 
 **Do NOT over‑interpret now:** do not report 58.4% as physical accuracy; do not call the 42
 mismatches confirmed rule errors; do not treat the scan's 60/101 as an improvement; do not call the
@@ -1354,7 +1444,13 @@ sensitivity, discovery significance, or a Higgs re‑discovery.
   exact ray targets were 4.762146960 σ (4e) and 4.487082139 σ (4mu); the quadratic absolute errors were
   0.017346340 σ and 0.000342525 σ, smaller than the corresponding linear errors 0.306491862 σ and
   0.022768396 σ; both quadratic predictions were overestimates; and all three deterministic-repeat and
-  stage-isolation checks passed.
+  stage-isolation checks passed. For the fixed-16 extension (§5r): Stage P used 160 event-score
+  evaluations and produced 15 predictions / 1 NA; Stage T used 1228 evaluations and produced 14 targets /
+  2 NAs; their overlapping NA sets yielded 14 mechanically paired rows. Stage C used zero score calls and
+  found `IMPROVED / TIED / WORSE = 14 / 0 / 0`, median `DeltaE = 0.0794076141`, linear relative errors
+  0.00868198–0.158321, quadratic relative errors 0.000403737–0.0194545, and positive signed quadratic
+  residuals for 14/14 paired events. Both computational passes and all Stage P/T/C integrity closures
+  passed; the Stage-C 13-entry artifact manifest had zero mismatches.
 - **Interpretation:** the 42 mismatches concentrate where ancestry and closest‑to‑Z strongly
   conflict; classification and pairing information are distinct in the toy study; Δm is a compact
   indicator of an event's proximity to the on‑shell mass‑rule decision boundary; and, within
@@ -1379,7 +1475,10 @@ sensitivity, discovery significance, or a Higgs re‑discovery.
   Jacobian completed the termination at essentially the predecessor's last numerical point; this is a
   numerical-resolution result, not evidence for a new physical boundary or detector effect. The §5q
   two-event result shows that the fixed quadratic correction improved the fixed-ray approximation for
-  those two audited events; it does not establish that it improves accuracy in a wider event population.
+  those two audited events. The §5r result extends that observation to all 14 paired members of a
+  prospectively fixed near-distance cohort in both channels. This supports the quadratic correction within
+  the audited cohort and range, while the non-random selection and same-dataset scope still prevent a
+  population-wide accuracy or bias claim.
 - **Structural qualification:** much of the Δm–boundary correlation is algebraically expected rather
   than discovered — for the 79 same‑side events Δm *is* the score‑margin numerator, and the flip
   behavior across the Δm bins follows from the same relation. The 5 GeV bin split was post hoc, the
@@ -1411,4 +1510,7 @@ sensitivity, discovery significance, or a Higgs re‑discovery.
   supply an independent confirmation of the 4mu distance. For §5q specifically, population accuracy,
   uncertainty or coverage of the quadratic predictor, performance on additional channels or event
   regions, validation outside the same H→ZZ MC dataset, a global shortest boundary, and a complete
-  detector-covariance interpretation all remain unverified.
+  detector-covariance interpretation all remain unverified. For §5r specifically, population coverage
+  and calibration, behavior beyond the selected `d_lin` range, reproduction of the all-positive residual
+  pattern in a new sealed sample, validation outside the same H→ZZ MC dataset, a global shortest boundary,
+  and a complete detector-covariance interpretation all remain unverified.
