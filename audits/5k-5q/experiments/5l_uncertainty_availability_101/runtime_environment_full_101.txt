@@ -1,0 +1,13 @@
+started_utc=2026-08-04T15:17:42Z
+scope=fixed_uncertainty_availability_audit_101
+mode=full
+fixed_event_manifest_count=101
+fixed_aodsim=029D759D-6CD9-E211-B3E2-1CC1DE041FD8.root
+cmssw=CMSSW_5_3_32
+scram_arch=slc6_amd64_gcc472
+host_uname=Linux 7560648ea6eb 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+4bc5415f645e149183fff2a2037359e490871df0b743d99ccfadd9856fadfa04  /analysis/fixed_events_101.txt
+c01ae885026542ba7785b4ddfb0474e3cdb5b85b2e8f69280ab7f9e6a859ea6f  /analysis/configs/uncertainty_availability_audit_101_cfg.py
+e498db20095c6753a85f52a6f0822f24177155fed13ff2420012dbe047654be5  /analysis/cmssw/Stage4/DetectorAwareCanary5/plugins/BuildFile.xml
+6defb4b7094a5d1a4b9ef830084125ccaabd6aa033c81493b9302f5685ae1ab5  /analysis/cmssw/Stage4/DetectorAwareCanary5/plugins/DetectorAwareCanary5Analyzer.cc
+d43711d8995a37be8d35170f640c35c9f6400ef98eb0f576ece0dc3111288429  /analysis/run_uncertainty_availability_audit_101.sh

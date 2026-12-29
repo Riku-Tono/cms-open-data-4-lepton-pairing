@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "source": "existing Run2012B reduced NanoAOD quick outputs",
+  "new_remote_access": false,
+  "new_cms_processing": false,
+  "previously_processed_real_events": 200000,
+  "raw_data_candidates": 27,
+  "primary_routed_candidates": 26,
+  "primary_channel_counts": {
+    "4e": 22,
+    "2e2mu": 4
+  },
+  "candidates_120_to_130_gev": 4,
+  "candidates_at_or_above_180_gev": 2,
+  "source_candidates_sha256": "D9F9830F8CBC45AC8A4A60A19D6164070303A4F90EC93A570D568D680C96462D"
+}

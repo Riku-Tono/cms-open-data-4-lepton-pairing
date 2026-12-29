@@ -1,0 +1,466 @@
+{
+  "description": "deterministic rerun under the identical fixed condition; not independent validation",
+  "all_events_match": true,
+  "events": [
+    {
+      "event_id": "1:119:35448",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35470",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35489",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35504",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35519",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35523",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35535",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35545",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35550",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35573",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35588",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35590",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35597",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35608",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35637",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35696",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35702",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35708",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35746",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35758",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35803",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35808",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35824",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35850",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35854",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35874",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35878",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35885",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35897",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35904",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35905",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35918",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35923",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35939",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35957",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36017",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36028",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36031",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36058",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36099",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36101",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36102",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36116",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36123",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36136",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36201",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36266",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36283",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36284",
+      "match": true
+    },
+    {
+      "event_id": "1:122:36302",
+      "match": true
+    },
+    {
+      "event_id": "1:122:36307",
+      "match": true
+    },
+    {
+      "event_id": "1:122:36313",
+      "match": true
+    },
+    {
+      "event_id": "1:122:36321",
+      "match": true
+    },
+    {
+      "event_id": "1:122:36327",
+      "match": true
+    },
+    {
+      "event_id": "1:122:36342",
+      "match": true
+    },
+    {
+      "event_id": "1:122:36379",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35436",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35453",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35463",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35480",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35483",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35488",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35491",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35543",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35547",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35556",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35562",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35599",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35603",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35657",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35670",
+      "match": true
+    },
+    {
+      "event_id": "1:119:35676",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35709",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35718",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35737",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35766",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35780",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35793",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35872",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35884",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35887",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35888",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35908",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35935",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35942",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35961",
+      "match": true
+    },
+    {
+      "event_id": "1:120:35983",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36012",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36045",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36059",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36062",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36068",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36079",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36094",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36105",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36111",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36138",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36153",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36182",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36195",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36198",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36222",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36227",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36234",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36238",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36244",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36255",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36268",
+      "match": true
+    },
+    {
+      "event_id": "1:121:36294",
+      "match": true
+    },
+    {
+      "event_id": "1:122:36308",
+      "match": true
+    },
+    {
+      "event_id": "1:122:36326",
+      "match": true
+    },
+    {
+      "event_id": "1:122:36334",
+      "match": true
+    },
+    {
+      "event_id": "1:122:36337",
+      "match": true
+    },
+    {
+      "event_id": "1:122:36351",
+      "match": true
+    },
+    {
+      "event_id": "1:122:36357",
+      "match": true
+    }
+  ]
+}

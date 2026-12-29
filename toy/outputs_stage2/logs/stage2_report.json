@@ -1,0 +1,29 @@
+{
+  "mode": "full",
+  "config": {
+    "base_seed": 20260901,
+    "seeds": 5,
+    "events_per_class": 5000,
+    "rare_background_events": 100000,
+    "rare_signal_events": 50000,
+    "bootstrap_replicates": 2000,
+    "structured_strength": 8.0,
+    "structured_sigma_over_my": 0.35,
+    "rf_trees": 100,
+    "rf_depth": 14
+  },
+  "scan_conditions": 42,
+  "scan_rows": 420,
+  "rare_rows": 20,
+  "scan_seconds": 717.5294362999848,
+  "total_seconds": 913.2007616999908,
+  "conditional_min_mean_auc": 0.5188642,
+  "domain_shift_min_mean_auc": 0.5168728359999999,
+  "post_run_audit": {
+    "tests_passed": 15,
+    "scan_seed_rows_verified": 420,
+    "rare_seed_rows_verified": 20,
+    "sampling_acceptance_corrected": true,
+    "rare_significance_rewritten_as_fixed_fpr_columns": true
+  }
+}

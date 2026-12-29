@@ -1,0 +1,120 @@
+{
+  "job_name": "prospective-two-event-quadratic-ray-audit-stage-p-v3",
+  "status": "AWAITING_STAGE_P_EXECUTION_APPROVAL",
+  "stage": "P_prediction_before_target",
+  "prepared_exact_score_evaluations": 0,
+  "events": [
+    "1:120:35923",
+    "1:120:35961"
+  ],
+  "channels": {
+    "1:120:35923": "4e",
+    "1:120:35961": "4mu"
+  },
+  "passes": [
+    "fixed_run_1",
+    "deterministic_rerun_2"
+  ],
+  "input_manifest_roles_expected": 17,
+  "exact_score_evaluation_definition": "One event-level scalar g evaluation at one displacement point; each evaluation computes both fixed OSSF matching scores.",
+  "event_score_evaluations_per_event_per_pass": 5,
+  "pairing_score_calls_per_event_score_evaluation": 2,
+  "event_score_evaluations_expected": 20,
+  "pairing_score_calls_expected": 40,
+  "score_hard_cap": 20,
+  "first_forbidden_event_score_evaluation": 21,
+  "wall_clock_hard_cap_seconds": 15.0,
+  "fixed_call_order": [
+    "origin",
+    "plus_h",
+    "minus_h",
+    "plus_h_over_2",
+    "minus_h_over_2"
+  ],
+  "origin_matching_rule": {
+    "score_model_init_matching_score_calls": 0,
+    "baseline_selected_inside_ledger_authorized_origin_evaluation": true,
+    "baseline_reselection_outside_origin_allowed": false,
+    "matching_order_fixed_for_remaining_four_points": true
+  },
+  "steps_sigma": {
+    "h": 0.25,
+    "h_over_2": 0.125
+  },
+  "directional_curvature": {
+    "b_h": "[g(+h)-2*g0+g(-h)]/h^2",
+    "b_h_over_2": "[g(+h/2)-2*g0+g(-h/2)]/(h/2)^2",
+    "delta_b": "b_{h/2}-b_h",
+    "b_richardson": "(4*b_{h/2}-b_h)/3"
+  },
+  "runtime_exact_ray_runner_import_allowed": false,
+  "runtime_target_artifact_read_allowed": false,
+  "runtime_imports_target_free_verified": true,
+  "target_isolation": {
+    "artifact_verified_target_unseen_required": true,
+    "candidate_exact_target_exposure_rows_required": 0,
+    "target_scan_error_rows_required": 0,
+    "inventory_rows_required": 31,
+    "prediction_stage_target_semantic_parse_count_required": 0,
+    "runtime_import_audit_file": "stage_p_runtime_import_audit.json",
+    "forbidden_reference_audit_file": "stage_p_forbidden_reference_audit.csv"
+  },
+  "sealed_static_audit_preflight": {
+    "verify_file_existence": true,
+    "verify_contract_sha": true,
+    "verify_runtime_audit_content": true,
+    "verify_forbidden_reference_rows": true,
+    "verify_role_check_uniqueness": true,
+    "require_all_status_pass": true,
+    "require_all_match_count_zero": true
+  },
+  "frozen_gates": {
+    "g0_ieee754_exact_reproduction": true,
+    "d_lin_absolute_tolerance_sigma": 5e-12,
+    "covariance_gate_unchanged": true,
+    "analytic_jacobian_gate_unchanged": true,
+    "branch_gate_unchanged": true,
+    "direction_gate_unchanged": true,
+    "active_pair_unchanged": true,
+    "minimum_internal_gap_gev": 1e-8,
+    "minimum_selected_abs_mass_minus_mz_gev": 1e-8,
+    "selected_mass_minus_mz_sign_unchanged": true,
+    "deterministic_repeat_exact_match": true
+  },
+  "candidate_order_fixed": [
+    "1:120:35923",
+    "1:120:35961"
+  ],
+  "event_substitution_allowed": false,
+  "additional_candidates_allowed": false,
+  "step_size_scan_allowed": false,
+  "ray_target_generation_allowed": false,
+  "slsqp_allowed": false,
+  "comparison_allowed": false,
+  "report_generation_allowed": false,
+  "readme_update_allowed": false,
+  "required_approval_invocation": "python run_stage_p_predictions.py --execute-approved",
+  "required_approval_artifact": "STAGE_P_EXECUTION_APPROVAL.json",
+  "result_files_must_be_absent_before_execution": [
+    "stage_p_score_ledger.jsonl",
+    "stage_p_curvature_scores.csv",
+    "quadratic_predictions_pretarget.json",
+    "quadratic_predictions_pretarget.sha256",
+    "stage_p_deterministic_repeat.json",
+    "stage_p_execution_integrity.json",
+    "stage_p_artifact_sha256.txt"
+  ],
+  "legacy_runner_sha256_provenance_only": "99D890BB5CD61691DE98B3E249589E7DA654052DAC25AA6F7156BEC7E5BA23A0",
+  "plan_sha256": "767F04D05F6231312B01FA646A6D436A6B1DB3F285010F921271810AB7B19431",
+  "amendment_sha256": "D768C194A03D524216660ACD687BDBF4B55AF3976591608D373F0B3617B7D8D2",
+  "amendment_02_sha256": "C7EE26B06E4538B57A9CA86A7C6339F7DE6F2F4666372DFFDC46D731C1B2313E",
+  "runner_sha256": "CD7E864F7746C3E0AC9BBA1F16EA8CDA7C44435473242F7CE323489804463AA0",
+  "kernel_sha256": "857B32BC743A8638692FB01690C33B86C0B52A8D95FBC58172C7EE934B1C2005",
+  "runtime_import_audit_sha256": "3D016E51B2543F4C5EBD701003ED6ABA811A7AB3E0AAC99610D16D6BF4E5AE73",
+  "forbidden_reference_audit_sha256": "B926A7F9787E967B4CD32F7ACA1AEA1AE2368A82F5538674F5E35BC2B435AD0B",
+  "candidate_selection_sha256": "103BED76019A4D54A07ED286FA4814DD49257BF307205C926C1B40E05F0A2EF9",
+  "target_exposure_inventory_sha256": "5CDC2606A82A72A63312AAA4DB16BBEE998CAFF534B0418A9B8E937358631129",
+  "target_exposure_scan_roots_sha256": "DE6959BB8254E69017575AF9FE7A81314BC262268B90B78025893142F4F9469D",
+  "target_exposure_scan_errors_sha256": "18EA4315E7DE3C316C4A05B4FF6BC9DABEDAC7E959B1B8CC485887C1E0F9E475",
+  "target_exposure_summary_sha256": "3EBD02562A4DA7055852F87D09A7399B2F1B1F52023A94C6B0E94359C9E4B6C0"
+}

@@ -1,0 +1,47 @@
+{
+  "status": "success",
+  "fixed_scope": {
+    "mc_events": 101,
+    "mc_pairings": 202,
+    "real_4e_reference_records": 22,
+    "new_downloads": 0,
+    "new_cms_event_processing": 0
+  },
+  "mc_classification_counts": {
+    "stable": 65,
+    "rule_dependent": 34,
+    "near_tie": 2
+  },
+  "direct_stability": {
+    "selection_entropy_min": 0.0,
+    "selection_entropy_median": 0.0,
+    "selection_entropy_max": 0.9999995627848336,
+    "events_with_positive_selection_entropy": 35
+  },
+  "independent_kinematics_model": {
+    "roc_auc_pooled_repeated_oof": 0.461965811965812,
+    "balanced_accuracy_threshold_0p5": 0.4822649572649573,
+    "brier_score": 0.2651660449638336,
+    "mean_fold_roc_auc": 0.4755357142857143,
+    "sd_fold_roc_auc": 0.11666176157189326,
+    "n_splits": 5,
+    "n_repeats": 20
+  },
+  "real_reference_classification_counts": {
+    "stable": 14,
+    "rule_dependent": 5,
+    "near_tie": 3
+  },
+  "interpretation_limits": [
+    "selection_entropy measures sensitivity to the fixed rule family, not probability of correctness",
+    "the kinematics model excludes algebraic label inputs but is evaluated on only 101 events",
+    "the 22 real-data 4e records have unvalidated electron quality and are not physics-candidate counts"
+  ],
+  "input_sha256": {
+    "pairing-rule-strength-101/event_classification_101.csv": "5032164C27187A346E0E92C2A2564D874AF59445C8A93628FD7A99537A57360C",
+    "pairing-rule-strength-101/pairings_202.csv": "04F826BF184982150B5B6AB3E0A72F4FBA10611DF40047CF2BF4B88BDBC97AE6",
+    "failure_atlas_101/events_101.csv": "FE2D1AAB28FD1310B3B9C45918B23F4E537A863E6A6C3518CE51A764F13F7FE5",
+    "stage4_cms_open_data/outputs/quick/quick_candidates.csv": "D9F9830F8CBC45AC8A4A60A19D6164070303A4F90EC93A570D568D680C96462D",
+    "stage4_cms_open_data/outputs/quick/quick_matchings.csv": "15F0AA74972C78A11AC974C3A983D320744828A17FBC15AAF407BE108C9495BA"
+  }
+}

@@ -1,0 +1,3 @@
+channel,events,pass,fail,na,candidates,hybrid_d_lin_min,hybrid_d_lin_median,hybrid_d_lin_max,hybrid_minus_pt_only_median,jacobian_max_component_abs_difference_max,stencil_switch_events,covariance_failures,jacobian_failures,direction_failures
+4e,32,24,8,0,1,0.7722660296372478,19.41182425497213,74.47903569255385,-0.0019280338752425408,7.739790142125003e-09,0,0,0,8
+4mu,59,59,0,0,1,1.6074064072813992,35.43086745164679,111.06395859921491,-0.008626880176574758,1.737347687935653e-08,0,0,0,0

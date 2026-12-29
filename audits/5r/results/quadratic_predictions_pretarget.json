@@ -1,0 +1,640 @@
+{
+  "artifact_verified_target_unseen": true,
+  "delta_b_definition": "b_{h/2}-b_h",
+  "deterministic_repeat_match": true,
+  "directional_second_derivative": "b_R=(4*b_{h/2}-b_h)/3",
+  "event_score_evaluations": 160,
+  "fixed_events": [
+    "1:120:35708",
+    "1:122:36379",
+    "1:120:35957",
+    "1:120:35803",
+    "1:119:35470",
+    "1:120:35808",
+    "1:119:35590",
+    "1:120:35878",
+    "1:120:35766",
+    "1:122:36334",
+    "1:121:36153",
+    "1:120:35872",
+    "1:122:36357",
+    "1:121:36234",
+    "1:121:36059",
+    "1:120:35793"
+  ],
+  "fixed_steps_sigma": [
+    0.25,
+    0.125
+  ],
+  "pairing_score_calls": 320,
+  "predictions": [
+    {
+      "b_h_gev_per_sigma2": -0.04457708076699873,
+      "b_h_over_2_gev_per_sigma2": -0.044576952682746196,
+      "b_richardson_gev_per_sigma2": -0.04457690998799535,
+      "channel": "4e",
+      "curvature_stability": 2.873320781300296e-06,
+      "d_lin_sigma": 7.166033170570912,
+      "d_ray_quadratic_sigma": 6.654867960930748,
+      "delta_b_gev_per_sigma2": 1.280842525375192e-07,
+      "delta_lin": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.036171558330572465,
+        -1.4134166376672195e-05,
+        3.535068245192287e-06,
+        -0.009555991766529935,
+        6.794887900123928e-06,
+        -1.974504355740066e-05,
+        0.39493289048340413,
+        -5.740394834270261e-08,
+        3.0072519890275537e-05
+      ],
+      "event_id": "1:120:35708",
+      "g0_gev": 13.838097218659357,
+      "origin_active_pairs": [
+        1,
+        1
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 3.7290235538110426,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "b_h_gev_per_sigma2": 0.0319918247428177,
+      "b_h_over_2_gev_per_sigma2": 0.03199176662565151,
+      "b_richardson_gev_per_sigma2": 0.03199174725326278,
+      "channel": "4e",
+      "curvature_stability": 1.8166255491159052e-06,
+      "d_lin_sigma": 9.57717911047607,
+      "d_ray_quadratic_sigma": 10.788868387002926,
+      "delta_b_gev_per_sigma2": -5.8117166190641e-08,
+      "delta_lin": [
+        0.023709576331874392,
+        -8.708454186208146e-06,
+        5.1799554007697434e-05,
+        -0.006608329953861579,
+        -6.462162227860059e-06,
+        -0.00023308147369915705,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.40593688228689,
+        2.481502554435083e-06,
+        0.00039335278408848253
+      ],
+      "event_id": "1:122:36379",
+      "g0_gev": 14.716553037945438,
+      "origin_active_pairs": [
+        1,
+        0
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 2.361222868596514,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "b_h_gev_per_sigma2": 0.013123498395998467,
+      "b_h_over_2_gev_per_sigma2": 0.01312348893361559,
+      "b_richardson_gev_per_sigma2": 0.013123485779487964,
+      "channel": "4e",
+      "curvature_stability": 7.210259483957993e-07,
+      "d_lin_sigma": 10.76049426267912,
+      "d_ray_quadratic_sigma": 11.57490569446477,
+      "delta_b_gev_per_sigma2": -9.462382877245545e-09,
+      "delta_lin": [
+        -0.27400901103962183,
+        -2.9418352242317232e-05,
+        -3.497497622856514e-05,
+        0.05037197671411328,
+        5.3923176679980274e-06,
+        -3.485380658292297e-05,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.016559717668238546,
+        1.550984563634845e-05,
+        0.0002272747349701505
+      ],
+      "event_id": "1:120:35957",
+      "g0_gev": 11.615622547609654,
+      "origin_active_pairs": [
+        0,
+        1
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 1.1652538368661256,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "b_h_gev_per_sigma2": -0.06257756757440802,
+      "b_h_over_2_gev_per_sigma2": -0.06257745209904897,
+      "b_richardson_gev_per_sigma2": -0.06257741360726261,
+      "channel": "4e",
+      "curvature_stability": 1.845315558412305e-06,
+      "d_lin_sigma": 10.936547528872817,
+      "d_ray_quadratic_sigma": 9.912544815413494,
+      "delta_b_gev_per_sigma2": 1.1547535905265249e-07,
+      "delta_lin": [
+        0.10604240588374174,
+        -8.165209758594353e-06,
+        -6.589602584752643e-06,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.40062741628464776,
+        7.639562513846976e-06,
+        3.700237401322036e-05,
+        0.2237468271333507,
+        3.249231820280833e-06,
+        -3.4247082505811773e-06
+      ],
+      "event_id": "1:120:35803",
+      "g0_gev": 32.83500437571637,
+      "origin_active_pairs": [
+        0,
+        0
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 9.013919342280982,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "b_h_gev_per_sigma2": -0.02934784006549762,
+      "b_h_over_2_gev_per_sigma2": -0.029347814250741067,
+      "b_richardson_gev_per_sigma2": -0.029347805645822216,
+      "channel": "4e",
+      "curvature_stability": 8.796135080809027e-07,
+      "d_lin_sigma": 12.457759724446623,
+      "d_ray_quadratic_sigma": 11.520596773239356,
+      "delta_b_gev_per_sigma2": 2.581475655460963e-08,
+      "delta_lin": [
+        0.05851194643213193,
+        -2.0797630915771335e-05,
+        -3.0349383667269962e-05,
+        0.2290192139742465,
+        -1.7472114117922246e-05,
+        -9.398636261718325e-05,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.16928781135438398,
+        0.0001603606639448364,
+        8.406347806317593e-05
+      ],
+      "event_id": "1:119:35470",
+      "g0_gev": 25.889307289491384,
+      "origin_active_pairs": [
+        1,
+        0
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 4.318778792604067,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "b_h_gev_per_sigma2": 0.03266108319337491,
+      "b_h_over_2_gev_per_sigma2": 0.032661027381436725,
+      "b_richardson_gev_per_sigma2": 0.03266100877745733,
+      "channel": "4e",
+      "curvature_stability": 1.7088207960439258e-06,
+      "d_lin_sigma": 13.140720027271726,
+      "d_ray_quadratic_sigma": 15.358223121618078,
+      "delta_b_gev_per_sigma2": -5.581193818215979e-08,
+      "delta_lin": [
+        0.11386855542567169,
+        -3.802750462230041e-06,
+        1.2734465455919672e-05,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.5043771829164376,
+        2.9436660339272815e-06,
+        1.4010614877986188e-05,
+        -0.041999313392890904,
+        3.1610380724217825e-06,
+        -5.918041024418233e-05
+      ],
+      "event_id": "1:120:35808",
+      "g0_gev": 22.82634999032593,
+      "origin_active_pairs": [
+        1,
+        0
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 3.0174120401661213,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "b_h_gev_per_sigma2": 0.0022545990368598723,
+      "b_h_over_2_gev_per_sigma2": 0.0022545979095411894,
+      "b_richardson_gev_per_sigma2": 0.0022545975337682953,
+      "channel": "4e",
+      "curvature_stability": 5.000085001445024e-07,
+      "d_lin_sigma": 13.234040414517981,
+      "d_ray_quadratic_sigma": 13.393130286001762,
+      "delta_b_gev_per_sigma2": -1.1273186828475446e-09,
+      "delta_lin": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.013529336743283576,
+        -2.1764674421126665e-07,
+        -1.404843900584124e-05,
+        -0.264294992391169,
+        3.1779085438500534e-07,
+        1.1569732221051807e-05,
+        0.2815497412550719,
+        1.3934208071943338e-06,
+        0.00016942343278330863
+      ],
+      "event_id": "1:119:35590",
+      "g0_gev": 16.82105166361768,
+      "origin_active_pairs": [
+        1,
+        1
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 1.6155536180897896,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "b_h_gev_per_sigma2": -0.07862483644703389,
+      "b_h_over_2_gev_per_sigma2": -0.07862464067102337,
+      "b_richardson_gev_per_sigma2": -0.0786245754123532,
+      "channel": "4e",
+      "curvature_stability": 2.4900021336912127e-06,
+      "d_lin_sigma": 13.645839146817398,
+      "d_ray_quadratic_sigma": 11.919500482946226,
+      "delta_b_gev_per_sigma2": 1.9577601051423699e-07,
+      "delta_lin": [
+        0.33036791304962754,
+        1.3671815412304357e-05,
+        6.18739742895954e-07,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.3925142716508648,
+        -1.6949845230255268e-06,
+        -1.2451072924739367e-06,
+        0.12194219190421804,
+        -2.3018319898935486e-05,
+        -2.293086255132089e-06
+      ],
+      "event_id": "1:120:35878",
+      "g0_gev": 44.14877716744073,
+      "origin_active_pairs": [
+        0,
+        0
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 10.467352811875767,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "b_h_gev_per_sigma2": 0.000829788884516347,
+      "b_h_over_2_gev_per_sigma2": 0.0008297887729895592,
+      "b_richardson_gev_per_sigma2": 0.0008297887358139633,
+      "channel": "4mu",
+      "curvature_stability": 1.3440381027749018e-07,
+      "d_lin_sigma": 11.03052536076364,
+      "d_ray_quadratic_sigma": 11.148374067270057,
+      "delta_b_gev_per_sigma2": -1.1152678780490533e-10,
+      "delta_lin": [
+        -0.01737326129557204,
+        2.599641478823046e-05,
+        -0.00012173333898331651,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.08851221747665948,
+        6.056656201781685e-05,
+        -0.000452177427580537,
+        -0.09204111045030997,
+        -6.0652797852041915e-05,
+        0.0006016705121062852
+      ],
+      "event_id": "1:120:35766",
+      "g0_gev": 4.8264963441122575,
+      "origin_active_pairs": [
+        0,
+        0
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 0.19145714048073198,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "b_h_gev_per_sigma2": 0.029224479464005526,
+      "b_h_over_2_gev_per_sigma2": 0.02922441931468711,
+      "b_richardson_gev_per_sigma2": 0.029224399264914307,
+      "channel": "4mu",
+      "curvature_stability": 2.058182712509836e-06,
+      "d_lin_sigma": 11.65435862812242,
+      "d_ray_quadratic_sigma": 13.751692576948162,
+      "delta_b_gev_per_sigma2": -6.014931841491489e-08,
+      "delta_lin": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.531377882336075,
+        0.0004767271426828644,
+        0.0029133079043351996,
+        -0.004913887780543809,
+        7.2463182199621325e-06,
+        -4.221292373743601e-05,
+        0.02883633951153261,
+        2.7150519086109446e-05,
+        -0.00018745071110255968
+      ],
+      "event_id": "1:122:36334",
+      "g0_gev": 15.3549603149781,
+      "origin_active_pairs": [
+        1,
+        1
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 1.7358837615309106,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "b_h_gev_per_sigma2": -0.06473546875224656,
+      "b_h_over_2_gev_per_sigma2": -0.06473535197255842,
+      "b_richardson_gev_per_sigma2": -0.06473531304599571,
+      "channel": "4mu",
+      "curvature_stability": 1.8039521516213615e-06,
+      "d_lin_sigma": 13.916481347837024,
+      "d_ray_quadratic_sigma": 12.293698480384561,
+      "delta_b_gev_per_sigma2": 1.167796881418326e-07,
+      "delta_lin": [
+        -0.0,
+        -0.0,
+        -0.0,
+        0.5720498316042678,
+        5.360380986066356e-05,
+        -0.0032319922314249104,
+        0.034341340972265606,
+        2.224055282353153e-05,
+        0.0004323540336255667,
+        0.0058562086141981835,
+        5.4253201821434514e-05,
+        9.640993053909926e-05
+      ],
+      "event_id": "1:121:36153",
+      "g0_gev": 41.9512976608351,
+      "origin_active_pairs": [
+        1,
+        1
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 9.087238252874323,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "b_h_gev_per_sigma2": 0.018995530073652844,
+      "b_h_over_2_gev_per_sigma2": 0.01899551369206165,
+      "b_richardson_gev_per_sigma2": 0.01899550823153125,
+      "channel": "4mu",
+      "curvature_stability": 8.623918959429363e-07,
+      "d_lin_sigma": 14.571247872601147,
+      "d_ray_quadratic_sigma": 16.535597604748098,
+      "delta_b_gev_per_sigma2": -1.638159119465854e-08,
+      "delta_lin": [
+        -0.40938321056664595,
+        -0.002155744103904577,
+        -0.010332916253132705,
+        -0.021240470342972436,
+        8.805883500690711e-07,
+        0.00012382623963654436,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.03898903429169831,
+        3.097895801024154e-06,
+        0.0003752593476625822
+      ],
+      "event_id": "1:120:35872",
+      "g0_gev": 19.2636529943087,
+      "origin_active_pairs": [
+        0,
+        1
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 1.7477680695138857,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "b_h_gev_per_sigma2": 0.0024892332821764285,
+      "b_h_over_2_gev_per_sigma2": 0.0024892327933230263,
+      "b_richardson_gev_per_sigma2": 0.0024892326303718923,
+      "channel": "4mu",
+      "curvature_stability": 1.9638713884442617e-07,
+      "d_lin_sigma": 16.81348628117387,
+      "d_ray_quadratic_sigma": 17.50422304389463,
+      "delta_b_gev_per_sigma2": -4.888534022029489e-10,
+      "delta_lin": [
+        -0.04319691890372889,
+        0.00011357858283921366,
+        -0.00032573681043199416,
+        -0.18298081791233678,
+        -0.00017361954736594661,
+        0.0011941785424930422,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.12651292216318483,
+        3.340410258851732e-06,
+        -0.001762736757891654
+      ],
+      "event_id": "1:122:36357",
+      "g0_gev": 9.282530179475522,
+      "origin_active_pairs": [
+        0,
+        0
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 0.30480156464346303,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "b_h_gev_per_sigma2": -0.014137407010935021,
+      "b_h_over_2_gev_per_sigma2": -0.014137402009055222,
+      "b_richardson_gev_per_sigma2": -0.014137400341761955,
+      "channel": "4mu",
+      "curvature_stability": 3.5380461179119193e-07,
+      "d_lin_sigma": 17.347301718820596,
+      "d_ray_quadratic_sigma": 16.113395901803603,
+      "delta_b_gev_per_sigma2": 5.0018797992379405e-09,
+      "delta_lin": [
+        0.2930137274611156,
+        -3.139705274652826e-05,
+        -0.0015776503093440555,
+        -0.0,
+        -0.0,
+        -0.0,
+        0.026169657354025103,
+        0.000136246213100667,
+        0.0002750854595615844,
+        0.0437160495378366,
+        5.803562535638254e-05,
+        0.0003257889083739894
+      ],
+      "event_id": "1:121:36234",
+      "g0_gev": 25.80260991830435,
+      "origin_active_pairs": [
+        0,
+        0
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 2.2123987747602287,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "channel": "4mu",
+      "d_lin_sigma": 19.67606099726065,
+      "delta_lin": [
+        -0.0,
+        -0.0,
+        -0.0,
+        0.32059221309534064,
+        -3.365816736691517e-05,
+        0.0011128898775482749,
+        0.6041597380244262,
+        -1.670087110962795e-05,
+        -0.003214092182156656,
+        0.9459776032577687,
+        0.009272769143013724,
+        -0.049166562701014445
+      ],
+      "event_id": "1:121:36059",
+      "g0_gev": 60.284946784821045,
+      "origin_active_pairs": [
+        1,
+        1
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 9.387316124789924,
+      "reason": "selected pair mass-minus-MZ sign changed from origin",
+      "status": "NA"
+    },
+    {
+      "b_h_gev_per_sigma2": 0.0006132053530336634,
+      "b_h_over_2_gev_per_sigma2": 0.0006132052831162582,
+      "b_richardson_gev_per_sigma2": 0.0006132052598104565,
+      "channel": "4mu",
+      "curvature_stability": 1.1401956107019758e-07,
+      "d_lin_sigma": 20.078860661151072,
+      "d_ray_quadratic_sigma": 20.333861265073605,
+      "delta_b_gev_per_sigma2": -6.991740519879386e-11,
+      "delta_lin": [
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.01749994416329699,
+        1.1513811827959405e-05,
+        -0.00013086037875309505,
+        0.1620630510153739,
+        -0.00015261811764073584,
+        -0.0010837580814715675,
+        -0.16261834860369195,
+        -0.00021226440641139663,
+        0.001199305738418079
+      ],
+      "event_id": "1:120:35793",
+      "g0_gev": 9.981905289380734,
+      "origin_active_pairs": [
+        1,
+        1
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 0.24714325252399666,
+      "reason": null,
+      "status": "PREDICTED"
+    }
+  ],
+  "stage": "P_prediction_before_target",
+  "status": "PASS",
+  "target_semantic_parse_counts": {
+    "prediction": 0
+  },
+  "target_values_semantically_parsed": false
+}

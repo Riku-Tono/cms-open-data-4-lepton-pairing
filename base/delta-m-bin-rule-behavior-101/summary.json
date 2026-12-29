@@ -1,0 +1,171 @@
+{
+  "status": "success",
+  "fixed_events": 101,
+  "bins_gev": [
+    "<1",
+    "1-2",
+    "2-5",
+    "5-10",
+    ">=10"
+  ],
+  "bin_counts": {
+    "<1": 2,
+    "1-2": 1,
+    "2-5": 2,
+    "5-10": 6,
+    ">=10": 90
+  },
+  "key_rates": {
+    "<1": {
+      "events": 2,
+      "on_shell_symmetric_agreement": 0.5,
+      "vote_2_2": 0.5,
+      "on_shell_single_pt_flip_within_20_percent": 1.0,
+      "on_shell_generator_record_agreement": 0.5
+    },
+    "1-2": {
+      "events": 1,
+      "on_shell_symmetric_agreement": 1.0,
+      "vote_2_2": 0.0,
+      "on_shell_single_pt_flip_within_20_percent": 1.0,
+      "on_shell_generator_record_agreement": 1.0
+    },
+    "2-5": {
+      "events": 2,
+      "on_shell_symmetric_agreement": 0.5,
+      "vote_2_2": 0.5,
+      "on_shell_single_pt_flip_within_20_percent": 1.0,
+      "on_shell_generator_record_agreement": 1.0
+    },
+    "5-10": {
+      "events": 6,
+      "on_shell_symmetric_agreement": 1.0,
+      "vote_2_2": 0.16666666666666666,
+      "on_shell_single_pt_flip_within_20_percent": 0.0,
+      "on_shell_generator_record_agreement": 0.6666666666666666
+    },
+    ">=10": {
+      "events": 90,
+      "on_shell_symmetric_agreement": 1.0,
+      "vote_2_2": 0.3333333333333333,
+      "on_shell_single_pt_flip_within_20_percent": 0.0,
+      "on_shell_generator_record_agreement": 0.5666666666666667
+    }
+  },
+  "exploratory_tests": {
+    "fisher_exact_exploratory": {
+      "on_shell_single_pt_flip": {
+        "comparison": "Delta m <5 GeV versus >=5 GeV",
+        "table_rows_small_large_columns_yes_no": [
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            96
+          ]
+        ],
+        "odds_ratio": null,
+        "p_two_sided_unadjusted": 1.2624868630351356e-08
+      },
+      "on_shell_symmetric_disagree": {
+        "comparison": "Delta m <5 GeV versus >=5 GeV",
+        "table_rows_small_large_columns_yes_no": [
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            96
+          ]
+        ],
+        "odds_ratio": null,
+        "p_two_sided_unadjusted": 0.0019801980198019802
+      },
+      "vote_2_2": {
+        "comparison": "Delta m <5 GeV versus >=5 GeV",
+        "table_rows_small_large_columns_yes_no": [
+          [
+            2,
+            3
+          ],
+          [
+            31,
+            65
+          ]
+        ],
+        "odds_ratio": 1.3978494623655915,
+        "p_two_sided_unadjusted": 0.6607103798955531
+      }
+    },
+    "ordered_trend_exploratory": {
+      "on_shell_single_pt_flip": {
+        "successes_by_ascending_delta_m_bin": [
+          2,
+          1,
+          2,
+          0,
+          0
+        ],
+        "totals_by_bin": [
+          2,
+          1,
+          2,
+          6,
+          90
+        ],
+        "z": -9.044380376034077,
+        "p_two_sided_unadjusted": 1.5051636801569644e-19
+      },
+      "on_shell_symmetric_disagree": {
+        "successes_by_ascending_delta_m_bin": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "totals_by_bin": [
+          2,
+          1,
+          2,
+          6,
+          90
+        ],
+        "z": -5.6328324586701815,
+        "p_two_sided_unadjusted": 1.772736591860974e-08
+      },
+      "vote_2_2": {
+        "successes_by_ascending_delta_m_bin": [
+          1,
+          0,
+          1,
+          1,
+          30
+        ],
+        "totals_by_bin": [
+          2,
+          1,
+          2,
+          6,
+          90
+        ],
+        "z": -0.04153334737516921,
+        "p_two_sided_unadjusted": 0.9668707084205372
+      }
+    }
+  },
+  "input_sha256": {
+    "event_delta_m_101.csv": "DF6903972CAD67C8E915C2541FFC36A1F4F98E7EAECB12F3DDA1B80FAE0C8EEA",
+    "rule_selections_101.csv": "44D691E884969E6AC0A456AFB7F2F15F77D0CA14B6ECA5938EDEB6108307AB91",
+    "event_minimum_perturbations_101.csv": "BCACDB30638E8ECDB286AC2EC1F6CAE1DF244173AADC91E8D0B568E90C5DC961"
+  },
+  "limitations": [
+    "Sparse first four bins; report counts with rates.",
+    "Delta m and the On-shell perturbation boundary are mechanically related, so association is not independent validation.",
+    "Generator-record agreement is not physical correctness.",
+    "Tests are exploratory, unadjusted, and bin thresholds are descriptive rather than preregistered."
+  ]
+}

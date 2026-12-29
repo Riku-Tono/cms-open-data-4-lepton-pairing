@@ -1,0 +1,4 @@
+rule,On-shell Z,Symmetric Z propagator,Compact DeltaR
+On-shell Z,100.000,98.020,22.772
+Symmetric Z propagator,98.020,100.000,22.772
+Compact DeltaR,22.772,22.772,100.000

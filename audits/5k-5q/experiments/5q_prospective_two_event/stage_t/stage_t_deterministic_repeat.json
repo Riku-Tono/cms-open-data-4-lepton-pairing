@@ -1,0 +1,20 @@
+{
+  "deterministic_repeat_match": true,
+  "event_score_evaluations": 174,
+  "pairing_score_calls": 348,
+  "pass_event_detail_counts": {
+    "deterministic_rerun_2": {
+      "1:120:35923": 44,
+      "1:120:35961": 43
+    },
+    "fixed_run_1": {
+      "1:120:35923": 44,
+      "1:120:35961": 43
+    }
+  },
+  "pass_event_score_counts": {
+    "deterministic_rerun_2": 87,
+    "fixed_run_1": 87
+  },
+  "status": "PASS"
+}

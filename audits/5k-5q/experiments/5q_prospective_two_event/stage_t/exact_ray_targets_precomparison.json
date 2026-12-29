@@ -1,0 +1,140 @@
+{
+  "deterministic_repeat_match": true,
+  "event_score_evaluations": 174,
+  "fixed_events": [
+    "1:120:35923",
+    "1:120:35961"
+  ],
+  "pairing_score_calls": 348,
+  "prediction_opaque_sha256_verified": "EFF53FB41D60537E75670413DE9DEE25035FB12A20AEE0223ED446AA2AD5A19E",
+  "prediction_semantic_parse_counts": 0,
+  "prediction_semantic_parse_performed": false,
+  "stage": "T_exact_target_generation_precomparison",
+  "status": "PASS",
+  "targets": [
+    {
+      "channel": "4e",
+      "d_lin_sigma": 4.4556550982574485,
+      "d_ray_sigma": 4.762146960224862,
+      "delta_lin": [
+        -0.012513611494477477,
+        3.661101449798203e-06,
+        8.861399156341989e-06,
+        0.03261200297579804,
+        -2.239869159343612e-06,
+        -1.4931842258385306e-05,
+        -0.2575331843075555,
+        -6.944082759598768e-06,
+        -3.7883062393802354e-05,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "endpoint_active_pairs": [
+        0,
+        0
+      ],
+      "endpoint_g_gev": -3.161915174132446e-12,
+      "endpoint_internal_gaps_gev": [
+        31.751798383967163,
+        38.4090840188441
+      ],
+      "endpoint_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "endpoint_selected_pair_masses_gev": [
+        57.83415773446381,
+        57.83415773446697
+      ],
+      "event_id": "1:120:35923",
+      "event_score_evaluations": 44,
+      "final_bracket_high_scale": 1.0687871604086467,
+      "final_bracket_low_scale": 1.0687871604077372,
+      "final_bracket_width_scale": 9.094947017729282e-13,
+      "g0_gev": 9.59699379137485,
+      "origin_active_pairs": [
+        0,
+        0
+      ],
+      "origin_internal_gaps_gev": [
+        41.1809074245828,
+        34.924712842710896
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "origin_selected_pair_masses_gev": [
+        66.81287946005827,
+        57.21588566868342
+      ],
+      "pass": "fixed_run_1",
+      "ray_boundary_scale_vs_linear": 1.068787160408192,
+      "reason": null,
+      "status": "TARGETED"
+    },
+    {
+      "channel": "4mu",
+      "d_lin_sigma": 4.509850534297044,
+      "d_ray_sigma": 4.487082138551652,
+      "delta_lin": [
+        0.050313370350035816,
+        -6.0329676536293646e-05,
+        -0.00048103392054186595,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.028351266542470645,
+        -2.235841046602365e-05,
+        0.0002181188266452917,
+        -0.0006593000342320528,
+        -3.5114991163492397e-06,
+        -3.4183578392226615e-06
+      ],
+      "endpoint_active_pairs": [
+        1,
+        0
+      ],
+      "endpoint_g_gev": -1.1652900866465643e-12,
+      "endpoint_internal_gaps_gev": [
+        37.05364796063655,
+        63.116593811276516
+      ],
+      "endpoint_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "endpoint_selected_pair_masses_gev": [
+        73.0292211847031,
+        73.02922118470427
+      ],
+      "event_id": "1:120:35961",
+      "event_score_evaluations": 43,
+      "final_bracket_high_scale": 0.9949514079080473,
+      "final_bracket_low_scale": 0.9949514079071378,
+      "final_bracket_width_scale": 9.094947017729282e-13,
+      "g0_gev": 2.847160437618882,
+      "origin_active_pairs": [
+        1,
+        0
+      ],
+      "origin_internal_gaps_gev": [
+        38.998227832749926,
+        61.192984587895765
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "origin_selected_pair_masses_gev": [
+        74.08967488258911,
+        71.24251444497023
+      ],
+      "pass": "fixed_run_1",
+      "ray_boundary_scale_vs_linear": 0.9949514079075925,
+      "reason": null,
+      "status": "TARGETED"
+    }
+  ]
+}

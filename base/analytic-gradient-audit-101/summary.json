@@ -1,0 +1,41 @@
+{
+  "status": "success",
+  "fixed_events": 101,
+  "side_counts": {
+    "both_below": 79,
+    "straddle_91p2": 22
+  },
+  "shared_relation_counts": {
+    "difference": 79,
+    "sum": 22
+  },
+  "checks": {
+    "event_count": 101,
+    "unexpected_event_structure": 0,
+    "baseline_selection_mismatches": 0,
+    "saved_gradient_recompute_max_abs_difference": 7.105427357601002e-15,
+    "closed_form_norm_max_abs_difference": 1.4210854715202004e-14,
+    "massless_active_pair_mismatches": 0,
+    "massless_q_mismatches_for_active_pairs": 0
+  },
+  "origin_internal_z1_branch_ties": 0,
+  "internal_z1_switches_in_plus_minus_1e_4_coordinate_stencil": 0,
+  "nearest_internal_z1_branch": {
+    "event_id": "1:608:182271",
+    "side_class": "both_below",
+    "matching_id": 0,
+    "local_linear_distance_fractional_pt_l2": 0.009527043578052046
+  },
+  "input_sha256": {
+    "stage4_cms_open_data/truth_validation/outputs/fixed_1000/truth_leptons.csv": "22E43C7E1B4C4CB697665804F1275EAA9D3DB9A02C5D21E0C3954DA1BCD18E6E",
+    "physical-pairing-rules-101/rule_selections_101.csv": "44D691E884969E6AC0A456AFB7F2F15F77D0CA14B6ECA5938EDEB6108307AB91",
+    "delta-m-local-pt-boundary-101/event_local_pt_boundary_101.csv": "585CB5E04B9FAA44987305A58C7D0C35B99CAF52E2181202A4D29F2BC3B07F84"
+  },
+  "formula": "norm2_massless = 0.25 * (m0_other^2 + m0_chosen^2 + (q_other*m0_other - q_chosen*m0_chosen)^2)",
+  "limitations": [
+    "fractional-pT coordinates only",
+    "eta and phi fixed",
+    "piecewise-local formula with the active Z1 pair fixed",
+    "not a detector-covariance or global-boundary distance"
+  ]
+}

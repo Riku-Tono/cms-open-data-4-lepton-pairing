@@ -1,0 +1,124 @@
+{
+  "status": "awaiting_user_approval",
+  "job_name": "complete_case_91_hybrid_linear_audit",
+  "scope": {
+    "events_total": 91,
+    "channels": {
+      "4e": 32,
+      "4mu": 59
+    },
+    "manifest": "complete_case_91_manifest.csv",
+    "manifest_sha256": "C11EFDCB47DC60B777771D6670C0B2650BE3E14D3EA145BEDEFD0C63F1E6C20C",
+    "execution_order": "4e then 4mu; event_id ascending within channel"
+  },
+  "calculation": {
+    "passes": [
+      "fixed_run_1",
+      "deterministic_rerun_2"
+    ],
+    "pass_2_interpretation": "deterministic rerun under the identical fixed condition; not independent validation",
+    "coordinates": [
+      "delta_lnpt",
+      "delta_eta",
+      "delta_phi"
+    ],
+    "lepton_slots": 4,
+    "dimensions_per_event": 12,
+    "centre_exact_score_evaluations": 1,
+    "central_finite_difference_step": 1e-05,
+    "central_finite_difference_sides_per_coordinate": 2,
+    "exact_score_evaluations_per_event_per_pass": 25,
+    "exact_score_evaluations_per_pass": 2275,
+    "planned_exact_score_evaluations": 4550,
+    "effective_exact_score_hard_cap": 4550,
+    "next_disallowed_evaluation": 4551,
+    "pre_call_ledger_required": true,
+    "extra_score_reserve": 0
+  },
+  "timing": {
+    "benchmark_runner_wall_seconds": 1.9311105000087991,
+    "scaling_formula": "1.9311105000087991 * 91 / 6",
+    "eta_seconds": 29.288509250133455,
+    "reported_eta_seconds": 29.29,
+    "wall_clock_hard_cap_seconds": 120
+  },
+  "qc_thresholds": {
+    "analytic_exact_score_abs_difference_gev_max": 1e-10,
+    "jacobian_max_component_abs_difference_gev_per_unit_max": 1e-05,
+    "jacobian_relative_l2_difference_max": 1e-07,
+    "active_pair_internal_gap_gev_min_exclusive": 1e-08,
+    "projected_variance_must_be_finite_and_positive": true,
+    "covariance_must_be_symmetric_and_positive_definite": true,
+    "electron_candidate_gsf_abs_delta_eta_max": 0.001,
+    "electron_candidate_gsf_abs_wrapped_delta_phi_max": 0.001,
+    "electron_candidate_gsf_delta_r_max": 0.0015
+  },
+  "event_level_failure_policy": {
+    "continue_remaining_fixed_events": true,
+    "evaluations_for_failed_event_remain_fixed": 25,
+    "no_retry": true,
+    "no_fallback": true,
+    "accepted_result": "NA/FAIL",
+    "failure_types": [
+      "active_pair_stencil_switch",
+      "covariance_failure",
+      "jacobian_failure",
+      "electron_direction_failure",
+      "nonfinite_or_nonpositive_projected_variance",
+      "internal_branch_gap_failure"
+    ]
+  },
+  "job_hard_stop_only": [
+    "input_sha256_mismatch",
+    "manifest_or_91_event_composition_mismatch",
+    "next_exact_score_index_above_4550",
+    "wall_clock_at_or_above_120_seconds_before_next_call",
+    "forbidden_code_path_requested_or_entered"
+  ],
+  "candidate_rule": {
+    "metric": "hybrid_d_lin",
+    "required_event_qc": "PASS in both deterministic passes",
+    "required_event_repeat_match": true,
+    "maximum_inclusive": 3.0,
+    "output": "local_nonlinear_candidates.csv",
+    "threshold_interpretation": "operational local-screening threshold only; not a statistical or theoretical guarantee",
+    "not_calibrated_by": [
+      "delta_m",
+      "pt_only_distance",
+      "plus_minus_20_percent_perturbation"
+    ],
+    "do_not_supplement_with_distant_events": true,
+    "expected_count": "about 2 and pre-expected to remain single-digit; not an acceptance criterion",
+    "review_trigger": "candidate count equals 0 or is at least 10",
+    "review_before_any_nonlinear_approval": [
+      "denominator",
+      "angular_covariance",
+      "analytic_jacobian",
+      "internal_branch_gap",
+      "channel_breakdown"
+    ],
+    "nonlinear_execution_authorized": false
+  },
+  "forbidden": [
+    "nonlinear_SLSQP",
+    "additional_cmsRun",
+    "missing_10_electron_imputation",
+    "adaptive_step",
+    "additional_direction",
+    "fallback",
+    "condition_change",
+    "outside_manifest_event",
+    "nonlinear_candidate_execution"
+  ],
+  "input_sha256": {
+    "official_complete_case_91.csv": "C08627069BAC54304B9987D62309659E175F7AA96A7F0CB5958C3575654FF7A8",
+    "uncertainty_availability_audit_101.root": "087C01F83E1C5BCB8252BA291840558D0D3D3757A05FF0E4C019686E646B6AB4",
+    "selected_lepton_availability_404.csv": "18D7C6AEDB904C0D765862C6BDEDE8A06FB87AB4C27F49A4F917B3E19AB0A680",
+    "truth_leptons.csv": "22E43C7E1B4C4CB697665804F1275EAA9D3DB9A02C5D21E0C3954DA1BCD18E6E"
+  },
+  "fixed_six_reference_sha256": {
+    "run_benchmark.py": "EB9ED9678DBA958120B97104275AD0EF0B0258ECCBAA15C9A6DB0C17B5B4B64F",
+    "summary.json": "6C64F09F854B894FF36AF39609EBCA1205D28084937894D71BB01A53B1B018E1",
+    "artifact_sha256.txt": "F839CAF86146D882C81D50C62F40B30937CBB68EB02F34568F128CE73ED6A997"
+  }
+}

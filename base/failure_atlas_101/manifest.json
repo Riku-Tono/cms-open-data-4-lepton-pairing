@@ -1,0 +1,39 @@
+{
+  "status": "success",
+  "scope": "Existing Stage 4T fixed-1000 outputs; same-flavour 4e/4mu primary sample only",
+  "input_dir": "stage4_cms_open_data/truth_validation/outputs/fixed_1000",
+  "output_dir": "failure_atlas_101",
+  "input_sha256": {
+    "truth_events.csv": "431CD1DABBE8485F6A53EA37E8FE64C122AEABF6498CC497125B3894F3C30D1D",
+    "truth_leptons.csv": "22E43C7E1B4C4CB697665804F1275EAA9D3DB9A02C5D21E0C3954DA1BCD18E6E",
+    "truth_matchings.csv": "098EE259C5C25ABFBE31E77B92B3F0C7F85F7DE3E5AD6D764598C633EEFEE7BA",
+    "truth_summary.json": "71A65352486E4B41CFCBD00EACF8D1A8AFEF5E3CED0E7136B1D78BA3CA7E8298"
+  },
+  "counts": {
+    "events": 101,
+    "correct": 59,
+    "failures": 42,
+    "four_e": 42,
+    "four_mu": 59,
+    "all_have_two_valid_matchings": true
+  },
+  "statistics": {
+    "chance_accuracy": 0.5,
+    "bootstrap_repetitions": 5000,
+    "bootstrap_seed": 20260803,
+    "multiple_testing": "Benjamini-Hochberg across 16 prelisted atlas features"
+  },
+  "output_sha256": {
+    "accuracy_exact_ci.png": "BD325C0A9BB7B75031EA8BE69E4BD2699D78EA44A1B071EEB2C26F33CFDC9A0F",
+    "accuracy_summary.csv": "8E3208406DAD95C9A080E1133990A2EC73C8A37D1A2A442949B26096C7EE9F78",
+    "build_failure_atlas.py": "2339C9D6C88EACD788A210A894D0AA51988C592ACD8F3DEE826F2A493DE1C95B",
+    "confidence_failures.png": "5EBB970E8B26F9B83921830805A2035F2EDF735A01602BF95C2D327A1AB44886",
+    "events_101.csv": "FE2D1AAB28FD1310B3B9C45918B23F4E537A863E6A6C3518CE51A764F13F7FE5",
+    "FAILURE_ATLAS_REPORT.md": "781932A7571066367831EBAD95A022E5924DCB9182DB79583A19B90FA07ADC54",
+    "failures_42.csv": "7A61F8C3DED50FD41FF3E1942E5D6ACCAD35D5F18587FDF39ABE4EFA99593D0C",
+    "feature_associations.csv": "2E22FA634FED303F7092DADEA487BAA2E2962F7C05097540F9C7F33B5D7664FE",
+    "feature_atlas.png": "359F0F72BD74F47470112209C3D71B2D258926B77E25710220DA06C040731A5D",
+    "high_confidence_failures_top10.csv": "5A967AD0C5092516618E97D2130A4216DFCFAA4038164F5D1751F9556DC92EA5",
+    "truth_distance_threshold_counts.csv": "6902E2B6ACCBB5A14C425D1A3F3EA9768FA8CE5ECB4AF39E1706CEA943D43169"
+  }
+}

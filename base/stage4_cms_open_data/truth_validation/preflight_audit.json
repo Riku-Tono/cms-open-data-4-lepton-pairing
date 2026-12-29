@@ -1,0 +1,24 @@
+{
+  "stage": "Stage 4T AODSIM truth pairing",
+  "status": "prepared_not_remotely_executed",
+  "source_record": 9356,
+  "source_doi": "10.7483/OPENDATA.CMS.G13X.TDSB",
+  "dataset_events": 299973,
+  "dataset_files": 34,
+  "dataset_total_gib": 98.9,
+  "fixed_file": "029D759D-6CD9-E211-B3E2-1CC1DE041FD8.root",
+  "fixed_file_events_official_example": 7499,
+  "recommended_cmssw": "CMSSW_5_3_32",
+  "benchmark_input_events": 100,
+  "fixed_validation_input_events": 1000,
+  "benchmark_executed": false,
+  "fixed_validation_executed": false,
+  "tls_verification_disabled": false,
+  "fallback_attempted": false,
+  "notes": [
+    "Run the 100-event benchmark first.",
+    "Do not infer a 1000-event ETA or network payload before the benchmark.",
+    "Do not run the 1000-event validation without review of benchmark evidence."
+  ]
+}
+

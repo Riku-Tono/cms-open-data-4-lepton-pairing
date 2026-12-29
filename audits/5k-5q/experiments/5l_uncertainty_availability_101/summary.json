@@ -1,0 +1,85 @@
+{
+  "status": "pass",
+  "scope": {
+    "fixed_events": 101,
+    "channels": {
+      "4e": 42,
+      "4mu": 59
+    },
+    "selected_leptons": 404,
+    "selected_electrons": 168,
+    "selected_muons": 236,
+    "z_or_flip_probability_calculated": false,
+    "stand_in_uncertainty_used": false
+  },
+  "electron_results": {
+    "kind2_error0_electrons": 10,
+    "kind2_error0_affected_4e_events": 10,
+    "kind2_error0_affected_event_ids": [
+      "1:604:180965",
+      "1:604:181079",
+      "1:604:181104",
+      "1:604:181111",
+      "1:608:182217",
+      "1:608:182259",
+      "1:608:182266",
+      "1:608:182324",
+      "1:611:183165",
+      "1:616:184565"
+    ],
+    "kind2_nonzero_electrons": 0,
+    "kind2_with_ecal_driven_seed_true": 0,
+    "candidate_p4_kind_counts": {
+      "1": 158,
+      "2": 10
+    },
+    "active_candidate_p4_error_available_electrons": 158,
+    "fully_available_4e_events": 32,
+    "known_181079_slot3_reproduced": true
+  },
+  "muon_results": {
+    "best_track_available": 236,
+    "finite_covariance": 236,
+    "symmetric_covariance": 236,
+    "positive_definite_covariance": 236,
+    "direct_errors_positive": 236,
+    "usable_muons": 236,
+    "best_track_type_counts": {
+      "1": 236
+    },
+    "max_covariance_symmetry_error": 0.0,
+    "min_covariance_eigenvalue": 3.6596010265005784e-10,
+    "max_candidate_best_track_pt_relative_difference": 4.965254204873348e-08,
+    "max_pt_error_transform_relative_difference": 3.260744619379599e-16,
+    "fully_available_4mu_events": 59
+  },
+  "overall_results": {
+    "usable_selected_leptons": 394,
+    "fully_available_events": 91
+  },
+  "thresholds": {
+    "covariance_symmetry_max_abs": 1e-12,
+    "muon_candidate_best_track_pt_relative_difference": 1e-05,
+    "pt_error_transform_relative_difference": 1e-09,
+    "zero_error_test": "exact IEEE value == 0.0"
+  },
+  "runtime": {
+    "elapsed_wall_clock": "1:41.52",
+    "maximum_resident_set_kbytes": 391948
+  },
+  "input_sha256": {
+    "root": "087C01F83E1C5BCB8252BA291840558D0D3D3757A05FF0E4C019686E646B6AB4",
+    "truth_events": "431CD1DABBE8485F6A53EA37E8FE64C122AEABF6498CC497125B3894F3C30D1D",
+    "truth_leptons": "22E43C7E1B4C4CB697665804F1275EAA9D3DB9A02C5D21E0C3954DA1BCD18E6E",
+    "preflight": "FFABC147BCCA562076B780E05DFA7A87449EAE2FB0608E2ADD2750D0A0C2781B"
+  },
+  "source_sha256": {
+    "experiments/5l_uncertainty_availability_101/fixed_events_101.txt": "4BC5415F645E149183FFF2A2037359E490871DF0B743D99CCFADD9856FADFA04",
+    "experiments/5l_uncertainty_availability_101/source/prepare_audit.py": "B633809EE42447A4F9DC2562DA26186F117679DA4C164CA6FA237A16DB705037",
+    "experiments/5l_uncertainty_availability_101/source/postprocess_audit.py": "C93620116416F7101A2B07F93C3F7B5A01B4F4A4C819C441F435271123E4E465",
+    "experiments/5l_uncertainty_availability_101/source/uncertainty_availability_audit_101_cfg.py": "C01AE885026542BA7785B4DDFB0474E3CDB5B85B2E8F69280AB7F9E6A859EA6F",
+    "experiments/5l_uncertainty_availability_101/source/run_uncertainty_availability_audit_101.sh": "D43711D8995A37BE8D35170F640C35C9F6400EF98EB0F576ECE0DC3111288429",
+    "experiments/5l_uncertainty_availability_101/source/DetectorAwareCanary5Analyzer.cc": "6DEFB4B7094A5D1A4B9EF830084125CCAABD6AA033C81493B9302F5685AE1AB5",
+    "experiments/5l_uncertainty_availability_101/source/BuildFile.xml": "E498DB20095C6753A85F52A6F0822F24177155FED13FF2420012DBE047654BE5"
+  }
+}

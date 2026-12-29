@@ -1,0 +1,19 @@
+{
+  "deterministic_repeat_match": true,
+  "evaluation_1633_started": false,
+  "event_score_evaluations": 1228,
+  "event_score_hard_cap": 1632,
+  "failure_reason": null,
+  "first_forbidden_event_score_evaluation": 1633,
+  "input_manifest_sha256": "7215536CD679D376BB0FB6428826A9E6241C9F2BDB527F39D6C6C71CF06BEEDA",
+  "pairing_score_call_hard_cap": 3264,
+  "pairing_score_calls": 2456,
+  "prediction_semantic_parse_counts": 0,
+  "prediction_semantic_parse_performed": false,
+  "stage": "T_exact_target_generation_precomparison",
+  "status": "PASS",
+  "target_artifact_sealed": true,
+  "wall_clock_hard_cap_seconds": 30.0,
+  "wall_clock_seconds": 3.754539700006717,
+  "wall_clock_within_cap": true
+}

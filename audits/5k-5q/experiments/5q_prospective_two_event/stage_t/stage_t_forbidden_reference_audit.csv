@@ -1,0 +1,13 @@
+role,check,method,match_count,status,evidence
+stage_t_runner,prediction JSON semantic parse,AST call and path-flow audit,0,PASS,prediction path never reaches json loader
+stage_t_runner,prediction text read,AST receiver and path-flow audit,0,PASS,prediction file is opened only by binary SHA helper
+stage_t_runner,prediction and target comparison,AST function and expression audit,0,PASS,no joint numerical read or comparison
+stage_t_runner,Stage C processing,AST callable and output audit,0,PASS,no Stage C implementation or output
+stage_t_runner,SLSQP or optimizer,AST import and callable-target audit,0,PASS,no optimizer import or call
+stage_t_runner,alternate direction search,AST ray construction audit,0,PASS,only frozen delta_lin ray is evaluated
+stage_t_runner,candidate addition or substitution,AST event-scope audit,0,PASS,exactly two fixed events
+stage_t_runner,scale above 256,AST constant and scale-sequence audit,0,PASS,fixed sequence ends at 256
+stage_t_runner,README write,AST path and write-target audit,0,PASS,no README path or write
+preparation,Stage T runner invocation,process and result-artifact audit,0,PASS,runner not invoked
+preparation,exact-ray score evaluation during preparation,ledger and result-artifact absence audit,0,PASS,no score ledger or result artifacts
+preparation,target generation during preparation,target artifact absence audit,0,PASS,no target artifact

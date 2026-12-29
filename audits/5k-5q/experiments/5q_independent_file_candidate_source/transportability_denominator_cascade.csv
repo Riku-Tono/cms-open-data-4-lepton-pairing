@@ -1,0 +1,4 @@
+channel,eligible,availability_complete,availability_NA,direction_PASS,direction_FAIL,final_hybrid_QC_PASS,final_hybrid_QC_FAIL,final_hybrid_QC_NA,d_lin_le_3_candidates
+4e,62,56,6,37,19,37,19,0,0
+4mu,59,59,0,59,0,59,0,0,1
+total,121,115,6,96,19,96,19,0,1

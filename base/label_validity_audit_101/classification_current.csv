@@ -1,0 +1,5 @@
+class,label,confirmed_count,note
+A,Pairing rule true error,0,Not assessed before label validation
+B,mother(0) or Z status-copy label problem,0,Possible for all 42; event graphs absent
+C,No unique physical pairing,0,Conceptual limitation applies non-exclusively to all 42; not assignable as individual primary cause
+D,Indeterminate with current information,42,"All-mother graph, Z status and four-momenta absent"

@@ -1,0 +1,609 @@
+{
+  "stage": "C_remote_branch_inventory",
+  "status": "success",
+  "python": "3.14.4",
+  "uproot": "5.7.5",
+  "awkward": "2.12.0",
+  "event_arrays_read": false,
+  "files": [
+    {
+      "file_name": "SMHiggsToZZTo4L.root",
+      "url": "root://eospublic.cern.ch//eos/opendata/cms/derived-data/AOD2NanoAODOutreachTool/ForHiggsTo4Leptons/SMHiggsToZZTo4L.root",
+      "file_keys": [
+        "Events"
+      ],
+      "tree_name": "Events",
+      "num_entries": 299973,
+      "branch_count": 32,
+      "branches": [
+        {
+          "name": "Electron_charge",
+          "typename": "int32_t[]"
+        },
+        {
+          "name": "Electron_dxy",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_dxyErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_dz",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_dzErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_eta",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_mass",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_pfRelIso03_all",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_phi",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_pt",
+          "typename": "float[]"
+        },
+        {
+          "name": "MET_phi",
+          "typename": "float"
+        },
+        {
+          "name": "MET_pt",
+          "typename": "float"
+        },
+        {
+          "name": "Muon_charge",
+          "typename": "int32_t[]"
+        },
+        {
+          "name": "Muon_dxy",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_dxyErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_dz",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_dzErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_eta",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_mass",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_pfRelIso03_all",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_pfRelIso04_all",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_phi",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_pt",
+          "typename": "float[]"
+        },
+        {
+          "name": "PV_npvs",
+          "typename": "int32_t"
+        },
+        {
+          "name": "PV_x",
+          "typename": "float"
+        },
+        {
+          "name": "PV_y",
+          "typename": "float"
+        },
+        {
+          "name": "PV_z",
+          "typename": "float"
+        },
+        {
+          "name": "event",
+          "typename": "uint64_t"
+        },
+        {
+          "name": "luminosityBlock",
+          "typename": "uint32_t"
+        },
+        {
+          "name": "nElectron",
+          "typename": "uint32_t"
+        },
+        {
+          "name": "nMuon",
+          "typename": "uint32_t"
+        },
+        {
+          "name": "run",
+          "typename": "int32_t"
+        }
+      ],
+      "genpart_branches": [],
+      "has_saved_m4l": false,
+      "application_io": {
+        "num_requested_bytes": 5491,
+        "num_requests": 3,
+        "num_requested_chunks": 3
+      },
+      "application_io_note": "uproot/XRootD requested payload counters; protocol overhead is not measured",
+      "elapsed_seconds": 5.628336
+    },
+    {
+      "file_name": "ZZTo2e2mu.root",
+      "url": "root://eospublic.cern.ch//eos/opendata/cms/derived-data/AOD2NanoAODOutreachTool/ForHiggsTo4Leptons/ZZTo2e2mu.root",
+      "file_keys": [
+        "Events"
+      ],
+      "tree_name": "Events",
+      "num_entries": 1497445,
+      "branch_count": 32,
+      "branches": [
+        {
+          "name": "Electron_charge",
+          "typename": "int32_t[]"
+        },
+        {
+          "name": "Electron_dxy",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_dxyErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_dz",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_dzErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_eta",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_mass",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_pfRelIso03_all",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_phi",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_pt",
+          "typename": "float[]"
+        },
+        {
+          "name": "MET_phi",
+          "typename": "float"
+        },
+        {
+          "name": "MET_pt",
+          "typename": "float"
+        },
+        {
+          "name": "Muon_charge",
+          "typename": "int32_t[]"
+        },
+        {
+          "name": "Muon_dxy",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_dxyErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_dz",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_dzErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_eta",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_mass",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_pfRelIso03_all",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_pfRelIso04_all",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_phi",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_pt",
+          "typename": "float[]"
+        },
+        {
+          "name": "PV_npvs",
+          "typename": "int32_t"
+        },
+        {
+          "name": "PV_x",
+          "typename": "float"
+        },
+        {
+          "name": "PV_y",
+          "typename": "float"
+        },
+        {
+          "name": "PV_z",
+          "typename": "float"
+        },
+        {
+          "name": "event",
+          "typename": "uint64_t"
+        },
+        {
+          "name": "luminosityBlock",
+          "typename": "uint32_t"
+        },
+        {
+          "name": "nElectron",
+          "typename": "uint32_t"
+        },
+        {
+          "name": "nMuon",
+          "typename": "uint32_t"
+        },
+        {
+          "name": "run",
+          "typename": "int32_t"
+        }
+      ],
+      "genpart_branches": [],
+      "has_saved_m4l": false,
+      "application_io": {
+        "num_requested_bytes": 8964,
+        "num_requests": 3,
+        "num_requested_chunks": 3
+      },
+      "application_io_note": "uproot/XRootD requested payload counters; protocol overhead is not measured",
+      "elapsed_seconds": 3.319015
+    },
+    {
+      "file_name": "Run2012B_DoubleMuParked.root",
+      "url": "root://eospublic.cern.ch//eos/opendata/cms/derived-data/AOD2NanoAODOutreachTool/ForHiggsTo4Leptons/Run2012B_DoubleMuParked.root",
+      "file_keys": [
+        "Events"
+      ],
+      "tree_name": "Events",
+      "num_entries": 26084708,
+      "branch_count": 32,
+      "branches": [
+        {
+          "name": "Electron_charge",
+          "typename": "int32_t[]"
+        },
+        {
+          "name": "Electron_dxy",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_dxyErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_dz",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_dzErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_eta",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_mass",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_pfRelIso03_all",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_phi",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_pt",
+          "typename": "float[]"
+        },
+        {
+          "name": "MET_phi",
+          "typename": "float"
+        },
+        {
+          "name": "MET_pt",
+          "typename": "float"
+        },
+        {
+          "name": "Muon_charge",
+          "typename": "int32_t[]"
+        },
+        {
+          "name": "Muon_dxy",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_dxyErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_dz",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_dzErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_eta",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_mass",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_pfRelIso03_all",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_pfRelIso04_all",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_phi",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_pt",
+          "typename": "float[]"
+        },
+        {
+          "name": "PV_npvs",
+          "typename": "int32_t"
+        },
+        {
+          "name": "PV_x",
+          "typename": "float"
+        },
+        {
+          "name": "PV_y",
+          "typename": "float"
+        },
+        {
+          "name": "PV_z",
+          "typename": "float"
+        },
+        {
+          "name": "event",
+          "typename": "uint64_t"
+        },
+        {
+          "name": "luminosityBlock",
+          "typename": "uint32_t"
+        },
+        {
+          "name": "nElectron",
+          "typename": "uint32_t"
+        },
+        {
+          "name": "nMuon",
+          "typename": "uint32_t"
+        },
+        {
+          "name": "run",
+          "typename": "int32_t"
+        }
+      ],
+      "genpart_branches": [],
+      "has_saved_m4l": false,
+      "application_io": {
+        "num_requested_bytes": 141731,
+        "num_requests": 3,
+        "num_requested_chunks": 3
+      },
+      "application_io_note": "uproot/XRootD requested payload counters; protocol overhead is not measured",
+      "elapsed_seconds": 5.187363
+    },
+    {
+      "file_name": "Run2012B_DoubleElectron.root",
+      "url": "root://eospublic.cern.ch//eos/opendata/cms/derived-data/AOD2NanoAODOutreachTool/ForHiggsTo4Leptons/Run2012B_DoubleElectron.root",
+      "file_keys": [
+        "Events"
+      ],
+      "tree_name": "Events",
+      "num_entries": 21474287,
+      "branch_count": 32,
+      "branches": [
+        {
+          "name": "Electron_charge",
+          "typename": "int32_t[]"
+        },
+        {
+          "name": "Electron_dxy",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_dxyErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_dz",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_dzErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_eta",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_mass",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_pfRelIso03_all",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_phi",
+          "typename": "float[]"
+        },
+        {
+          "name": "Electron_pt",
+          "typename": "float[]"
+        },
+        {
+          "name": "MET_phi",
+          "typename": "float"
+        },
+        {
+          "name": "MET_pt",
+          "typename": "float"
+        },
+        {
+          "name": "Muon_charge",
+          "typename": "int32_t[]"
+        },
+        {
+          "name": "Muon_dxy",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_dxyErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_dz",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_dzErr",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_eta",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_mass",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_pfRelIso03_all",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_pfRelIso04_all",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_phi",
+          "typename": "float[]"
+        },
+        {
+          "name": "Muon_pt",
+          "typename": "float[]"
+        },
+        {
+          "name": "PV_npvs",
+          "typename": "int32_t"
+        },
+        {
+          "name": "PV_x",
+          "typename": "float"
+        },
+        {
+          "name": "PV_y",
+          "typename": "float"
+        },
+        {
+          "name": "PV_z",
+          "typename": "float"
+        },
+        {
+          "name": "event",
+          "typename": "uint64_t"
+        },
+        {
+          "name": "luminosityBlock",
+          "typename": "uint32_t"
+        },
+        {
+          "name": "nElectron",
+          "typename": "uint32_t"
+        },
+        {
+          "name": "nMuon",
+          "typename": "uint32_t"
+        },
+        {
+          "name": "run",
+          "typename": "int32_t"
+        }
+      ],
+      "genpart_branches": [],
+      "has_saved_m4l": false,
+      "application_io": {
+        "num_requested_bytes": 68573,
+        "num_requests": 3,
+        "num_requested_chunks": 3
+      },
+      "application_io_note": "uproot/XRootD requested payload counters; protocol overhead is not measured",
+      "elapsed_seconds": 4.970012
+    }
+  ],
+  "total_entries": 49356413,
+  "total_uproot_requested_bytes": 224759,
+  "elapsed_seconds": 19.10528
+}

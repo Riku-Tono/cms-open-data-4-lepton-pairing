@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "input_root": "../../base/stage4_cms_open_data/truth_validation/outputs/truth_fixed_1000.root",
+  "input_events_processed": 1000,
+  "events_with_any_matched_lepton": 844,
+  "eligible_four_lepton_events": 200,
+  "matched_lepton_rows": 2116,
+  "matching_rows": 301,
+  "channel_counts": {
+    "2e2mu": 99,
+    "4e": 42,
+    "4mu": 59
+  },
+  "exclusions_after_any_match": {
+    "matched_lepton_count_not_four": 642,
+    "no_valid_ossf_matching": 2
+  },
+  "same_flavor_primary": {
+    "events": 101,
+    "best_truth_correct": 59,
+    "accuracy": 0.5841584158415841
+  },
+  "two_e_two_mu_descriptive": {
+    "events": 99,
+    "best_truth_correct": 99,
+    "note": "One OSSF matching by flavour; excluded from primary accuracy."
+  },
+  "constants": {
+    "z_mass_gev": 91.2,
+    "score_sigma_gev": 10.0,
+    "softmax_temperature": 1.0,
+    "reco_gen_max_delta_r": 0.1
+  },
+  "limitations": [
+    "MC generator ancestry only; no truth is defined for collision data.",
+    "Baseline reco kinematics plus DeltaR matching; not the full Stage-4 object selection.",
+    "Generator ancestry is bookkeeping, not an observable unique quantum history.",
+    "The 100-event benchmark is not a physics result."
+  ],
+  "output_sha256": {
+    "truth_leptons.csv": "22E43C7E1B4C4CB697665804F1275EAA9D3DB9A02C5D21E0C3954DA1BCD18E6E",
+    "truth_events.csv": "431CD1DABBE8485F6A53EA37E8FE64C122AEABF6498CC497125B3894F3C30D1D",
+    "truth_matchings.csv": "098EE259C5C25ABFBE31E77B92B3F0C7F85F7DE3E5AD6D764598C633EEFEE7BA"
+  }
+}

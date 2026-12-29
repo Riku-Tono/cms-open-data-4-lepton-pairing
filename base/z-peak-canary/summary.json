@@ -1,0 +1,90 @@
+{
+  "status": "success",
+  "scope": "Run2012B real data only; 2 files x 4 fixed strata x 5000 events",
+  "input_events": 40000,
+  "candidate_events": 4191,
+  "mass_window_80_to_100_gev": {
+    "ee": 1389,
+    "mumu": 1547
+  },
+  "fits": {
+    "ee": {
+      "status": "success",
+      "center_gev": 91.24846288628478,
+      "center_error_gev": 0.12012452588391632,
+      "width_gev": 3.28543714179877,
+      "amplitude": 136.44562215748965,
+      "background": 10.786675101350118,
+      "slope": -0.21903221335001893
+    },
+    "mumu": {
+      "status": "success",
+      "center_gev": 90.79451462190178,
+      "center_error_gev": 0.08159484051260077,
+      "width_gev": 2.671663425352104,
+      "amplitude": 196.3585250139832,
+      "background": 6.139187520516869,
+      "slope": 0.16534677774963885
+    }
+  },
+  "known_z_mass_gev": 91.2,
+  "sample_summaries": [
+    {
+      "name": "Run2012B_DoubleElectron",
+      "flavor": "ee",
+      "input_events": 20000,
+      "candidate_events": 2148,
+      "duplicate_input_ids": 0,
+      "requested_bytes": 20004958,
+      "intervals": [
+        [
+          0,
+          5000
+        ],
+        [
+          5368571,
+          5373571
+        ],
+        [
+          10737143,
+          10742143
+        ],
+        [
+          16105715,
+          16110715
+        ]
+      ]
+    },
+    {
+      "name": "Run2012B_DoubleMuParked",
+      "flavor": "mumu",
+      "input_events": 20000,
+      "candidate_events": 2043,
+      "duplicate_input_ids": 0,
+      "requested_bytes": 24066327,
+      "intervals": [
+        [
+          0,
+          5000
+        ],
+        [
+          6521177,
+          6526177
+        ],
+        [
+          13042354,
+          13047354
+        ],
+        [
+          19563531,
+          19568531
+        ]
+      ]
+    }
+  ],
+  "cross_stream_input_overlap": 0,
+  "elapsed_seconds": 74.99808041399956,
+  "total_requested_bytes": 44071285,
+  "full_files_downloaded": false,
+  "existing_four_lepton_outputs_modified": false
+}

@@ -1,0 +1,59 @@
+{
+  "status": "success",
+  "scope": "fixed 4 files x 4 strata x 25,000 events",
+  "input_events": 400000,
+  "candidate_rows": 16593,
+  "matching_rows": 23210,
+  "requested_event_payload_bytes": 168299036,
+  "elapsed_seconds": 684.674972,
+  "truth_pairing_available": false,
+  "truth_pairing_reason": "No GenPart_* or mother-index branches in any quick input",
+  "stored_m4l_available": false,
+  "max_m4l_internal_crosscheck_abs_diff": 2.7000623958883807e-12,
+  "order_invariance_tests": 431,
+  "order_invariance_max_mass_diff": 0.0,
+  "weight_min": 0.00025092258303247293,
+  "weight_max": 1.0,
+  "same_flavor_mean_gap": 33.73668612729765,
+  "same_flavor_mean_entropy": 0.03718797854734497,
+  "two_e_two_mu_entropy_excluded_from_primary_mean": true,
+  "overlap": {
+    "definition": {
+      "input": "raw sampled (run, luminosityBlock, event)",
+      "selected": "event with any channel passing object, leading-pT, DeltaR and OSSF stages",
+      "candidate": "event with any channel passing Z windows",
+      "candidate_channel": "candidate event plus reconstructed channel"
+    },
+    "doublemu_doubleelectron": {
+      "input_event_overlap": 0,
+      "selected_event_overlap": 0,
+      "candidate_event_overlap": 0,
+      "candidate_channel_overlap": 0
+    },
+    "within_sample_input_duplicates": {
+      "SMHiggsToZZTo4L": 0,
+      "ZZTo2e2mu": 0,
+      "Run2012B_DoubleMuParked": 0,
+      "Run2012B_DoubleElectron": 0
+    },
+    "data_mc_raw_id_collisions": 0
+  },
+  "output_sha256": {
+    "quick_candidates.csv": "D9F9830F8CBC45AC8A4A60A19D6164070303A4F90EC93A570D568D680C96462D",
+    "quick_matchings.csv": "15F0AA74972C78A11AC974C3A983D320744828A17FBC15AAF407BE108C9495BA",
+    "quick_cutflow.csv": "F23E8C1E8F342F2862325380CBD70E72912E7BF507C73BE4D6FD754123C28144",
+    "quick_overlap.json": "4084D7694262493BC61C8224AB66F572FF2E37CE47E4F94942BA7CC6A2E7E3F3",
+    "figures/m4l_data_vs_mc.png": "49C9BB4701D51F0A9393315D2A75C6BCD2F061ACEDC480C55F813C80D5EBFAD8",
+    "figures/m4l_by_channel.png": "0A1E273C5C546879341BA544DC51ADEBF79FE138499EC1C41920662F90C56449",
+    "figures/mZ1.png": "A4BB76DE4487879D0829901AC068CDE9B5E1B71B1B5ED730C803797B0D366FAD",
+    "figures/mZ2.png": "18DB537FEA1153276D646D36AD3C56D9575761EB27A42B19CEC31D5E5816D504",
+    "figures/best_second_z1_distance_gap.png": "61F8F8315A4735FC13F10B81805AF933565C70FBE71CBA4B1D4B53BA434B629D",
+    "figures/matching_entropy.png": "8B57565DF7D354609976ED173300E2F3DBB481E921D1C9F50044AB5C6EAA0E7D"
+  },
+  "limitations": [
+    "Run2012B only; no Run2012C data in quick",
+    "ZZ MC quick contains only ZZTo2e2mu, not ZZTo4e or ZZTo4mu",
+    "No generator truth in the reduced schema",
+    "This is a plumbing and reconstruction validation, not a Higgs rediscovery or physics conclusion"
+  ]
+}

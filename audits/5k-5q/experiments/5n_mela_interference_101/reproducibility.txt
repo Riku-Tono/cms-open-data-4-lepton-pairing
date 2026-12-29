@@ -1,0 +1,5 @@
+run1_rows=101
+run2_rows=101
+compared_fields=23
+mismatched_values=0
+reproducibility_status=PASS

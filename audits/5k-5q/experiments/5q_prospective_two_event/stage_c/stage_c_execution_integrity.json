@@ -1,0 +1,17 @@
+{
+  "comparison_artifact_sealed": true,
+  "deterministic_repeat_match": true,
+  "exact_score_evaluations": 0,
+  "failure_reason": null,
+  "input_manifest_sha256": "FC35BE55EE015DE8D05C2163D743FEC526326DDB234D7284FFE7143CCD703EBE",
+  "pairing_score_calls": 0,
+  "prediction_semantic_reads": 1,
+  "root_reads": 0,
+  "scoring_kernel_imports": 0,
+  "stage": "C_zero_score_comparison",
+  "status": "PASS",
+  "target_semantic_reads": 1,
+  "truth_csv_reads": 0,
+  "wall_clock_hard_cap_seconds": 10.0,
+  "wall_clock_seconds": 0.022599400002945913
+}

@@ -1,0 +1,7 @@
+event_id,channel,reco_index,object_type,electron_candidate_p4_kind,electron_candidate_p4_error
+1:119:35596,4e,2,11,2,0.0
+1:119:35633,4e,1,11,2,0.0
+1:120:35779,4e,3,11,2,0.0
+1:120:35938,4e,2,11,2,0.0
+1:122:36315,4e,0,11,2,0.0
+1:122:36320,4e,2,11,2,0.0

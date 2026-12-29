@@ -1,0 +1,370 @@
+{
+  "description": "deterministic rerun under the identical fixed condition; not independent validation",
+  "all_events_match": true,
+  "events": [
+    {
+      "event_id": "1:604:180935",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181002",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181026",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181069",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181088",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181091",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181110",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181182",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182112",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182164",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182172",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182173",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182227",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182255",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182264",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182271",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182285",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182363",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183015",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183018",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183020",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183036",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183048",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183128",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183194",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183258",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183271",
+      "match": true
+    },
+    {
+      "event_id": "1:616:184534",
+      "match": true
+    },
+    {
+      "event_id": "1:616:184537",
+      "match": true
+    },
+    {
+      "event_id": "1:616:184538",
+      "match": true
+    },
+    {
+      "event_id": "1:616:184583",
+      "match": true
+    },
+    {
+      "event_id": "1:616:184600",
+      "match": true
+    },
+    {
+      "event_id": "1:604:180905",
+      "match": true
+    },
+    {
+      "event_id": "1:604:180960",
+      "match": true
+    },
+    {
+      "event_id": "1:604:180983",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181013",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181053",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181065",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181083",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181087",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181099",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181115",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181146",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181159",
+      "match": true
+    },
+    {
+      "event_id": "1:604:181183",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182136",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182137",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182153",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182157",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182170",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182182",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182200",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182204",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182232",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182249",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182250",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182252",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182257",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182260",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182294",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182306",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182319",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182327",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182365",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182388",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182390",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182395",
+      "match": true
+    },
+    {
+      "event_id": "1:608:182396",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183014",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183028",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183040",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183049",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183073",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183078",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183092",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183147",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183149",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183161",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183163",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183183",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183230",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183263",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183290",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183295",
+      "match": true
+    },
+    {
+      "event_id": "1:611:183298",
+      "match": true
+    },
+    {
+      "event_id": "1:616:184539",
+      "match": true
+    },
+    {
+      "event_id": "1:616:184543",
+      "match": true
+    },
+    {
+      "event_id": "1:616:184548",
+      "match": true
+    },
+    {
+      "event_id": "1:616:184556",
+      "match": true
+    },
+    {
+      "event_id": "1:616:184560",
+      "match": true
+    },
+    {
+      "event_id": "1:616:184594",
+      "match": true
+    }
+  ]
+}

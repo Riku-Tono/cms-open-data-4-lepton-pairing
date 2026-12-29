@@ -1,0 +1,24 @@
+section,claim_id,expected,artifact,boundary
+5k,selected_leptons,20,experiments/5k_detector_aware_canary_5/summary.json,pT projection canary only
+5k,usable_projection_leptons,19,experiments/5k_detector_aware_canary_5/summary.json,one electron remains NA
+5k,usable_events,4 of 5,experiments/5k_detector_aware_canary_5/pt_projected_event_metrics.csv,not physical mispairing probability
+5l,fixed_event_and_lepton_counts,101 events and 404 leptons,experiments/5l_uncertainty_availability_101/summary.json,availability audit
+5l,kind2_error0_original,10 of 168 electrons and 10 of 42 4e events,experiments/5l_uncertainty_availability_101/summary.json,producer path diagnostic
+5l,official_complete_cases,91 = 32 4e + 59 4mu,experiments/5l_pt_projection_sensitivity_101/summary.json,channel separated
+5l,alternative_model_span,z 0.135641 to 36.837553,experiments/5l_pt_projection_sensitivity_101/summary.json,sensitivity proxies only
+5l,independent_replication,6 of 248 electrons and 6 of 62 4e events,experiments/5l_independent_availability_replication/replication/summary.json,same dataset different file
+5l,overlap_counts,416 = 400 kind1 + 16 kind2,experiments/5l_overlap_diagnostic_416/summary.json,descriptive overlap only
+5m,ancestry_scope,42 events 28143 particles 64840 relations,experiments/5m_ancestry_audit_42/summary_42.json,generator bookkeeping audit
+5m,recount,59 of 101 agreements,experiments/5m_ancestry_audit_42/summary_42.json,not physical accuracy
+5n,mela_groups,42 mismatch and 59 match,experiments/5n_mela_interference_101/group_comparison.csv,fixed selected sample
+5n,pooled_median_difference,-0.0548717387,experiments/5n_mela_interference_101/group_comparison.csv,interval includes zero
+5o,initial_status,partial_score_cap_violation,experiments/5o_detector_aware_3event_benchmark/summary.json,immutable failure record
+5o,4e_iterative_distance,0.775346555 sigma,experiments/5o_detector_aware_3event_benchmark/summary.json,local hybrid sensitivity
+5o,4mu_completion_distance,1.613366841 sigma,experiments/5o_muon_182137_analytic_completion/compute_summary.json,adaptive completion not independent confirmation
+5o,completion_budget,341 of 528,experiments/5o_muon_182137_analytic_completion/compute_summary.json,exact-score evaluation count
+5p,qc_counts,83 PASS and 8 FAIL of 91,experiments/5p_complete_case_91/summary.json,FAIL means hybrid compatibility gate
+5p,candidate_count,2,experiments/5p_complete_case_91/summary.json,not independent nonlinear validation
+5q,fixed_events,1:120:35923 and 1:120:35961,experiments/5q_prospective_two_event/stage_c/stage_c_comparison.json,one per channel
+5q,stage_separation,20 P evaluations 174 T evaluations 0 C evaluations,experiments/5q_prospective_two_event,protocol integrity
+5q,quadratic_improvement,2 of 2,experiments/5q_prospective_two_event/stage_c/stage_c_comparison.json,no population accuracy claim
+

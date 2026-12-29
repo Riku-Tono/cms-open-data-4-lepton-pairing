@@ -1,0 +1,3 @@
+sample,primary_comparison_unit,complete_4e_events,direction_FAIL_events,direction_FAIL_event_rate,direction_FAIL_event_rate_percent,wilson_95_lower,wilson_95_upper,direction_FAIL_leptons_descriptive_only,lepton_count_independent_evidence,independent_minus_original_percentage_points
+original,complete_4e_event,32,8,0.25,25.0,0.1325240091850904,0.4210655899424448,11,False,8.92857142857143
+independent,complete_4e_event,56,19,0.3392857142857143,33.92857142857143,0.2291997240159191,0.4700054699293978,23,False,8.92857142857143

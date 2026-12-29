@@ -1,0 +1,30 @@
+{
+  "primary_ranking": "normalized_to_fixed_search_bound",
+  "primary_top10_event_ids": [
+    "1:604:181079",
+    "1:604:181002",
+    "1:604:181159",
+    "1:608:182172",
+    "1:608:182137",
+    "1:611:183028",
+    "1:608:182319",
+    "1:616:184539",
+    "1:608:182164",
+    "1:611:183092"
+  ],
+  "target_event_ranks": {
+    "1:604:181002": {
+      "raw_numeric_mixed_units": 4,
+      "normalized_to_fixed_search_bound": 2,
+      "pt_fraction": 2,
+      "angle_rad": 3
+    },
+    "1:608:182172": {
+      "raw_numeric_mixed_units": 2,
+      "normalized_to_fixed_search_bound": 4,
+      "pt_fraction": 4,
+      "angle_rad": 2
+    }
+  },
+  "warning": "Raw numeric ranking mixes fractional pT and radians. The normalized ranking is relative to arbitrary fixed audit bounds, not detector uncertainty."
+}

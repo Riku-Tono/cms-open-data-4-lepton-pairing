@@ -1,0 +1,61 @@
+{
+  "status": "success",
+  "fixed_candidates": 4,
+  "mass_window_gev": {
+    "low_inclusive": 120.0,
+    "high_exclusive": 130.0
+  },
+  "baseline_cuts": {
+    "min_pt": 7.0,
+    "max_iso": 0.4,
+    "min_dr": 0.02,
+    "mz1_low": 40.0,
+    "mz1_high": 120.0,
+    "mz2_low": 12.0,
+    "mz2_high": 120.0
+  },
+  "strict_cuts": {
+    "min_pt": 8.0,
+    "max_iso": 0.3,
+    "min_dr": 0.1,
+    "mz1_low": 50.0,
+    "mz1_high": 106.0,
+    "mz2_low": 15.0,
+    "mz2_high": 120.0,
+    "min_iso": 0.0
+  },
+  "survivors_by_variant": {
+    "baseline": 4,
+    "isolation": 0,
+    "pt": 1,
+    "delta_r": 2,
+    "z_window": 4,
+    "combined": 0
+  },
+  "combined_survivor_event_ids": [],
+  "source_quick_candidates_sha256": "D9F9830F8CBC45AC8A4A60A19D6164070303A4F90EC93A570D568D680C96462D",
+  "remote_file": "Run2012B_DoubleElectron.root",
+  "remote_intervals_read": [
+    0,
+    2,
+    3
+  ],
+  "remote_events_scanned": 75000,
+  "remote_requested_bytes": 20916764,
+  "transport": "HTTPS range reads; TLS certificate verification unavailable in this Windows task runtime",
+  "integrity_crosscheck": "All four SHA-256-locked event IDs found; baseline m4l reproduced within 1e-9 GeV",
+  "elapsed_seconds": 187.401,
+  "limitations": [
+    "No official CMS electron ID, conversion veto, or trigger-object matching was available.",
+    "These mild-cut tests measure selection stability; they do not classify signal versus background.",
+    "The thresholds were fixed before reading the four candidates' per-electron values.",
+    "Electron isolation=-999 is a missing-value sentinel and fails the strict isolation requirement.",
+    "Electron isolation=-999 is a missing-value sentinel and fails the strict isolation requirement."
+  ],
+  "missing_isolation_audit": {
+    "selected_electrons": 16,
+    "missing_sentinel_minus_999": 14,
+    "fixed_candidates_with_four_available_selected_isolation_values": 0,
+    "correction_source": "Saved selected_electrons.csv from the successful fixed remote read"
+  }
+}

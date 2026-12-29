@@ -1,0 +1,5 @@
+event_id,channel,matching_id,pairing,m_z1_gev,m_z2_gev,mean_pair_delta_r,is_generator_record_pairing,selected_by_on_shell_z,selected_by_symmetric_propagator,selected_by_compact_delta_r,strength_classification,analytic_flip_weight
+1:604:181002,4e,0,0-1|2-3,69.92313404868577,46.948892866597326,2.504000537462624,True,False,True,False,near_tie,0.9802852576343494
+1:604:181002,4e,1,0-3|1-2,70.83806349063485,29.13186262040026,2.1375736902684617,False,True,False,True,near_tie,0.9802852576343494
+1:608:182172,4e,0,0-2|1-3,49.860813134607525,40.20136390289388,1.8784217629560092,False,False,True,True,rule_dependent,0.7634250851188012
+1:608:182172,4e,1,0-3|1-2,53.302132565945286,32.20172209827109,2.067316488482649,True,True,False,False,rule_dependent,0.7634250851188012

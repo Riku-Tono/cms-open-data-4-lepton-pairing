@@ -1,0 +1,3 @@
+channel,denominator_complete_cases,event_qc_pass,candidates_hybrid_d_lin_le_3,candidate_count_review_trigger_total,covariance_failures,electron_direction_rows,electron_direction_failures,jacobian_failures,branch_failures,minimum_centre_internal_gap_gev,minimum_stencil_internal_gap_gev
+4e,32,24,1,False,0,128,11,0,0,0.2759581267349063,0.275747180365947
+4mu,59,59,1,False,0,0,0,0,0,0.7296813705516314,0.7293852158701952

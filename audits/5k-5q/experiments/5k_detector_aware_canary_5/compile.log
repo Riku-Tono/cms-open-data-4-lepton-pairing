@@ -1,0 +1,26 @@
+>> Local Products Rules ..... started
+>> Local Products Rules ..... done
+>> Building CMSSW version CMSSW_5_3_32 ----
+>> Entering Package Stage4/DetectorAwareCanary5
+>> Creating project symlinks
+Entering library rule at src/Stage4/DetectorAwareCanary5/plugins
+>> Compiling edm plugin /code/CMSSW_5_3_32/src/Stage4/DetectorAwareCanary5/plugins/DetectorAwareCanary5Analyzer.cc 
+>> Building edm plugin tmp/slc6_amd64_gcc472/src/Stage4/DetectorAwareCanary5/plugins/Stage4DetectorAwareCanary5Auto/libStage4DetectorAwareCanary5Auto.so
+Leaving library rule at src/Stage4/DetectorAwareCanary5/plugins
+@@@@ Running edmWriteConfigs for Stage4DetectorAwareCanary5Auto
+--- Registered EDM Plugin: Stage4DetectorAwareCanary5Auto
+>> Leaving Package Stage4/DetectorAwareCanary5
+>> Package Stage4/DetectorAwareCanary5 built
+>> Subsystem Stage4 built
+>> Local Products Rules ..... started
+>> Local Products Rules ..... done
+gmake[1]: Entering directory `/code/CMSSW_5_3_32'
+@@@@ Refreshing Plugins:edmPluginRefresh
+>> Creating project symlinks
+>> Done generating edm plugin poisoned information
+>> Done python_symlink
+>> Compiling python modules cfipython/slc6_amd64_gcc472
+>> Compiling python modules python
+>> All python modules compiled
+>> Pluging of all type refreshed.
+gmake[1]: Leaving directory `/code/CMSSW_5_3_32'

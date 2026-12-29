@@ -1,0 +1,46 @@
+{
+  "status": "success_stop_after_top10",
+  "events": 10,
+  "legacy_vs_allmother_changed": 0,
+  "legacy_vs_copycollapsed_changed": 0,
+  "allmother_ambiguous_events": 0,
+  "z_copy_component_events": 10,
+  "max_z_all_daughters_relative_component_residual_double_counted": 1.000000132458381,
+  "max_z_copy_only_relative_component_residual": 0.0,
+  "max_z_decay_daughters_excluding_copies_relative_component_residual": 1.3245838099401967e-07,
+  "z_rows_where_copy_and_decay_paths_each_conserve": 20,
+  "mass_rule_differs_from_legacy": 10,
+  "status_flags_available": false,
+  "primary_classification": {
+    "A": 0,
+    "B": 0,
+    "C": 10,
+    "D": 0
+  },
+  "runtime": {
+    "elapsed_wall_clock": "2:33.32",
+    "maximum_resident_set_kbytes": 361448,
+    "file_system_inputs_counter": 158197,
+    "path_visits": 10,
+    "network_bytes_recorded": false,
+    "network_byte_values_found": [],
+    "network_note": "No trustworthy XRootD byte counter was found in the log."
+  },
+  "initial_failed_attempt_runtime": {
+    "elapsed_wall_clock": "0:20.07",
+    "maximum_resident_set_kbytes": 353484,
+    "file_system_inputs_counter": 400269,
+    "path_visits": null,
+    "network_bytes_recorded": false,
+    "network_byte_values_found": [],
+    "network_note": "No trustworthy XRootD byte counter was found in the log."
+  },
+  "graph_audit": {
+    "gen_particle_rows": 5838,
+    "relation_rows": 13436,
+    "unresolved_relative_indices": 0,
+    "mother_edges_without_daughter_reciprocal": 0,
+    "daughter_edges_without_mother_reciprocal": 0
+  },
+  "scope_stop": "No 42-event run or additional analysis was performed."
+}

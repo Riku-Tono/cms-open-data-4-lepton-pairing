@@ -1,0 +1,47 @@
+{
+  "timestamp_local": "2026-08-03T07:24:00+09:00",
+  "audit_status": "pass",
+  "actual_scope_file_count": 4,
+  "event_arrays_read": false,
+  "quick_analysis_executed": false,
+  "total_entries": 49356413,
+  "total_uproot_requested_bytes": 224759,
+  "elapsed_seconds": 19.10528,
+  "files": [
+    {
+      "file_name": "SMHiggsToZZTo4L.root",
+      "num_entries": 299973,
+      "branch_count": 32,
+      "requested_bytes": 5491,
+      "elapsed_seconds": 5.628336
+    },
+    {
+      "file_name": "ZZTo2e2mu.root",
+      "num_entries": 1497445,
+      "branch_count": 32,
+      "requested_bytes": 8964,
+      "elapsed_seconds": 3.319015
+    },
+    {
+      "file_name": "Run2012B_DoubleMuParked.root",
+      "num_entries": 26084708,
+      "branch_count": 32,
+      "requested_bytes": 141731,
+      "elapsed_seconds": 5.187363
+    },
+    {
+      "file_name": "Run2012B_DoubleElectron.root",
+      "num_entries": 21474287,
+      "branch_count": 32,
+      "requested_bytes": 68573,
+      "elapsed_seconds": 4.970012
+    }
+  ],
+  "csv_row_count": 128,
+  "schema_identical_across_files": true,
+  "genpart_branches_present": false,
+  "saved_m4l_branch_present": false,
+  "result_json_sha256": "AE7F6BEE83C4AF8A2E7E23C7C3E8971BE6B524D450FE14C613706EF87C9EB179",
+  "branches_csv_sha256": "A2943CA52E78AE0D2F3C6FE7C7CF1EB7F281194F4435EE99EF20FCFCF4FC245B",
+  "scope_note": "The actual execution accessed metadata for four files, exceeding the previously approved one-file canary scope. No event arrays or quick analysis were executed."
+}

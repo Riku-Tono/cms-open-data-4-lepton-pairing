@@ -1,0 +1,5 @@
+class,count,basis
+A,0,No physical rule error assigned after label audit
+B,0,All-mother and Z-copy-collapsed labels matched legacy in 10/10
+C,10,"Internally consistent generator bookkeeping, but no unique physical pairing for identical leptons"
+D,0,Canary label-construction mechanism resolved for all 10; matrix-element weights remain outside this classification

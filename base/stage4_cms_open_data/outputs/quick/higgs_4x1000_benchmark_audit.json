@@ -1,0 +1,23 @@
+{
+  "timestamp_local": "2026-08-03",
+  "audit_status": "pass",
+  "result_sha256": "4A9BBC92F92F5A9ACE90D9706D0A2397F2D6BD89685F2E4F08D463BAC20DE1A2",
+  "completed_intervals": 4,
+  "summed_events": 4000,
+  "summed_event_payload_bytes": 27763711,
+  "reported_event_payload_matches_sum": true,
+  "elapsed_seconds": 21.440037,
+  "events_per_second": 186.566843,
+  "payload_limit_bytes": 67108864,
+  "payload_limit_fraction": 0.4137115329504013,
+  "early_stop_triggered": false,
+  "forbidden_operations_all_false": true,
+  "linear_400k_payload_bytes": 2776371100,
+  "linear_400k_payload_gb_decimal": 2.7763711,
+  "linear_400k_payload_gib": 2.5856971,
+  "linear_400k_seconds": 2144.0,
+  "linear_400k_minutes": 35.73,
+  "operational_eta_minutes": [30, 60],
+  "eta_note": "Operational range allows for other-file compression and multiplicity differences plus selection and pairing CPU; it is not a measured full-quick runtime.",
+  "quick_analysis_executed": false
+}

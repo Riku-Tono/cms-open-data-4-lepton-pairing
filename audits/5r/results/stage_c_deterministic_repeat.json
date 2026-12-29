@@ -1,0 +1,9 @@
+{
+  "comparison_passes": 2,
+  "deterministic_repeat_match": true,
+  "full_rows_and_summary_exact_match": true,
+  "prediction_semantic_parse_count": 1,
+  "same_in_memory_inputs": true,
+  "status": "PASS",
+  "target_semantic_parse_count": 1
+}

@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "checks": {
+    "failure_csv_row_count": 42,
+    "failure_csv_unique_event_count": 42,
+    "fixed_events_exact": true,
+    "fixed_event_count": 42,
+    "fixed_file_exact": true,
+    "fixed_file_url_count": 1,
+    "max_events_42": true,
+    "events_to_process_enabled": true,
+    "no_skip_to_larger_run": true
+  },
+  "config_sha256": "041D87551A93257F4CAC5E00D22FBD0192C9FFAFA8EACB15844CDA91C8BBE517",
+  "failures_csv_sha256": "7A61F8C3DED50FD41FF3E1942E5D6ACCAD35D5F18587FDF39ABE4EFA99593D0C"
+}

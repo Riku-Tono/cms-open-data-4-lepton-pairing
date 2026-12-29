@@ -1,0 +1,66 @@
+{
+  "candidate_count": 2,
+  "candidate_count_review_trigger": false,
+  "candidate_event_ids": [
+    "1:604:181002",
+    "1:608:182137"
+  ],
+  "candidate_rule": "both passes QC PASS AND event repeat match AND finite hybrid d_lin <= 3",
+  "channel_summary": [
+    {
+      "candidates": 1,
+      "channel": "4e",
+      "covariance_failures": 0,
+      "direction_failures": 8,
+      "events": 32,
+      "fail": 8,
+      "hybrid_d_lin_max": 74.47903569255385,
+      "hybrid_d_lin_median": 19.41182425497213,
+      "hybrid_d_lin_min": 0.7722660296372478,
+      "hybrid_minus_pt_only_median": -0.0019280338752425408,
+      "jacobian_failures": 0,
+      "jacobian_max_component_abs_difference_max": 7.739790142125003e-09,
+      "na": 0,
+      "pass": 24,
+      "stencil_switch_events": 0
+    },
+    {
+      "candidates": 1,
+      "channel": "4mu",
+      "covariance_failures": 0,
+      "direction_failures": 0,
+      "events": 59,
+      "fail": 0,
+      "hybrid_d_lin_max": 111.06395859921491,
+      "hybrid_d_lin_median": 35.43086745164679,
+      "hybrid_d_lin_min": 1.6074064072813992,
+      "hybrid_minus_pt_only_median": -0.008626880176574758,
+      "jacobian_failures": 0,
+      "jacobian_max_component_abs_difference_max": 1.737347687935653e-08,
+      "na": 0,
+      "pass": 59,
+      "stencil_switch_events": 0
+    }
+  ],
+  "deterministic_rerun_match": true,
+  "event_status_counts": {
+    "FAIL": 8,
+    "NA": 0,
+    "PASS": 83
+  },
+  "exact_score_evaluations": 4550,
+  "job_integrity_status": "PASS",
+  "nonlinear_execution_performed": false,
+  "postprocessing_exact_score_evaluations": 0,
+  "postprocessing_note": "Separated electron direction failures from covariance status; no score rerun.",
+  "runtime": {
+    "numpy": "2.5.0",
+    "pandas": "3.0.3",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+    "scipy": "1.18.0",
+    "uproot": "5.7.5"
+  },
+  "sha_audit_pass": true,
+  "wall_seconds": 18.394805799995083
+}

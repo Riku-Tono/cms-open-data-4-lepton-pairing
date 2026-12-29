@@ -1,0 +1,20 @@
+{
+  "comparison_passes": 2,
+  "deterministic_repeat_match": true,
+  "exact_score_evaluations": 0,
+  "failure_reason": null,
+  "fixed_event_count": 16,
+  "input_manifest_sha256": "4AE558762006729A449CFF5835F2D8D8679732868BC13DE8E98832F2B46FB456",
+  "pairing_score_calls": 0,
+  "prediction_generation_count": 0,
+  "prediction_semantic_parse_count": 1,
+  "primary_paired_event_count": 14,
+  "result_artifacts_sealed": true,
+  "stage": "C_fixed_paired_comparison",
+  "status": "PASS",
+  "target_generation_count": 0,
+  "target_semantic_parse_count": 1,
+  "wall_clock_hard_cap_seconds": 10.0,
+  "wall_clock_seconds": 0.1276307999942219,
+  "wall_clock_within_cap": true
+}

@@ -1,0 +1,7 @@
+sample,channel,final_hybrid_QC_PASS_denominator,d_lin_le_3_candidate_count,screening_yield_k_over_n_QC,wilson_95_lower,wilson_95_upper,direction_FAIL_in_denominator,comparison_role
+independent,4e,37,0,0.0,-6.938893903907228e-18,0.09405782583720251,False,primary_independent_file_result
+independent,4mu,59,1,0.01694915254237288,0.0029982339183556445,0.08995725964142297,False,primary_independent_file_result
+independent,total,96,1,0.010416666666666666,0.0018411702168162486,0.056666176227157854,False,primary_independent_file_result
+original,4e,24,1,0.041666666666666664,0.0073934561655057685,0.20241806478655938,False,descriptive_original_reference
+original,4mu,59,1,0.01694915254237288,0.0029982339183556445,0.08995725964142297,False,descriptive_original_reference
+original,total,83,2,0.024096385542168676,0.006633166140727599,0.08366309243416317,False,descriptive_original_reference

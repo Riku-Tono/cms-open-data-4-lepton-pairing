@@ -1,0 +1,4 @@
+header=/cvmfs/cms.cern.ch/slc6_amd64_gcc472/cms/cmssw/CMSSW_5_3_32/src/DataFormats/HepMCCandidate/interface/GenParticle.h
+status_method=inherited Candidate::status()
+status_flags_api=absent
+cf6d8744a3d851fa19ceed559aa203196da08be1355c2487397af1b1a2933c64  /cvmfs/cms.cern.ch/slc6_amd64_gcc472/cms/cmssw/CMSSW_5_3_32/src/DataFormats/HepMCCandidate/interface/GenParticle.h

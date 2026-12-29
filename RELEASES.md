@@ -1,38 +1,101 @@
-# Releases
+# Reproducing version 3.1.0
 
-This project records the progression from an artificial four-particle decay study to a CMS Open
-Data four-lepton pairing audit. The current reproducible package is Stage 4. Earlier stages are
-preserved as ZIP release assets rather than expanded in the main repository.
+The [GitHub release](https://github.com/Riku-Tono/cms-open-data-4-lepton-pairing/releases/tag/v3.1.0)
+provides a full ZIP and its SHA-256 checksum. The Git snapshot contains everything
+needed for the saved-table checks and fixed-16 numerical replay. The full ZIP adds
+the original Stage 3 event arrays. The [research report](RESEARCH.md) explains the
+event selections, calculations and limitations.
 
-## 1. Quick reproduction
+| Goal | Requirements |
+|---|---|
+| Check published values from saved tables | Python 3.13, standard library only |
+| Recalculate the 16-event predictions and targets | Local ROOT extract and CSVs in [audits/5r](audits/5r/), pinned Python packages |
+| Rebuild Stage 3 truth ranks | [Full ZIP](https://github.com/Riku-Tono/cms-open-data-4-lepton-pairing/releases/download/v3.1.0/cms-open-data-4-lepton-pairing-v3.1.0.zip) with 280 NPZ files |
+| Regenerate the artificial samples | Generators, tests and configuration in [toy](toy/) |
+| Repeat CMS reconstruction from source datasets | CERN Open Data access and the [Stage 4 environment](base/stage4_cms_open_data/README.md) |
+| Repeat the matrix-element calculation | [JHUGenMELA study](audits/5k-5q/experiments/5n_mela_interference_101/REPORT.md), external dependencies and a matching JHUGenerator distribution |
 
-Download and extract `cms-open-data-stage4-reproduction-2026-08-04.zip`, then verify its SHA-256
-against `cms-open-data-stage4-reproduction-2026-08-04.sha256.txt`.
+Download the ZIP and its adjacent `.sha256` file together. From the download
+directory, run `sha256sum -c cms-open-data-4-lepton-pairing-v3.1.0.zip.sha256`
+or compare the PowerShell result of `Get-FileHash cms-open-data-4-lepton-pairing-v3.1.0.zip`
+with the text file. Extract to a short path on Windows. Run calculations that
+overwrite outputs in a separate working copy.
 
-For the Python-side checks:
+## Check the saved observations
+
+Run these commands from the root of the checkout or extracted directory.
 
 ```bash
-cd stage4_cms_open_data
-python -m venv .venv
-source .venv/bin/activate          # Windows PowerShell: .venv\Scripts\Activate.ps1
+python check_results.py
+python audits/5k-5q/verify.py
+python audits/5r/verify_package.py --records-only
+```
+
+The first command checks toy metrics, reconstructs the 59/101 agreement count,
+checks all 42 mismatch records, recomputes the interference comparison and
+compares the 14 paired predictions with their targets. The other commands check
+the [follow-up studies](audits/5k-5q/README.md) and [fixed-16 records](audits/5r/README.md).
+These checks read saved data. They do not generate new CMS events or reproduce
+the original chronological separation between prediction and target generation.
+
+## Replay the fixed-16 calculation
+
+Use Python 3.13 in a fresh virtual environment. After installing the packages
+the replay works offline.
+
+```bash
+python -m pip install -r audits/5r/requirements.txt
+python audits/5r/verify_package.py
+```
+
+Expect 160 prediction-stage evaluations and 1,228 target-stage evaluations
+across two passes. The comparison uses no new evaluations. Fifteen of the 16
+events had predictions and 14 had targets. The fixed intersection contains
+eight four-electron and six four-muon events. See the
+[comparison](audits/5r/results/stage_c_comparison.csv) for both missing outcomes.
+
+## Stages 1–3
+
+Use a separate Python environment. The [toy guide](toy/REPRODUCTION.md) explains
+the full grid and benchmark. The full ZIP adds 252,507,560 bytes of event arrays
+under `toy/outputs/stage3/events/`. The [individual hashes](toy/EVENT_SHA256SUMS)
+identify the same 280 NPZ files as the original Stage 3 release.
+
+```bash
+cd toy
 python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+# With the full arrays, in a disposable copy
+python stage3_postprocess.py
+```
+
+## Stage 4
+
+In another fresh environment, start from the repository root.
+
+```bash
+cd base/stage4_cms_open_data
+python -m pip install -r requirements.txt
+python -m unittest test_quick_local -v
 python -m unittest discover -s truth_validation/tests -v
 ```
 
-For the AODSIM truth-validation run:
+Read the [base guide](base/README.md) for the saved ROOT extracts, pairing
+audits and the missing `quick_matchings.csv` intermediate. Regenerating the
+intermediate requires the remote quick run. The [truth-validation guide](base/stage4_cms_open_data/truth_validation/README.md)
+gives the build steps for `CMSSW_5_3_32` with global tag `START53_V27::All`.
+Run the 100-event benchmark and review runtime and XRootD behaviour before
+running `cmsRun configs/truth_fixed_1000_cfg.py` from `truth_validation/`.
+The benchmark and full configuration use fixed inputs. A local replay of saved
+extracts does not exercise the original remote transfer or detector reconstruction.
 
-1. Prepare `CMSSW_5_3_32` with global tag `START53_V27::All`.
-2. Copy and compile the analyzer as described in `truth_validation/README.md`.
-3. Run `truth_validation/run_benchmark_100.sh` first.
-4. Review the benchmark runtime, environment, and XRootD behaviour.
-5. Only then, from `truth_validation/`, run `cmsRun configs/truth_fixed_1000_cfg.py` in the
-   documented CMSSW setup and postprocess the ROOT output.
+For the [follow-up experiments](audits/5k-5q/), distinguish original run
+contracts from portable verification. The MELA build uses an externally obtained
+`JHUGenerator.v7.5.6.tar.gz`. Compare it against the [recorded source digest](audits/5k-5q/experiments/5n_mela_interference_101/source_provenance.txt)
+before building. The source datasets, CMS software distribution, external MELA
+distribution and Python environments are separate dependencies.
 
-The saved reports and compact outputs can be inspected without downloading the complete CMS input
-datasets. A full rerun requires network access to CERN Open Data and the documented CMS software
-environment.
-
-## 2. CERN Open Data locations
+## CERN Open Data
 
 ### Reduced NanoAOD analysis and inputs
 
@@ -48,7 +111,7 @@ environment.
   [Run2012C, record 12368](https://opendata.cern.ch/record/12368)
 
 The corresponding XRootD URIs and fixed quick-run selection are stored in
-`stage4_cms_open_data/manifests/datasets.csv`.
+[dataset manifest](base/stage4_cms_open_data/manifests/datasets.csv).
 
 ### AODSIM truth-validation input
 
@@ -64,45 +127,22 @@ The corresponding XRootD URIs and fixed quick-run selection are stored in
 root://eospublic.cern.ch//eos/opendata/cms/MonteCarlo2012/Summer12_DR53X/SMHiggsToZZTo4L_M-125_8TeV-powheg15-JHUgenV3-pythia6/AODSIM/PU_S10_START53_V19-v1/10000/029D759D-6CD9-E211-B3E2-1CC1DE041FD8.root
 ```
 
-## 3. Version history
+## Release history
 
-| Tag | Release asset | Summary |
-|---|---|---|
-| `v0.1-toy-baseline` | `v0.1-stage1-toy-project.zip` | Artificial direct-vs-sequential four-particle decay baseline |
-| `v0.2-toy-stage2` | `v0.2-stage2-toy-project.zip` | Width, merging, conditional/domain-shift, and rare-signal extensions |
-| `v0.3-toy-stage3` | `v0.3-stage3-toy-project-full.zip` | Full toy information-loss study, including generated event arrays |
-| `v0.4-pairing-audit` | `v0.4-failure-atlas-101.zip` | Failure atlas for the fixed 101 same-flavour simulated events |
-| `v0.5-label-audit` | `v0.5-label-validity-audit-101.zip` | Audit of generator-ancestry label validity |
-| `v0.6-ancestry-canary` | `v0.6-top10-label-canary.zip` | Full ancestry checks for ten selected events |
-| `v0.7-stability-audit` | `v0.7-minimum-observable-perturbation-101.zip` | Numerical pairing-stability audit |
-| `v1.0.0-stage4-reproduction` | `cms-open-data-stage4-reproduction-2026-08-04.zip` | Current Stage 4 code, fixed configuration, saved compact outputs, and derived audits |
+These tags identify the original releases. This edition consolidates
+their research results, translates the supporting material and provides portable
+checks. For historical files use the checksums of their respective release assets.
+The [MIT license](LICENSE) covers this project's software. Each upstream dataset
+and software package retains its own terms.
 
-The current Stage 4 reproduction ZIP has SHA-256:
-
-```text
-20A6295EFAD0F6CCE491EA0933C17857A028CF657BE9013DC6350DE504670FE4
-```
-
-Two unversioned `legacy-reference-bundle-*.zip` files preserve the original collected handoff
-materials. They are archival convenience bundles, not additional scientific versions.
-
-## 4. Important notes
-
-- Stages 1–3 are artificial toy studies. They do not establish experimental sensitivity or the
-  existence of a physical process.
-- The reduced NanoAOD files do not provide the generator ancestry needed for the truth-pairing
-  comparison. The fixed AODSIM sample is used for that separate validation.
-- Generator ancestry is simulation bookkeeping. For identical-flavour four-lepton final states it
-  is not guaranteed to be the unique physically observable history.
-- The saved 120–130 GeV real-data candidates are plumbing and sanity checks, not identified Higgs
-  events and not a significance measurement.
-- Run the 100-event benchmark before the fixed 1,000-event CMSSW job. Do not silently change the
-  dataset, file, event count, matching threshold, or global tag.
-- Virtual environments, package caches, full CMS datasets, and CMSSW installations are not bundled.
-  Rebuild them from the documented requirements.
-- `quick_matchings.csv` was not available in the final local source tree and is treated as a
-  regenerable intermediate. The fixed `quick_candidates.csv` used by the saved downstream audits is
-  included.
-- Cite the CERN Open Data records and DOIs used. CERN and CMS do not endorse this independent work.
-- Data and upstream analysis records have their own stated licenses. A separate license must be
-  selected for this repository; do not infer the repository license from the CERN records.
+| GitHub tag | Content |
+|---|---|
+| [v3.1.0](https://github.com/Riku-Tono/cms-open-data-4-lepton-pairing/releases/tag/v3.1.0) | English research archive, saved-table checks, numerical replay and full Stage 3 arrays in the release ZIP |
+| [v3.0_5r](https://github.com/Riku-Tono/cms-open-data-4-lepton-pairing/releases/tag/v3.0_5r) | Fixed-16 quadratic predictions and numerical targets (§5r) |
+| [v2.0_5k–5q](https://github.com/Riku-Tono/cms-open-data-4-lepton-pairing/releases/tag/v2.0_5k%E2%80%935q) | Uncertainty, ancestry, interference, covariance and pilot studies (§§5k–5q) |
+| [v1.0-stage4-reproduction](https://github.com/Riku-Tono/cms-open-data-4-lepton-pairing/releases/tag/v1.0-stage4-reproduction) | Stage 4 reproduction through the gradient audit |
+| [v1.0-stage4-current-full](https://github.com/Riku-Tono/cms-open-data-4-lepton-pairing/releases/tag/v1.0-stage4-current-full) | Stage 4 consolidated baseline |
+| [v0.4-stage4-early-audits](https://github.com/Riku-Tono/cms-open-data-4-lepton-pairing/releases/tag/v0.4-stage4-early-audits) | First audits of pairing and ancestry |
+| [v0.3-stage3-full](https://github.com/Riku-Tono/cms-open-data-4-lepton-pairing/releases/tag/v0.3-stage3-full) | Full Stage 3 toy project with 280 compressed event arrays |
+| [v0.2-stage2](https://github.com/Riku-Tono/cms-open-data-4-lepton-pairing/releases/tag/v0.2-stage2) | Stage 2 toy extensions |
+| [v0.1-stage1](https://github.com/Riku-Tono/cms-open-data-4-lepton-pairing/releases/tag/v0.1-stage1) | Stage 1 artificial decays |

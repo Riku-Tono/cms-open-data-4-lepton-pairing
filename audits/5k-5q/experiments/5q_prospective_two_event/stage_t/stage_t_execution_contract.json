@@ -1,0 +1,115 @@
+{
+  "job_name": "prospective-two-event-quadratic-ray-audit-stage-t-v1",
+  "status": "AWAITING_STAGE_T_EXECUTION_APPROVAL",
+  "stage": "T_exact_target_generation_precomparison",
+  "prepared_exact_ray_score_evaluations": 0,
+  "prepared_targets_generated": 0,
+  "events": [
+    "1:120:35923",
+    "1:120:35961"
+  ],
+  "channels": {
+    "1:120:35923": "4e",
+    "1:120:35961": "4mu"
+  },
+  "passes": [
+    "fixed_run_1",
+    "deterministic_rerun_2"
+  ],
+  "candidate_substitution_allowed": false,
+  "additional_candidates_allowed": false,
+  "prediction_semantic_parse_allowed": false,
+  "prediction_opaque_sha_verification_required": true,
+  "prediction_binary_sha_reads_expected": 2,
+  "prediction_and_target_joint_read_allowed": false,
+  "comparison_allowed": false,
+  "stage_c_allowed": false,
+  "slsqp_allowed": false,
+  "alternate_direction_allowed": false,
+  "step_size_scan_allowed": false,
+  "readme_update_allowed": false,
+  "event_score_evaluation_definition": "One event-level scalar g evaluation at one displacement point; each evaluation computes two fixed OSSF matching scores.",
+  "event_score_hard_cap": 204,
+  "pairing_score_call_hard_cap": 408,
+  "first_forbidden_event_score_evaluation": 205,
+  "actual_evaluations_may_be_below_cap": true,
+  "wall_clock_hard_cap_seconds": 30.0,
+  "eta_seconds_including_import_io_and_sealing": [
+    3.0,
+    5.0
+  ],
+  "fixed_scale_sequence": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "scale_above_256_allowed": false,
+  "first_sign_reversal_only": true,
+  "sign_reversal_uses_sign_comparison_not_product": true,
+  "bisection_evaluations_after_bracket": 40,
+  "zero_midpoint_assigned_to_high_side": true,
+  "endpoint_audit_evaluations": 1,
+  "origin_matching_rule": {
+    "score_model_init_matching_score_calls": 0,
+    "baseline_selected_inside_ledger_authorized_origin_evaluation": true,
+    "baseline_reselection_after_origin_allowed": false
+  },
+  "frozen_ray_gates": {
+    "g0_ieee754_exact_reproduction": true,
+    "d_lin_absolute_tolerance_sigma": 5e-12,
+    "covariance_gate_required": true,
+    "analytic_jacobian_gate_required": true,
+    "branch_gate_required": true,
+    "direction_gate_required": true,
+    "minimum_internal_gap_gev": 1e-8,
+    "minimum_selected_abs_mass_minus_mz_gev": 1e-8,
+    "mass_minus_mz_sign_unchanged": true
+  },
+  "event_na_rules": [
+    "no sign reversal through scale 256",
+    "active-pair switch",
+    "cusp or tie",
+    "selected mass-minus-MZ sign change",
+    "smoothness failure"
+  ],
+  "job_fail_rules": [
+    "evaluator exception",
+    "non-finite score",
+    "input or SHA mismatch",
+    "frozen-ray reproduction failure",
+    "score cap exceeded",
+    "wall cap exceeded",
+    "deterministic repeat mismatch",
+    "prediction numerical parse detected"
+  ],
+  "deterministic_repeat_exact_required": true,
+  "required_approval_invocation": "python run_stage_t_targets.py --execute-approved",
+  "required_approval_artifact": "STAGE_T_EXECUTION_APPROVAL.json",
+  "result_files_must_be_absent_before_execution": [
+    "stage_t_score_ledger.jsonl",
+    "stage_t_ray_scores.csv",
+    "exact_ray_targets_precomparison.json",
+    "exact_ray_targets_precomparison.sha256",
+    "stage_t_deterministic_repeat.json",
+    "stage_t_execution_integrity.json",
+    "stage_t_artifact_sha256.txt"
+  ],
+  "plan_sha256": "444358C8D173F06479C27D1214F589033B01B00F85443FC6542F0AC0D79B784A",
+  "runner_sha256": "A1002831A8A4E07BBFE95DC6C94877A775364136C2021B6A57CC1F93CA767001",
+  "kernel_sha256": "857B32BC743A8638692FB01690C33B86C0B52A8D95FBC58172C7EE934B1C2005",
+  "runtime_isolation_audit_sha256": "17D58024DA50D144F1A5503D38CE79FD4CCF9B5E5E6157ABA0B6BFC45840BF91",
+  "forbidden_reference_audit_sha256": "1BB5F1235AB9E4D6F92CA2DB63513C285A5B308DDDA65744E6BE019EF477712F",
+  "stage_p_prediction_sha256": "EFF53FB41D60537E75670413DE9DEE25035FB12A20AEE0223ED446AA2AD5A19E",
+  "stage_p_prediction_sha_sidecar_sha256": "5251A4CA16BC45CB432EC9464A025C05445CC33A2D31571401076A8C14812D56",
+  "stage_p_execution_integrity_sha256": "3B138634C8BB2ED4370DA36096D00CF05F1BAD6D7C7F1F85D989287BAA29EE50",
+  "stage_p_deterministic_repeat_sha256": "A67994A13A5F52B6ED8CC6B505A28E9AB101DBC18F3713D0D24690A6D4618EB1",
+  "stage_p_candidate_selection_sha256": "103BED76019A4D54A07ED286FA4814DD49257BF307205C926C1B40E05F0A2EF9",
+  "stage_p_input_manifest_sha256": "A2B723D64A7086857A56224233172607EAC35D4A9A9D898D5867B1F21EFEDD5A",
+  "stage_p_artifact_manifest_sha256": "C54A23C9C2403E3384FAECD85DC03111B9E67BB42F62FAED8EB6E907040E21CE"
+}

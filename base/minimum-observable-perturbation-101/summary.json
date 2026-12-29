@@ -1,0 +1,118 @@
+{
+  "status": "success",
+  "fixed_events": 101,
+  "channels": {
+    "4mu": 59,
+    "4e": 42
+  },
+  "mass_reproduction_max_error_gev": 4.991562718714704e-13,
+  "minimum_boundary_summary": {
+    "on_shell_z": {
+      "common_pt": {
+        "boundaries_found": 6,
+        "median": 0.16712982401131452,
+        "minimum": 0.13375251243003214
+      },
+      "single_pt": {
+        "boundaries_found": 5,
+        "median": 0.047888887988133025,
+        "minimum": 0.024418617419179434
+      },
+      "single_eta": {
+        "boundaries_found": 5,
+        "median": 0.05327608329351584,
+        "minimum": 0.028741364737898775
+      },
+      "single_phi": {
+        "boundaries_found": 3,
+        "median": 0.060389467425554996,
+        "minimum": 0.048715430705005947
+      }
+    },
+    "symmetric_mass_cost": {
+      "common_pt": {
+        "boundaries_found": 17,
+        "median": 0.17720647124829933,
+        "minimum": 0.09341211359270608
+      },
+      "single_pt": {
+        "boundaries_found": 7,
+        "median": 0.10435173879581051,
+        "minimum": 0.0551793353938509
+      },
+      "single_eta": {
+        "boundaries_found": 2,
+        "median": 0.05639427858338012,
+        "minimum": 0.025210479759235585
+      },
+      "single_phi": {
+        "boundaries_found": 1,
+        "median": 0.02231491817797971,
+        "minimum": 0.02231491817797971
+      }
+    },
+    "compact_delta_r": {
+      "common_pt": {
+        "boundaries_found": 0,
+        "median": null,
+        "minimum": null
+      },
+      "single_pt": {
+        "boundaries_found": 0,
+        "median": null,
+        "minimum": null
+      },
+      "single_eta": {
+        "boundaries_found": 3,
+        "median": 0.0440040258644891,
+        "minimum": 0.021773237230622394
+      },
+      "single_phi": {
+        "boundaries_found": 6,
+        "median": 0.06961786720331893,
+        "minimum": 0.03918972314304465
+      }
+    }
+  },
+  "compact_pt_structural_invariance_rows": 202,
+  "boundary_sign_change_checks": {
+    "passed": 55,
+    "total": 55
+  },
+  "input_sha256": {
+    "truth_leptons.csv": "22E43C7E1B4C4CB697665804F1275EAA9D3DB9A02C5D21E0C3954DA1BCD18E6E",
+    "truth_matchings.csv": "098EE259C5C25ABFBE31E77B92B3F0C7F85F7DE3E5AD6D764598C633EEFEE7BA"
+  },
+  "protocol": {
+    "interpretation": "Artificial numerical perturbation audit; not a CMS resolution or covariance model.",
+    "minimum_search": {
+      "common_pt_fraction_bound": 0.2,
+      "single_lepton_pt_fraction_bound": 0.2,
+      "single_lepton_eta_phi_rad_bound": 0.1,
+      "root_grid_points_per_sign": 180
+    },
+    "flip_rate_trials": {
+      "pt_widths_fraction": [
+        0.001,
+        0.002,
+        0.005,
+        0.01,
+        0.02
+      ],
+      "eta_phi_widths_rad": [
+        0.0005,
+        0.001,
+        0.002,
+        0.005,
+        0.01
+      ],
+      "trials_per_event_width_family": 5000,
+      "seed": 20260803
+    },
+    "rules": {
+      "on_shell_z": "minimize the smaller of the two |m_pair - 91.2 GeV| values",
+      "symmetric_mass_cost": "minimize the sum of log Breit-Wigner denominators for both pair masses",
+      "compact_delta_r": "minimize mean within-pair DeltaR"
+    }
+  }
+}

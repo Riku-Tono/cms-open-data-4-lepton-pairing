@@ -1,0 +1,10 @@
+# Archived tables, inputs and code are checked byte for byte.
+* text=auto eol=lf
+/base/** -text
+/audits/** -text
+/toy/** -text
+*.png binary
+*.pdf binary
+*.root binary
+*.npz binary
+*.sh text eol=lf

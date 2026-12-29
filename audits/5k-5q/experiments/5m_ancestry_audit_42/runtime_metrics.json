@@ -1,0 +1,9 @@
+{
+  "elapsed_wall_clock": "2:26.31",
+  "maximum_resident_set_kbytes": 365260,
+  "file_system_inputs_counter": 7,
+  "path_visits": 42,
+  "network_bytes_recorded": false,
+  "network_byte_values_found": [],
+  "network_note": "No trustworthy XRootD byte counter was found in the log."
+}

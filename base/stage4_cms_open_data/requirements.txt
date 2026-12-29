@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scipy
+uproot>=5
+awkward>=2
+vector>=1
+requests>=2
+fsspec
+truststore>=0.10.4

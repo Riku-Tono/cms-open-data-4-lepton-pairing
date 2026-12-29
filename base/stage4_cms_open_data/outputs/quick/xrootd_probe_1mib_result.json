@@ -1,0 +1,20 @@
+{
+  "timestamp_local": "2026-08-03T06:56:18+09:00",
+  "status": "success",
+  "protocol": "XRootD",
+  "url": "root://eospublic.cern.ch//eos/opendata/cms/derived-data/AOD2NanoAODOutreachTool/ForHiggsTo4Leptons/SMHiggsToZZTo4L.root",
+  "requested_offset": 0,
+  "requested_bytes": 1048576,
+  "returned_bytes": 1048576,
+  "sha256": "787B6E8265E41F8D0242B94974E804980C7344BBE8BDD1CFF6C4531536C61695",
+  "first_4_bytes_ascii": "root",
+  "first_4_bytes_hex": "726F6F74",
+  "root_signature_ok": true,
+  "elapsed_seconds": 6.269561,
+  "python": "3.14.4",
+  "xrootd_client": "5.9.1-3build1",
+  "python3_xrootd": "5.9.1-3build1",
+  "payload_saved": false,
+  "network_bytes_note": "The XRootD application payload was exactly 1 MiB; protocol overhead was not measured.",
+  "scope_note": "No quick analysis or complete ROOT-file download was performed. The earlier HTTPS TLS failure remains a valid separate record."
+}

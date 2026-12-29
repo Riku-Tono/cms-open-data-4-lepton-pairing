@@ -1,0 +1,82 @@
+{
+  "status": "success",
+  "fixed_events": 101,
+  "channels": {
+    "4mu": 59,
+    "4e": 42
+  },
+  "absolute_delta_m_gev": {
+    "channel": "all",
+    "events": 101,
+    "delta_m_min_gev": 0.881724469403224,
+    "delta_m_q10_gev": 9.75225871300158,
+    "delta_m_q25_gev": 21.88293660294248,
+    "delta_m_median_gev": 36.93601018103568,
+    "delta_m_q75_gev": 49.56787616825149,
+    "delta_m_q90_gev": 61.77721335080532,
+    "delta_m_max_gev": 77.0507166524275,
+    "relative_min": 0.012360690284649319,
+    "relative_q25": 0.31148929059067754,
+    "relative_median": 0.5487533329898666,
+    "relative_q75": 0.7728069118935037,
+    "relative_max": 1.4545786214342533
+  },
+  "targets": [
+    {
+      "event_id": "1:604:181079",
+      "delta_m_gev": 0.881724469403224,
+      "relative_delta_m": 0.012360690284649319,
+      "absolute_rank": 1,
+      "relative_rank": 1,
+      "m4l_gev": 122.89677456942538
+    },
+    {
+      "event_id": "1:604:181002",
+      "delta_m_gev": 0.9149294419490843,
+      "relative_delta_m": 0.012999739387603682,
+      "absolute_rank": 2,
+      "relative_rank": 2,
+      "m4l_gev": 126.89101914045965
+    }
+  ],
+  "descriptive_correlations": {
+    "spearman_m4l_vs_delta_m": {
+      "rho": 0.19451368666278393,
+      "p_unadjusted": 0.0512755987213404
+    },
+    "spearman_abs_m4l_minus_125_vs_delta_m": {
+      "rho": -0.20888759464181714,
+      "p_unadjusted": 0.036051227685675834
+    }
+  },
+  "fixed_bins": {
+    "absolute_gev": [
+      "<1",
+      "1-2",
+      "2-5",
+      "5-10",
+      "10-20",
+      "20-40",
+      "40-60",
+      ">=60"
+    ],
+    "relative": [
+      "<2%",
+      "2-5%",
+      "5-10%",
+      "10-20%",
+      "20-40%",
+      "40-80%",
+      ">=80%"
+    ]
+  },
+  "input_sha256": {
+    "pairing_rule_scores_202.csv": "4CB779E3177E2A901D7E03E8DFC37DF5BCA503B4F22155FA318F213FB5214E72",
+    "truth_leptons.csv": "22E43C7E1B4C4CB697665804F1275EAA9D3DB9A02C5D21E0C3954DA1BCD18E6E"
+  },
+  "limitations": [
+    "Exploratory fixed 101-event M-125 signal-MC sample, not a background sideband comparison.",
+    "Relative delta m is descriptive and not a detector-covariance distance.",
+    "P-values are unadjusted exploratory descriptors, not confirmatory evidence."
+  ]
+}

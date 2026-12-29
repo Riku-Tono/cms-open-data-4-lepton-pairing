@@ -1,0 +1,109 @@
+03-Aug-2026 11:24:10 CEST  Initiating request to open file root://eospublic.cern.ch//eos/opendata/cms/MonteCarlo2012/Summer12_DR53X/SMHiggsToZZTo4L_M-125_8TeV-powheg15-JHUgenV3-pythia6/AODSIM/PU_S10_START53_V19-v1/10000/029D759D-6CD9-E211-B3E2-1CC1DE041FD8.root
+03-Aug-2026 11:24:16 CEST  Successfully opened file root://eospublic.cern.ch//eos/opendata/cms/MonteCarlo2012/Summer12_DR53X/SMHiggsToZZTo4L_M-125_8TeV-powheg15-JHUgenV3-pythia6/AODSIM/PU_S10_START53_V19-v1/10000/029D759D-6CD9-E211-B3E2-1CC1DE041FD8.root
+Begin processing the 1st record. Run 1, Event 180935, LumiSection 604 at 03-Aug-2026 11:24:41.210 CEST
+Begin processing the 2nd record. Run 1, Event 181013, LumiSection 604 at 03-Aug-2026 11:25:51.860 CEST
+Begin processing the 3rd record. Run 1, Event 181065, LumiSection 604 at 03-Aug-2026 11:25:53.038 CEST
+Begin processing the 4th record. Run 1, Event 182271, LumiSection 608 at 03-Aug-2026 11:25:54.560 CEST
+Begin processing the 5th record. Run 1, Event 183014, LumiSection 611 at 03-Aug-2026 11:25:56.311 CEST
+Begin processing the 6th record. Run 1, Event 183078, LumiSection 611 at 03-Aug-2026 11:26:02.306 CEST
+Begin processing the 7th record. Run 1, Event 183147, LumiSection 611 at 03-Aug-2026 11:26:03.771 CEST
+Begin processing the 8th record. Run 1, Event 183149, LumiSection 611 at 03-Aug-2026 11:26:05.239 CEST
+Begin processing the 9th record. Run 1, Event 184556, LumiSection 616 at 03-Aug-2026 11:26:05.840 CEST
+Begin processing the 10th record. Run 1, Event 184560, LumiSection 616 at 03-Aug-2026 11:26:39.710 CEST
+03-Aug-2026 11:26:40 CEST  Closed file root://eospublic.cern.ch//eos/opendata/cms/MonteCarlo2012/Summer12_DR53X/SMHiggsToZZTo4L_M-125_8TeV-powheg15-JHUgenV3-pythia6/AODSIM/PU_S10_START53_V19-v1/10000/029D759D-6CD9-E211-B3E2-1CC1DE041FD8.root
+
+TrigReport ---------- Event  Summary ------------
+TrigReport Events total = 10 passed = 10 failed = 0
+
+TrigReport ---------- Path   Summary ------------
+TrigReport  Trig Bit#        Run     Passed     Failed      Error Name
+TrigReport     1    0         10         10          0          0 path
+
+TrigReport -------End-Path   Summary ------------
+TrigReport  Trig Bit#        Run     Passed     Failed      Error Name
+
+TrigReport ---------- Modules in Path: path ------------
+TrigReport  Trig Bit#    Visited     Passed     Failed      Error Name
+TrigReport     1    0         10         10          0          0 audit
+
+TrigReport ---------- Module Summary ------------
+TrigReport    Visited        Run     Passed     Failed      Error Name
+TrigReport         10         10         10          0          0 audit
+TrigReport         10         10         10          0          0 TriggerResults
+
+TimeReport ---------- Event  Summary ---[sec]----
+TimeReport CPU/event = 0.023781 Real/event = 11.739591
+
+TimeReport ---------- Path   Summary ---[sec]----
+TimeReport             per event          per path-run 
+TimeReport        CPU       Real        CPU       Real Name
+TimeReport   0.023707  11.739519   0.023707  11.739519 path
+TimeReport        CPU       Real        CPU       Real Name
+TimeReport             per event          per path-run 
+
+TimeReport -------End-Path   Summary ---[sec]----
+TimeReport             per event       per endpath-run 
+TimeReport        CPU       Real        CPU       Real Name
+TimeReport        CPU       Real        CPU       Real Name
+TimeReport             per event       per endpath-run 
+
+TimeReport ---------- Modules in Path: path ---[sec]----
+TimeReport             per event      per module-visit 
+TimeReport        CPU       Real        CPU       Real Name
+TimeReport   0.023701  11.739515   0.023701  11.739515 audit
+TimeReport        CPU       Real        CPU       Real Name
+TimeReport             per event      per module-visit 
+TimeReport        CPU       Real        CPU       Real Name
+TimeReport             per event      per module-visit 
+
+TimeReport ---------- Module Summary ---[sec]----
+TimeReport             per event        per module-run      per module-visit 
+TimeReport        CPU       Real        CPU       Real        CPU       Real Name
+TimeReport   0.023701  11.739515   0.023701  11.739515   0.023701  11.739515 audit
+TimeReport   0.000060   0.000061   0.000060   0.000061   0.000060   0.000061 TriggerResults
+TimeReport        CPU       Real        CPU       Real        CPU       Real Name
+TimeReport             per event        per module-run      per module-visit 
+
+T---Report end!
+
+
+=============================================
+
+MessageLogger Summary
+
+ type     category        sev    module        subroutine        count    total
+ ---- -------------------- -- ---------------- ----------------  -----    -----
+    1 fileAction           -s file_close                             1        1
+    2 fileAction           -s file_open                              2        2
+
+ type    category    Examples: run/evt        run/evt          run/evt
+ ---- -------------------- ---------------- ---------------- ----------------
+    1 fileAction           PostEndRun                        
+    2 fileAction           pre-events       pre-events       
+
+Severity    # Occurrences   Total Occurrences
+--------    -------------   -----------------
+System                  3                   3
+	Command being timed: "cmsRun configs/top10_canary_cfg.py"
+	User time (seconds): 3.60
+	System time (seconds): 0.88
+	Percent of CPU this job got: 2%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:33.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 361448
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 113
+	Minor (reclaiming a frame) page faults: 100190
+	Voluntary context switches: 6906
+	Involuntary context switches: 21
+	Swaps: 0
+	File system inputs: 158197
+	File system outputs: 160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

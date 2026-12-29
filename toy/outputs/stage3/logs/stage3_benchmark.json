@@ -1,0 +1,30 @@
+{
+  "benchmark_runs": [
+    {
+      "model": "fixed_width_toy",
+      "width_ratio": 0.6,
+      "seconds": 2.784508599957917,
+      "event_file_bytes": 903239,
+      "conditional_auc": 0.5245638888888889,
+      "distance_rows": 27
+    },
+    {
+      "model": "phase_space_amplitude",
+      "width_ratio": 0.6,
+      "seconds": 2.664815800031647,
+      "event_file_bytes": 902735,
+      "conditional_auc": 0.5235833333333333,
+      "distance_rows": 27
+    }
+  ],
+  "full_seed_width_runs_per_model": 140,
+  "full_seed_width_runs_total": 280,
+  "estimated_compute_seconds_by_model": {
+    "fixed_width_toy": 389.83120399410836,
+    "phase_space_amplitude": 373.0742120044306
+  },
+  "plot_aggregate_io_allowance_seconds": 120,
+  "estimated_total_seconds": 882.905415998539,
+  "estimated_total_minutes": 14.715090266642315,
+  "estimated_event_bytes": 252836360
+}

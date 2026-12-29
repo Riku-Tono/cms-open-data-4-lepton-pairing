@@ -1,0 +1,29 @@
+{
+  "status": "pass",
+  "checks": {
+    "truth_events_sha256_exact": true,
+    "truth_leptons_sha256_exact": true,
+    "fixed_event_count_101": true,
+    "fixed_event_ids_unique": true,
+    "channel_counts_exact": true,
+    "selected_lepton_count_404": true,
+    "selected_type_counts_exact": true,
+    "four_selected_per_event": true,
+    "selected_keys_unique": true
+  },
+  "counts": {
+    "fixed_events": 101,
+    "channels": {
+      "4e": 42,
+      "4mu": 59
+    },
+    "selected_leptons": 404,
+    "selected_electrons": 168,
+    "selected_muons": 236
+  },
+  "input_sha256": {
+    "truth_events.csv": "431CD1DABBE8485F6A53EA37E8FE64C122AEABF6498CC497125B3894F3C30D1D",
+    "truth_leptons.csv": "22E43C7E1B4C4CB697665804F1275EAA9D3DB9A02C5D21E0C3954DA1BCD18E6E"
+  },
+  "event_manifest_sha256": "4BC5415F645E149183FFF2A2037359E490871DF0B743D99CCFADD9856FADFA04"
+}

@@ -1,0 +1,15 @@
+started_utc=2026-08-04T15:59:32Z
+scope=independent_file_same_dataset_replication
+mode=full
+raw_event_limit=1000
+fixed_file=02A8CA7F-52D9-E211-9260-1CC1DE1D1F80.root
+comparison_file=029D759D-6CD9-E211-B3E2-1CC1DE041FD8.root
+cmssw=CMSSW_5_3_32
+scram_arch=slc6_amd64_gcc472
+host_uname=Linux a28f649d61ed 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+7cf8f93b86635f7477a5b584ba9236ca3518049bc0119bc81898d693860f612c  /analysis/configs/independent_replication_cfg.py
+b50e45a9388c9c908b51183104c351c54381fc9ea9fa1dea0bff5f861d4cf83b  /analysis/cmssw/Stage4/TruthValidation/plugins/BuildFile.xml
+e5ab94158ddbd6ab2819dc42f92ff4dc75a750ac917db4fac2821626d668f841  /analysis/cmssw/Stage4/TruthValidation/plugins/TruthPairingAnalyzer.cc
+e498db20095c6753a85f52a6f0822f24177155fed13ff2420012dbe047654be5  /analysis/cmssw/Stage4/DetectorAwareCanary5/plugins/BuildFile.xml
+6defb4b7094a5d1a4b9ef830084125ccaabd6aa033c81493b9302f5685ae1ab5  /analysis/cmssw/Stage4/DetectorAwareCanary5/plugins/DetectorAwareCanary5Analyzer.cc
+ef98c068ac820ee4d1cf7602487de7791bdac4a7c4cd72d712ecb9a0b241dc86  /analysis/run_independent_replication.sh

@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "audit_kind": "static_ast_runtime_import_and_prediction_read_isolation_audit",
+  "stage_t_runner_executed": false,
+  "runtime_entrypoint": "run_stage_t_targets.py",
+  "runtime_local_graph": [
+    "run_stage_t_targets.py",
+    "stage_p_scoring_kernel.py"
+  ],
+  "ast_parsed_files": [
+    {
+      "path": "run_stage_t_targets.py",
+      "sha256": "A1002831A8A4E07BBFE95DC6C94877A775364136C2021B6A57CC1F93CA767001",
+      "imports": [
+        "__future__",
+        "csv",
+        "hashlib",
+        "json",
+        "math",
+        "os",
+        "sys",
+        "time",
+        "pathlib",
+        "numpy",
+        "pandas",
+        "stage_p_scoring_kernel"
+      ]
+    },
+    {
+      "path": "stage_p_scoring_kernel.py",
+      "sha256": "857B32BC743A8638692FB01690C33B86C0B52A8D95FBC58172C7EE934B1C2005",
+      "imports": [
+        "__future__",
+        "math",
+        "pathlib",
+        "numpy",
+        "pandas",
+        "uproot"
+      ]
+    }
+  ],
+  "allowed_runtime_import_roots": [
+    "python_standard_library",
+    "numpy",
+    "pandas",
+    "uproot",
+    "stage_p_scoring_kernel"
+  ],
+  "disallowed_runtime_imports": [],
+  "dynamic_module_loader_calls": 0,
+  "prediction_binary_sha_reads": 2,
+  "prediction_sha_sidecar_text_reads": 1,
+  "prediction_semantic_parse_calls": 0,
+  "prediction_json_load_calls": 0,
+  "prediction_read_text_calls": 0,
+  "prediction_pandas_read_calls": 0,
+  "comparison_calls": 0,
+  "stage_c_calls": 0,
+  "basis": "The final runner and copied kernel were AST-parsed without import or execution. The prediction bytes are hashed once by whole-manifest verification and once by the explicit Stage P seal check; neither path parses numerical content. The separate SHA sidecar is read as text solely to compare its stated digest and filename with the binary digest."
+}

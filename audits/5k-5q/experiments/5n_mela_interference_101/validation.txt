@@ -1,0 +1,9 @@
+result_rows=101
+input_rows=404
+unique_events=101
+structured_order_pass_events=101
+max_structured_order_abs_diff=0.0
+interf_on_equals_interf_off_events=101
+benchmark_event=1:604:181002
+benchmark_relative_interference=0.25071935829766201
+validation_status=PASS

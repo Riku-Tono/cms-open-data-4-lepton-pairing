@@ -1,0 +1,171 @@
+{
+  "status": "partial_score_cap_violation",
+  "fixed_events": [
+    "1:604:181002",
+    "1:604:181079",
+    "1:608:182137"
+  ],
+  "results": [
+    {
+      "event_id": "1:604:181002",
+      "channel": "4e",
+      "status": "success",
+      "g0_gev": 0.9149294419490843,
+      "linear_distance_sigma": 0.7722660296818091,
+      "ray_boundary_scale_vs_linear": 1.0040167312517951,
+      "ray_distance_sigma": 0.7753680147779318,
+      "iterative_distance_sigma": 0.775346554770587,
+      "iterative_minus_linear_sigma": 0.0030805250887778746,
+      "relative_iterative_minus_linear": 0.003988942890634617,
+      "final_g_gev": 0.0,
+      "kkt_relative_residual": 9.143531669033534e-07,
+      "optimizer_iterations": 13.0,
+      "optimizer_score_evaluations": 260.0,
+      "ray_score_evaluations": 43.0,
+      "total_score_evaluations": 353.0,
+      "origin_baseline_active_pair": 0.0,
+      "origin_other_active_pair": 0.0,
+      "final_baseline_active_pair": 0.0,
+      "final_other_active_pair": 0.0,
+      "branch_switched": false,
+      "message": "Optimization terminated successfully",
+      "reason": "NA",
+      "ray_final_g_gev": "NA",
+      "last_unaccepted_iterative_distance_sigma": "NA",
+      "last_unaccepted_iterative_g_gev": "NA",
+      "optimizer_iterations_before_failure": "NA"
+    },
+    {
+      "event_id": "1:604:181079",
+      "channel": "4e",
+      "status": "NA",
+      "g0_gev": "NA",
+      "linear_distance_sigma": "NA",
+      "ray_boundary_scale_vs_linear": "NA",
+      "ray_distance_sigma": "NA",
+      "iterative_distance_sigma": "NA",
+      "iterative_minus_linear_sigma": "NA",
+      "relative_iterative_minus_linear": "NA",
+      "final_g_gev": "NA",
+      "kkt_relative_residual": "NA",
+      "optimizer_iterations": "NA",
+      "optimizer_score_evaluations": "NA",
+      "ray_score_evaluations": "NA",
+      "total_score_evaluations": "NA",
+      "origin_baseline_active_pair": "NA",
+      "origin_other_active_pair": "NA",
+      "final_baseline_active_pair": "NA",
+      "final_other_active_pair": "NA",
+      "branch_switched": "NA",
+      "message": "NA",
+      "reason": "slot 3 active candidate-P4 error missing; slot 3 hybrid covariance not positive definite",
+      "ray_final_g_gev": "NA",
+      "last_unaccepted_iterative_distance_sigma": "NA",
+      "last_unaccepted_iterative_g_gev": "NA",
+      "optimizer_iterations_before_failure": "NA"
+    },
+    {
+      "event_id": "1:608:182137",
+      "channel": "4mu",
+      "status": "NA",
+      "g0_gev": 1.4069719838753372,
+      "linear_distance_sigma": 1.6074064072629093,
+      "ray_boundary_scale_vs_linear": 1.0038062239136707,
+      "ray_distance_sigma": 1.6135245559692208,
+      "iterative_distance_sigma": "NA",
+      "iterative_minus_linear_sigma": "NA",
+      "relative_iterative_minus_linear": "NA",
+      "final_g_gev": "NA",
+      "kkt_relative_residual": "NA",
+      "optimizer_iterations": "NA",
+      "optimizer_score_evaluations": "NA",
+      "ray_score_evaluations": 43.0,
+      "total_score_evaluations": 369.0,
+      "origin_baseline_active_pair": "NA",
+      "origin_other_active_pair": "NA",
+      "final_baseline_active_pair": "NA",
+      "final_other_active_pair": "NA",
+      "branch_switched": "NA",
+      "message": "NA",
+      "reason": "score evaluation limit 368 exceeded",
+      "ray_final_g_gev": -9.521272659185342e-13,
+      "last_unaccepted_iterative_distance_sigma": 1.613366841002342,
+      "last_unaccepted_iterative_g_gev": 3.296918293926865e-12,
+      "optimizer_iterations_before_failure": 16.0
+    }
+  ],
+  "pt_only_gate": [
+    {
+      "event_id": "1:604:181002",
+      "g0_gev": 0.9149294419490843,
+      "pt_projected_sigma_g_gev": 1.1845949766576553,
+      "reproduced_z": 0.7723563411779488,
+      "reference_z": 0.772356341133369,
+      "absolute_difference": 4.457978430849607e-11,
+      "tolerance": 7.72356341133369e-06,
+      "pass": true,
+      "score_evaluations": 9
+    },
+    {
+      "event_id": "1:608:182137",
+      "g0_gev": 1.4069719838753372,
+      "pt_projected_sigma_g_gev": 0.8750697970088407,
+      "reproduced_z": 1.607839727396194,
+      "reference_z": 1.607839727414928,
+      "absolute_difference": 1.8734125362129816e-11,
+      "tolerance": 1.607839727414928e-05,
+      "pass": true,
+      "score_evaluations": 9
+    }
+  ],
+  "event_availability": {
+    "1:604:181002": {
+      "usable": true,
+      "reason": "complete"
+    },
+    "1:604:181079": {
+      "usable": false,
+      "reason": "slot 3 active candidate-P4 error missing; slot 3 hybrid covariance not positive definite"
+    },
+    "1:608:182137": {
+      "usable": true,
+      "reason": "complete"
+    }
+  },
+  "direction_audit": {
+    "electrons": 8,
+    "passed": 8,
+    "max_abs_delta_eta": 1.8118753808513133e-05,
+    "max_abs_delta_phi": 0.0003650767398366561,
+    "max_delta_r": 0.00036507703453169435
+  },
+  "repeat_match": true,
+  "final_recorded_job_score_evaluations": 1480,
+  "cumulative_session_score_evaluations_estimate": 3700,
+  "score_cap_compliance": false,
+  "score_cap_violation_note": "740 evaluations in an earlier aborted fixed-condition attempt plus two 1480-evaluation two-pass jobs; no aborted-attempt result was promoted",
+  "wall_seconds": 0.33422359998803586,
+  "authorized_caps": {
+    "score_evaluations": 1494,
+    "wall_seconds": 300.0
+  },
+  "input_sha256": {
+    "experiments/5l_uncertainty_availability_101/uncertainty_availability_audit_101.root": "087C01F83E1C5BCB8252BA291840558D0D3D3757A05FF0E4C019686E646B6AB4",
+    "shared_inputs/fixed_1000_truth/truth_leptons.csv": "22E43C7E1B4C4CB697665804F1275EAA9D3DB9A02C5D21E0C3954DA1BCD18E6E",
+    "experiments/5l_uncertainty_availability_101/selected_lepton_availability_404.csv": "18D7C6AEDB904C0D765862C6BDEDE8A06FB87AB4C27F49A4F917B3E19AB0A680"
+  },
+  "limitations": [
+    "local hybrid-covariance sensitivity",
+    "not a complete detector covariance",
+    "not a global shortest distance",
+    "not a measured pairing-error probability"
+  ],
+  "runtime": {
+    "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.0",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "uproot": "5.7.5"
+  }
+}

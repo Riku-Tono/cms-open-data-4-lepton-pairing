@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "audit_kind": "static_ast_zero_score_and_sha_first_comparison_audit",
+  "stage_c_runner_executed": false,
+  "runtime_entrypoint": "run_stage_c_comparison.py",
+  "runtime_local_graph": [
+    "run_stage_c_comparison.py"
+  ],
+  "ast_parsed_files": [
+    {
+      "path": "run_stage_c_comparison.py",
+      "sha256": "B49F8DFCC58F08A4D75853430B72E699A2216814E7A65FEF509CB8818D0F7303",
+      "imports": [
+        "__future__",
+        "csv",
+        "hashlib",
+        "json",
+        "math",
+        "sys",
+        "time",
+        "pathlib"
+      ]
+    }
+  ],
+  "allowed_runtime_import_roots": [
+    "python_standard_library"
+  ],
+  "disallowed_runtime_imports": [],
+  "prediction_semantic_reads": 1,
+  "target_semantic_reads": 1,
+  "semantic_reads_before_sha_and_integrity_guards": 0,
+  "exact_score_evaluator_calls": 0,
+  "pairing_score_calls": 0,
+  "root_reads": 0,
+  "truth_csv_reads": 0,
+  "scoring_kernel_imports": 0,
+  "ray_reconstruction_calls": 0,
+  "bisection_calls": 0,
+  "optimizer_calls": 0,
+  "target_generation_calls": 0,
+  "prediction_generation_calls": 0,
+  "comparison_calculation_passes": 2,
+  "basis": "The final runner was AST-parsed without import or execution. Prediction and target read_text/json.loads sites occur once each inside the guarded parse function, which is called only after manifest, binary SHA, sidecar, artifact-manifest, and execution-integrity checks. No scoring, ROOT, truth, kernel, ray, or optimizer dependency exists."
+}

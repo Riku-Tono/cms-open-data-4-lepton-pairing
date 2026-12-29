@@ -1,0 +1,15 @@
+role,check,method,match_count,status,evidence
+stage_c_runner,score or evaluator call,AST callable-target audit,0,PASS,only a rejecting guard exists and is never invoked by comparison flow
+stage_c_runner,pairing-score call,AST callable-target audit,0,PASS,no matching or pairing scorer
+stage_c_runner,ROOT read,AST import path and call audit,0,PASS,no ROOT library or ROOT input path
+stage_c_runner,truth CSV read,AST path-flow audit,0,PASS,CSV reads are limited to manifests and writes to comparison output
+stage_c_runner,scoring kernel import,AST import audit,0,PASS,standard library imports only
+stage_c_runner,ray reconstruction,AST function and expression audit,0,PASS,no covariance gradient or ray construction
+stage_c_runner,bisection,AST function and loop-purpose audit,0,PASS,no boundary search
+stage_c_runner,optimizer,AST import and callable-target audit,0,PASS,no optimizer
+stage_c_runner,target regeneration,AST write-target audit,0,PASS,target is read once after guards and never written
+stage_c_runner,prediction regeneration,AST write-target audit,0,PASS,prediction is read once after guards and never written
+stage_c_runner,additional metric,AST derived-field whitelist audit,0,PASS,only fixed PLAN outcomes and three permitted counts
+stage_c_runner,README write,AST path and write-target audit,0,PASS,no README path or write
+preparation,joint semantic read during preparation,process and result-artifact audit,0,PASS,runner not executed and inputs not jointly parsed
+preparation,Stage C runner invocation during preparation,process and result-artifact audit,0,PASS,runner not invoked

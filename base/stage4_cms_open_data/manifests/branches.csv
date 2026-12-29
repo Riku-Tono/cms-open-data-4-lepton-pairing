@@ -1,0 +1,35 @@
+branch,type,required,purpose
+run,int,true,event identity
+luminosityBlock,unsigned int,true,event identity and data overlap audit
+event,unsigned long,true,event identity
+PV_npvs,int,false,primary vertex context
+PV_x,float,false,primary vertex context
+PV_y,float,false,primary vertex context
+PV_z,float,false,primary vertex context
+nMuon,unsigned int,true,muon multiplicity
+Muon_pt,float[nMuon],true,four-vector and selection
+Muon_eta,float[nMuon],true,four-vector and selection
+Muon_phi,float[nMuon],true,four-vector and DeltaR
+Muon_mass,float[nMuon],true,four-vector
+Muon_charge,int[nMuon],true,opposite-sign constraint
+Muon_dxy,float[nMuon],true,impact parameter selection
+Muon_dxyErr,float[nMuon],true,SIP3D selection
+Muon_dz,float[nMuon],true,impact parameter selection
+Muon_dzErr,float[nMuon],true,SIP3D selection
+Muon_pfRelIso03_all,float[nMuon],false,documented auxiliary isolation
+Muon_pfRelIso04_all,float[nMuon],true,official muon isolation
+nElectron,unsigned int,true,electron multiplicity
+Electron_pt,float[nElectron],true,four-vector and selection
+Electron_eta,float[nElectron],true,four-vector and selection
+Electron_phi,float[nElectron],true,four-vector and DeltaR
+Electron_mass,float[nElectron],true,four-vector
+Electron_charge,int[nElectron],true,opposite-sign constraint
+Electron_dxy,float[nElectron],true,impact parameter selection
+Electron_dxyErr,float[nElectron],true,SIP3D selection
+Electron_dz,float[nElectron],true,impact parameter selection
+Electron_dzErr,float[nElectron],true,SIP3D selection
+Electron_pfRelIso03_all,float[nElectron],true,official electron isolation
+MET_pt,float,false,event context
+MET_phi,float,false,event context
+GenPart_*,not documented,false,truth unavailable unless runtime inventory disproves this
+Higgs_mass,not in input,false,created by official skim rather than stored input branch

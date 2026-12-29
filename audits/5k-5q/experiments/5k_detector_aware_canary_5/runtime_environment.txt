@@ -1,0 +1,11 @@
+started_utc=2026-08-04T13:55:13Z
+approval_scope=fixed_detector_uncertainty_canary_5_only
+fixed_event_count=5
+fixed_aodsim=029D759D-6CD9-E211-B3E2-1CC1DE041FD8.root
+cmssw=CMSSW_5_3_32
+scram_arch=slc6_amd64_gcc472
+host_uname=Linux c8537eefa9d7 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+2618b3eb0eaa1c3f3c91254656a7062ee46c96c519ba42c02ab90d094a35ae83  /analysis/configs/detector_canary_5_cfg.py
+e498db20095c6753a85f52a6f0822f24177155fed13ff2420012dbe047654be5  /analysis/cmssw/Stage4/DetectorAwareCanary5/plugins/BuildFile.xml
+a0b72b059d104eaf91f214660f8fcb7440f3c6b62739427ccc270075fef4a31b  /analysis/cmssw/Stage4/DetectorAwareCanary5/plugins/DetectorAwareCanary5Analyzer.cc
+ba2a08063a79cce53dd48e85fd039f10a9a109509fbf1c3b73d26057f8319798  /analysis/run_detector_canary_5.sh

@@ -1,0 +1,192 @@
+{
+  "status": "awaiting_user_approval",
+  "job_name": "independent_file_115_hybrid_linear_audit",
+  "phase_a0": {
+    "status": "PASS",
+    "exact_score_evaluations": 0,
+    "cmsrun_executed": false,
+    "nonlinear_executed": false,
+    "baseline_writes": 0,
+    "pre_jacobian_qc_pass": 96,
+    "direction_fail_events": 19,
+    "covariance_fail_events": 0
+  },
+  "scope": {
+    "events_total": 115,
+    "channels": {
+      "4e": 56,
+      "4mu": 59
+    },
+    "manifest": "independent_complete_case_115_manifest.csv",
+    "manifest_sha256": "DB1BAD42B67354C53B88C0B949AEC30AC075D6A7753161326EF7564E947326CF",
+    "execution_order": "4e then 4mu; event_id ascending within channel",
+    "availability_exclusions": 6,
+    "pt_only_ranking_required": false
+  },
+  "calculation": {
+    "passes": [
+      "fixed_run_1",
+      "deterministic_rerun_2"
+    ],
+    "pass_2_interpretation": "deterministic rerun under the identical fixed condition; not independent validation",
+    "coordinates": [
+      "delta_lnpt",
+      "delta_eta",
+      "delta_phi"
+    ],
+    "lepton_slots": 4,
+    "dimensions_per_event": 12,
+    "centre_exact_score_evaluations": 1,
+    "central_finite_difference_step": 1e-05,
+    "central_finite_difference_sides_per_coordinate": 2,
+    "exact_score_evaluations_per_event_per_pass": 25,
+    "exact_score_evaluations_per_pass": 2875,
+    "planned_exact_score_evaluations": 5750,
+    "effective_exact_score_hard_cap": 5750,
+    "next_disallowed_evaluation": 5751,
+    "pre_call_ledger_required": true,
+    "extra_score_reserve": 0
+  },
+  "timing": {
+    "observed_91_event_wall_seconds": 18.394805799995083,
+    "observed_scaling_formula": "18.394805799995083 * 115 / 91",
+    "observed_scale_eta_seconds": 23.246181505488295,
+    "older_six_event_scale_eta_seconds": 37.01128458350198,
+    "reported_eta": "approximately 23-37 seconds",
+    "wall_clock_hard_cap_seconds": 150
+  },
+  "qc_thresholds": {
+    "analytic_exact_score_abs_difference_gev_max": 1e-10,
+    "jacobian_max_component_abs_difference_gev_per_unit_max": 1e-05,
+    "jacobian_relative_l2_difference_max": 1e-07,
+    "active_pair_internal_gap_gev_min_exclusive": 1e-08,
+    "projected_variance_must_be_finite_and_positive": true,
+    "covariance_must_be_symmetric_and_positive_definite": true,
+    "electron_candidate_gsf_abs_delta_eta_max": 0.001,
+    "electron_candidate_gsf_abs_wrapped_delta_phi_max": 0.001,
+    "electron_candidate_gsf_delta_r_max": 0.0015
+  },
+  "event_level_failure_policy": {
+    "continue_remaining_fixed_events": true,
+    "evaluations_for_failed_event_remain_fixed": 25,
+    "no_retry": true,
+    "no_fallback": true,
+    "availability_failures_are_manifest_exclusions": true,
+    "covariance_and_direction_failures_classified_separately_from_first_output": true,
+    "accepted_result": "NA/FAIL",
+    "failure_types": [
+      "covariance_failure",
+      "electron_candidate_p4_gsf_direction_failure",
+      "analytic_exact_score_failure",
+      "jacobian_failure",
+      "active_pair_stencil_switch",
+      "internal_branch_gap_failure",
+      "nonfinite_or_nonpositive_projected_variance"
+    ]
+  },
+  "job_hard_stop_only": [
+    "phase_b_approval_artifact_absent_or_invalid",
+    "input_sha256_mismatch",
+    "planning_sha256_mismatch",
+    "manifest_or_115_event_composition_mismatch",
+    "phase_a0_admission_status_mismatch",
+    "covariance_or_direction_preflight_count_mismatch",
+    "next_exact_score_index_above_5750",
+    "wall_clock_at_or_above_150_seconds_before_next_call",
+    "forbidden_code_path_requested_or_entered",
+    "transportability_denominator_cascade_integrity_failure",
+    "baseline_write_detected"
+  ],
+  "candidate_rule": {
+    "metric": "hybrid_d_lin",
+    "required_event_qc": "PASS in both deterministic passes",
+    "required_event_repeat_match": true,
+    "finite_required": true,
+    "maximum_inclusive": 3.0,
+    "threshold_interpretation": "operational local-screening threshold only; not a statistical or theoretical guarantee",
+    "do_not_supplement_with_distant_events": true,
+    "review_trigger": "candidate count equals 0 or is at least 10",
+    "nonlinear_execution_authorized": false
+  },
+  "forbidden": [
+    "nonlinear_SLSQP",
+    "cmsRun_or_raw_AODSIM_reextraction",
+    "missing_electron_imputation",
+    "adaptive_step",
+    "half_step",
+    "additional_direction",
+    "retry",
+    "fallback",
+    "threshold_or_QC_change",
+    "manifest_change",
+    "outside_manifest_event",
+    "baseline_artifact_write",
+    "nonlinear_candidate_execution"
+  ],
+  "expected_output_rows": {
+    "score_ledger": 5750,
+    "event_summary_by_pass": 230,
+    "event_results": 115,
+    "jacobian_audit": 2760,
+    "stencil_branch_audit": 5520,
+    "covariance_audit": 575,
+    "candidate_gsf_direction_audit": 224,
+    "channel_summary": 2,
+    "candidate_screening_audit": 2,
+    "transportability_denominator_cascade": 3,
+    "direction_gate_file_comparison": 2,
+    "screening_yield_summary": 6
+  },
+  "reporting_integrity_conditions": {
+    "scope": [
+      "4e",
+      "4mu",
+      "total"
+    ],
+    "availability_complete_partition": "availability_complete = final_hybrid_QC_PASS + final_hybrid_QC_FAIL + final_hybrid_QC_NA",
+    "candidate_subset": "d_lin_le_3_candidates <= final_hybrid_QC_PASS",
+    "required_for_job_integrity_pass": true
+  },
+  "deliverables": [
+    "score_ledger.jsonl",
+    "event_summary_by_pass.csv",
+    "event_results_115.csv",
+    "jacobian_audit.csv",
+    "stencil_branch_audit.csv",
+    "covariance_audit.csv",
+    "candidate_gsf_direction_audit.csv",
+    "channel_summary.csv",
+    "candidate_screening_audit.csv",
+    "local_nonlinear_candidates.csv",
+    "transportability_denominator_cascade.csv",
+    "direction_gate_file_comparison.csv",
+    "screening_yield_summary.csv",
+    "deterministic_rerun.json",
+    "execution_integrity.json",
+    "summary.json",
+    "PHASE_B_REPORT.md",
+    "phase_b_artifact_sha256.txt"
+  ],
+  "input_sha256": {
+    "experiments/5l_independent_availability_replication/independent_replication_1000.root": "E5E3D96236430BBA01C38A81A8B43943BBBBA9174C2290182D0B99386C468312",
+    "experiments/5l_independent_availability_replication/truth/truth_leptons.csv": "4FFE838CCE2C4A1190C6F8DE26BBE005796712B24F2F2EA075653AEAEE6A3ECF",
+    "experiments/5l_independent_availability_replication/replication/independent_selected_leptons.csv": "1DB604B9B514A8082DDD58F96CBA3464D4D06EDDB72C9F9808B514BA295F9126",
+    "experiments/5q_independent_file_candidate_source/zero_score_preflight_summary.json": "953EE1CE3E42B70C63024D1376D8ECB30A9474713B05DC51ACAAF43FD9B15531",
+    "experiments/5q_independent_file_candidate_source/independent_complete_case_115_manifest.csv": "DB1BAD42B67354C53B88C0B949AEC30AC075D6A7753161326EF7564E947326CF",
+    "experiments/5p_complete_case_91/candidate_gsf_direction_audit.csv": "BA5E1D7777BA369C86244DC3BC27841A0A4FD1D85F6BD89A72E16F66EE562B70",
+    "experiments/5p_complete_case_91/summary.json": "C225D29BCCB7ED0648B6FA60DA16621A1486A14FA0CAA7A92BE32912567B1664"
+  },
+  "prepared_planning_sha256": {
+    "PLAN.md": "AC3EAE757F224EE62370FE2161B0471AA6BE63AEC0319A6D8FF61E180829149A",
+    "PHASE_A0_REPORT.md": "2B841BDA2E56B6E1169B73FC80CF70833716AF4A8F86D3194C31C72BCBF525F1",
+    "run_independent_hybrid_linear_audit_115.py": "7CDB9F028E6E4C4211DC21D95DD0574F79AAF80E4C21DB2046B30BE2AC960278",
+    "independent_complete_case_115_manifest.csv": "DB1BAD42B67354C53B88C0B949AEC30AC075D6A7753161326EF7564E947326CF"
+  },
+  "baseline_reference_sha256": {
+    "baseline_91_runner": "DCD29BF9BDEDCA3FA135C623AE17ED6B324CD7365B1D0902DD6E5B991F00B70A",
+    "fixed6_runner": "EB9ED9678DBA958120B97104275AD0EF0B0258ECCBAA15C9A6DB0C17B5B4B64F",
+    "fixed6_artifact_manifest": "F839CAF86146D882C81D50C62F40B30937CBB68EB02F34568F128CE73ED6A997"
+  },
+  "phase_b_execution_authorized": false,
+  "approval_artifact_required": "PHASE_B_EXECUTION_APPROVAL.json"
+}

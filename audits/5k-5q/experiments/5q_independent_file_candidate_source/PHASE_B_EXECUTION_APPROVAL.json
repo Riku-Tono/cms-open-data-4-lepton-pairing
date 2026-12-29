@@ -1,0 +1,15 @@
+{
+  "authorization": "approved",
+  "job_name": "independent_file_115_hybrid_linear_audit",
+  "approval_source": "execution approved on 2026-08-08",
+  "exact_score_evaluations": 5750,
+  "wall_clock_hard_cap_seconds": 150.0,
+  "planning_sha256": {
+    "experiments/5q_independent_file_candidate_source/PLAN.md": "AC3EAE757F224EE62370FE2161B0471AA6BE63AEC0319A6D8FF61E180829149A",
+    "experiments/5q_independent_file_candidate_source/run_independent_hybrid_linear_audit_115.py": "7CDB9F028E6E4C4211DC21D95DD0574F79AAF80E4C21DB2046B30BE2AC960278",
+    "experiments/5q_independent_file_candidate_source/independent_complete_case_115_manifest.csv": "DB1BAD42B67354C53B88C0B949AEC30AC075D6A7753161326EF7564E947326CF",
+    "experiments/5q_independent_file_candidate_source/execution_contract.json": "80D93F725D0B6551315F9A870B39223DCBC3CEFEE4918B8FE2E1C326FF7FE721"
+  },
+  "nonlinear_execution_authorized": false,
+  "cmsrun_authorized": false
+}

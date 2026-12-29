@@ -1,0 +1,105 @@
+{
+  "fisher_exact_exploratory": {
+    "on_shell_single_pt_flip": {
+      "comparison": "Delta m <5 GeV versus >=5 GeV",
+      "table_rows_small_large_columns_yes_no": [
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          96
+        ]
+      ],
+      "odds_ratio": null,
+      "p_two_sided_unadjusted": 1.2624868630351356e-08
+    },
+    "on_shell_symmetric_disagree": {
+      "comparison": "Delta m <5 GeV versus >=5 GeV",
+      "table_rows_small_large_columns_yes_no": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          96
+        ]
+      ],
+      "odds_ratio": null,
+      "p_two_sided_unadjusted": 0.0019801980198019802
+    },
+    "vote_2_2": {
+      "comparison": "Delta m <5 GeV versus >=5 GeV",
+      "table_rows_small_large_columns_yes_no": [
+        [
+          2,
+          3
+        ],
+        [
+          31,
+          65
+        ]
+      ],
+      "odds_ratio": 1.3978494623655915,
+      "p_two_sided_unadjusted": 0.6607103798955531
+    }
+  },
+  "ordered_trend_exploratory": {
+    "on_shell_single_pt_flip": {
+      "successes_by_ascending_delta_m_bin": [
+        2,
+        1,
+        2,
+        0,
+        0
+      ],
+      "totals_by_bin": [
+        2,
+        1,
+        2,
+        6,
+        90
+      ],
+      "z": -9.044380376034077,
+      "p_two_sided_unadjusted": 1.5051636801569644e-19
+    },
+    "on_shell_symmetric_disagree": {
+      "successes_by_ascending_delta_m_bin": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "totals_by_bin": [
+        2,
+        1,
+        2,
+        6,
+        90
+      ],
+      "z": -5.6328324586701815,
+      "p_two_sided_unadjusted": 1.772736591860974e-08
+    },
+    "vote_2_2": {
+      "successes_by_ascending_delta_m_bin": [
+        1,
+        0,
+        1,
+        1,
+        30
+      ],
+      "totals_by_bin": [
+        2,
+        1,
+        2,
+        6,
+        90
+      ],
+      "z": -0.04153334737516921,
+      "p_two_sided_unadjusted": 0.9668707084205372
+    }
+  }
+}

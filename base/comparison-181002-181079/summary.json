@@ -1,0 +1,10 @@
+{
+  "events": [
+    "1:604:181002",
+    "1:604:181079"
+  ],
+  "combined_gradient_cosine_same_index_labels": 0.844659226846526,
+  "combined_absolute_gradient_cosine_same_index_labels": 0.8858170001974226,
+  "optimized_change_cosine_same_index_labels": 0.8443353309580378,
+  "caution": "Cross-event lepton indices are bookkeeping labels, so cosine similarity is descriptive, not permutation-invariant physics."
+}

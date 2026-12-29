@@ -1,0 +1,58 @@
+{
+  "status": "awaiting_user_approval",
+  "benchmark_name": "fixed6_analytic_jacobian_hybrid_linear",
+  "events": [
+    "1:604:181002",
+    "1:608:182255",
+    "1:616:184538",
+    "1:608:182137",
+    "1:604:181053",
+    "1:611:183149"
+  ],
+  "channels": {
+    "4e": 3,
+    "4mu": 3
+  },
+  "coordinates_per_event": 12,
+  "finite_difference": {
+    "scheme": "central",
+    "step": 1e-05,
+    "exact_score_evaluations_per_event": 24
+  },
+  "centre_exact_score_evaluations_per_event": 1,
+  "exact_score_evaluations_per_event_per_pass": 25,
+  "deterministic_passes": 2,
+  "planned_exact_score_evaluations": 300,
+  "absolute_exact_score_cap": 400,
+  "expected_wall_seconds": {
+    "lower": 2,
+    "upper": 10
+  },
+  "absolute_wall_cap_seconds": 120,
+  "acceptance_thresholds": {
+    "analytic_exact_score_abs_difference_gev": 1e-10,
+    "jacobian_max_component_abs_difference_gev_per_unit": 1e-05,
+    "jacobian_relative_l2_difference": 1e-07,
+    "active_pair_tie_or_near_tie_gap_gev": 1e-08,
+    "electron_candidate_gsf_abs_delta_eta": 0.001,
+    "electron_candidate_gsf_abs_wrapped_delta_phi": 0.001,
+    "electron_candidate_gsf_delta_r": 0.0015
+  },
+  "forbidden": [
+    "nonlinear_SLSQP",
+    "additional_cmsRun",
+    "imputation_of_10_missing_electron_events",
+    "91_event_main_calculation",
+    "adaptive_step_search",
+    "alternate_start",
+    "hidden_retry"
+  ],
+  "input_sha256": {
+    "official_complete_case_91.csv": "C08627069BAC54304B9987D62309659E175F7AA96A7F0CB5958C3575654FF7A8",
+    "uncertainty_availability_audit_101.root": "087C01F83E1C5BCB8252BA291840558D0D3D3757A05FF0E4C019686E646B6AB4",
+    "selected_lepton_availability_404.csv": "18D7C6AEDB904C0D765862C6BDEDE8A06FB87AB4C27F49A4F917B3E19AB0A680",
+    "truth_leptons.csv": "22E43C7E1B4C4CB697665804F1275EAA9D3DB9A02C5D21E0C3954DA1BCD18E6E",
+    "prior_run_benchmark.py": "5911E653BFBCA1FC55377D6F196CFA806D7B523051DAE149F3A4EFC79DCEC7D4",
+    "prior_compute_analytic_retry.py": "1E8C90E9790E8801C44CC1EAF97A346CB114D98EDB53C4E3783622095973ADC6"
+  }
+}

@@ -1,0 +1,4 @@
+rule,key,selection,physical_motivation,limitation
+On-shell Z,on_shell_z,minimize |mZ1 - 91.2 GeV|,Prefer a Z near its on-shell mass in H→ZZ*,Ignores the other Z candidate and angular information when ranking
+Symmetric Z propagator,symmetric_propagator,"minimize sum log(((m_i^2-mZ^2)^2+(mZ*GammaZ)^2)) for i=1,2",Propagator-only approximation treating both Z propagator magnitudes symmetrically,Omits phase space and couplings as well as spin correlations and identical-particle interference
+Compact DeltaR,compact_delta_r,minimize mean DeltaR of the two within-pair separations,Kinematic preference for daughters close in angle from a common parent,Depends on boost and omits Z masses and the full decay distribution

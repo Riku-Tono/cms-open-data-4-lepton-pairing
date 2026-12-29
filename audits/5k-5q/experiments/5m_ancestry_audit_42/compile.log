@@ -1,0 +1,26 @@
+>> Local Products Rules ..... started
+>> Local Products Rules ..... done
+>> Building CMSSW version CMSSW_5_3_32 ----
+>> Entering Package Stage4/Top10AncestryAudit
+>> Creating project symlinks
+Entering library rule at src/Stage4/Top10AncestryAudit/plugins
+>> Compiling edm plugin /code/CMSSW_5_3_32/src/Stage4/Top10AncestryAudit/plugins/Top10AncestryAuditAnalyzer.cc 
+>> Building edm plugin tmp/slc6_amd64_gcc472/src/Stage4/Top10AncestryAudit/plugins/Stage4Top10AncestryAuditAuto/libStage4Top10AncestryAuditAuto.so
+Leaving library rule at src/Stage4/Top10AncestryAudit/plugins
+@@@@ Running edmWriteConfigs for Stage4Top10AncestryAuditAuto
+--- Registered EDM Plugin: Stage4Top10AncestryAuditAuto
+>> Leaving Package Stage4/Top10AncestryAudit
+>> Package Stage4/Top10AncestryAudit built
+>> Subsystem Stage4 built
+>> Local Products Rules ..... started
+>> Local Products Rules ..... done
+gmake[1]: Entering directory `/code/CMSSW_5_3_32'
+@@@@ Refreshing Plugins:edmPluginRefresh
+>> Creating project symlinks
+>> Done generating edm plugin poisoned information
+>> Done python_symlink
+>> Compiling python modules cfipython/slc6_amd64_gcc472
+>> Compiling python modules python
+>> All python modules compiled
+>> Pluging of all type refreshed.
+gmake[1]: Leaving directory `/code/CMSSW_5_3_32'

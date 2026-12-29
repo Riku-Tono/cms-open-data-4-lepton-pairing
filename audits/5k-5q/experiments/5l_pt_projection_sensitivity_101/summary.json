@@ -1,0 +1,77 @@
+{
+  "status": "pass",
+  "scope": {
+    "fixed_events": 101,
+    "official_complete_case_events": 91,
+    "official_complete_case_channels": {
+      "4e": 32,
+      "4mu": 59
+    },
+    "affected_events": 10,
+    "affected_electrons": 10,
+    "eta_phi_fixed": true,
+    "cross_lepton_covariance_assumed_zero": true,
+    "local_linear_gaussian": true
+  },
+  "model_definitions": {
+    "official_complete_case": "stored active electron candidate-P4 error or muon best-track covariance; no replacement",
+    "ecal_relative": "sigma_u = correctedEcalEnergyError / correctedEcalEnergy",
+    "gsf_relative": "sigma_u = GSF-track covariance projected to fractional pT",
+    "inverse_variance_independent": "sigma_u = 1/sqrt(1/sigma_ecal^2 + 1/sigma_gsf^2); independence proxy",
+    "quadrature_conservative": "sigma_u = sqrt(sigma_ecal^2 + sigma_gsf^2); conservative proxy"
+  },
+  "official_channel_summary": {
+    "4e": {
+      "events": 32,
+      "z_min": 0.7723563411333689,
+      "z_q25": 11.905354342759672,
+      "z_median": 18.189044516661994,
+      "z_q75": 39.525693628666254,
+      "z_max": 74.51701087043024,
+      "events_z_lt_1": 1,
+      "events_z_lt_2": 1,
+      "flip_probability_median": 6.378970976572398e-68,
+      "flip_probability_max": 0.21995170220054497
+    },
+    "4mu": {
+      "events": 59,
+      "z_min": 1.607839727414928,
+      "z_q25": 22.613889821515215,
+      "z_median": 35.45523814641541,
+      "z_q75": 53.506581376911726,
+      "z_max": 111.12294132932018,
+      "events_z_lt_1": 0,
+      "events_z_lt_2": 1,
+      "flip_probability_median": 1.2043513277070878e-275,
+      "flip_probability_max": 0.05393514255617587
+    }
+  },
+  "affected_10_sensitivity": {
+    "z_global_min": 0.1356412644458118,
+    "z_global_max": 36.83755276586016,
+    "flip_probability_global_min": 2.3138987044071013e-297,
+    "flip_probability_global_max": 0.44605244129408467,
+    "events_with_z_class_crossing_1": 3,
+    "events_with_z_class_crossing_2": 2
+  },
+  "canary_reproduction": {
+    "expected_z": {
+      "1:604:180905": 31.6785,
+      "1:604:181002": 0.772356,
+      "1:608:182137": 1.60784,
+      "1:608:182396": 24.4876
+    },
+    "relative_tolerance": 1e-05,
+    "passed": true
+  },
+  "limitations": [
+    "Alternative models replace only the 10 missing PF-combination electron errors and are not official-error recovery.",
+    "The inverse-variance model assumes independence; the quadrature model is a conservative proxy, not a reconstruction algorithm.",
+    "All distances are pT-projected with eta/phi fixed, zero cross-lepton covariance, and a local linear Gaussian approximation.",
+    "Flip probabilities are model numbers, not measured physical mispairing probabilities."
+  ],
+  "input_sha256": {
+    "selected_lepton_availability_404.csv": "18D7C6AEDB904C0D765862C6BDEDE8A06FB87AB4C27F49A4F917B3E19AB0A680",
+    "analytic_vs_finite_difference_101.csv": "50583235EE24ADFD90E2545F667A21246CF396C5B99ECA4F0EBE69073FA5C319"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "baseline_writes": 0,
+  "channel_status": {
+    "4e": {
+      "FAIL": 19,
+      "NA": 0,
+      "PASS": 37,
+      "complete_cases": 56
+    },
+    "4mu": {
+      "FAIL": 0,
+      "NA": 0,
+      "PASS": 59,
+      "complete_cases": 59
+    }
+  },
+  "cmsrun_executed": false,
+  "covariance": {
+    "event_blocks": 115,
+    "event_finite": 115,
+    "event_positive_definite": 115,
+    "event_symmetric": 115,
+    "lepton_blocks": 460,
+    "lepton_finite": 460,
+    "lepton_positive_definite": 460,
+    "lepton_symmetric": 460
+  },
+  "direction": {
+    "FAIL_events": 19,
+    "FAIL_leptons": 23,
+    "PASS_events": 37,
+    "PASS_leptons": 201,
+    "electron_rows": 224,
+    "maximum_abs_delta_eta": 0.00018820323972892471,
+    "maximum_abs_delta_phi": 0.01075939403979742,
+    "maximum_delta_r": 0.010759394177993991
+  },
+  "exact_score_evaluations": 0,
+  "failure_reason_event_counts": {
+    "candidate_p4_gsf_direction_failure": 19
+  },
+  "failure_reason_lepton_counts": {
+    "candidate_p4_gsf_direction_failure": 23
+  },
+  "failures": [],
+  "finite_failure_counts": {
+    "candidate_eta": 0,
+    "candidate_p": 0,
+    "candidate_phi": 0,
+    "candidate_pt": 0,
+    "electron_candidate_p4_error": 0,
+    "electron_candidate_p4_kind": 0,
+    "reco_eta": 0,
+    "reco_mass": 0,
+    "reco_phi": 0,
+    "reco_pt": 0,
+    "track_available": 0,
+    "track_covariance": 0,
+    "track_eta": 0,
+    "track_lambda": 0,
+    "track_phi": 0,
+    "track_pt": 0,
+    "track_qoverp": 0
+  },
+  "input_artifacts_unchanged": true,
+  "missing_join_columns": [],
+  "nonlinear_executed": false,
+  "phase": "A0 artifact admission audit",
+  "phase_b_pre_jacobian_qc_pass": 96,
+  "required_join_columns": [
+    "reco_pt",
+    "reco_eta",
+    "reco_phi",
+    "reco_mass",
+    "candidate_pt",
+    "candidate_eta",
+    "candidate_phi",
+    "candidate_p",
+    "track_available",
+    "track_pt",
+    "track_eta",
+    "track_phi",
+    "track_qoverp",
+    "track_lambda",
+    "track_covariance",
+    "electron_candidate_p4_kind",
+    "electron_candidate_p4_error"
+  ],
+  "status": "PASS",
+  "track_availability": {
+    "all_available": true,
+    "available": 460,
+    "rows": 460
+  },
+  "truth_root_join": {
+    "complete": true,
+    "events": 115,
+    "expected_rows": 460,
+    "joined_rows": 460
+  }
+}

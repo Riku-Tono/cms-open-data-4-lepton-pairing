@@ -1,0 +1,10 @@
+requested_item,available_in_existing_outputs,evidence
+four_reco_leptons,True,reco kinematics and charge saved
+matched_gen_index_pdg,True,index and PDG only
+all_mothers,False,no mother edges
+all_Z_H_ancestors,False,only first Z and later H on mother(0) path
+particle_status,False,not branched
+particle_status_flags,False,not branched; API availability also unverified
+gen_and_Z_four_momenta,False,not branched
+Z_direct_daughter_momentum_balance,False,daughter graph and momenta absent
+mother0_vs_allmother_label_change,False,alternate paths absent

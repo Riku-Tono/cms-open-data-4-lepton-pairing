@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "audit_kind": "static_ast_runtime_import_and_read_audit",
+  "stage_p_runner_executed": false,
+  "runtime_entrypoint": "run_stage_p_predictions.py",
+  "runtime_local_graph": [
+    "run_stage_p_predictions.py",
+    "stage_p_scoring_kernel.py"
+  ],
+  "ast_parsed_files": [
+    {
+      "path": "run_stage_p_predictions.py",
+      "sha256": "CD7E864F7746C3E0AC9BBA1F16EA8CDA7C44435473242F7CE323489804463AA0",
+      "imports": [
+        "__future__",
+        "csv",
+        "hashlib",
+        "json",
+        "math",
+        "os",
+        "sys",
+        "time",
+        "pathlib",
+        "numpy",
+        "pandas",
+        "stage_p_scoring_kernel"
+      ]
+    },
+    {
+      "path": "stage_p_scoring_kernel.py",
+      "sha256": "857B32BC743A8638692FB01690C33B86C0B52A8D95FBC58172C7EE934B1C2005",
+      "imports": [
+        "__future__",
+        "math",
+        "pathlib",
+        "numpy",
+        "pandas",
+        "uproot"
+      ]
+    }
+  ],
+  "allowed_runtime_import_roots": [
+    "python_standard_library",
+    "numpy",
+    "pandas",
+    "uproot",
+    "stage_p_scoring_kernel"
+  ],
+  "disallowed_runtime_imports": [],
+  "dynamic_module_loader_calls": 0,
+  "legacy_runner_runtime_imports": 0,
+  "legacy_runner_path_literals": 0,
+  "target_artifact_path_literals": 0,
+  "target_artifact_read_calls": 0,
+  "target_or_result_modules_semantically_parsed": [],
+  "target_semantic_parse_counts": 0,
+  "basis": "The final runner and kernel were parsed as AST without import or execution. The transitive local graph contains exactly those two files; neither contains a target artifact path flow to an open or parser call."
+}

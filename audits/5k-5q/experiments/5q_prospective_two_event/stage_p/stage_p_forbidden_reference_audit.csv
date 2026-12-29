@@ -1,0 +1,16 @@
+role,check,method,match_count,status,evidence
+target_free_scoring_kernel,doubling implementation,case-insensitive kernel source token scan,0,PASS,no matches
+target_free_scoring_kernel,bisection implementation,case-insensitive kernel source token scan,0,PASS,no matches
+target_free_scoring_kernel,SLSQP implementation,case-insensitive kernel source token scan,0,PASS,no matches
+target_free_scoring_kernel,target artifact path literal,AST constant and path-construction audit,0,PASS,no target or result artifact paths
+target_free_scoring_kernel,target artifact read call,AST call and path-flow audit,0,PASS,only caller-supplied ROOT and truth inputs are read
+stage_p_runner,importlib or exec_module loader,AST import and callable-target audit,0,PASS,no dynamic module loader call
+stage_p_runner,legacy runner runtime import,AST import closure audit,0,PASS,legacy runner retained as SHA string only
+stage_p_runner,detector-aware base runner path literal,AST constant audit,0,PASS,no path literal
+stage_p_runner,target artifact read call,AST call and path-flow audit,0,PASS,no target or result artifact is opened or parsed
+stage_p_runner,comparison processing,AST function and result-write audit,0,PASS,no comparison stage implementation
+stage_p_runner,REPORT generation,AST path and write audit,0,PASS,no REPORT artifact path
+score_model,matching_score call in ScoreModel.__init__,AST scoped call audit,0,PASS,baseline remains unset until authorized origin evaluation
+runtime_import_graph,imports outside approved runtime graph,AST transitive import audit,0,PASS,runner to local kernel only
+preparation,Stage P runner invocation,process record and artifact audit,0,PASS,runner not invoked
+preparation,event-level exact-score evaluation,result and ledger absence audit,0,PASS,no ledger or result artifacts

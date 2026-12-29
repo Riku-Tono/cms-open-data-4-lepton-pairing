@@ -1,0 +1,60 @@
+{
+  "checks": {
+    "complete_4e": true,
+    "complete_4mu": true,
+    "complete_events": true,
+    "eligible_4e": true,
+    "eligible_4mu": true,
+    "eligible_events": true,
+    "event_overlap_zero": true,
+    "four_rows_each": true,
+    "missing_electrons": true,
+    "missing_events": true,
+    "one_missing_per_event": true,
+    "raw_events": true,
+    "selected_rows": true
+  },
+  "complete_cases": 115,
+  "complete_channels": {
+    "4e": 56,
+    "4mu": 59
+  },
+  "eligible_channels": {
+    "4e": 62,
+    "4mu": 59
+  },
+  "eligible_same_flavour_events": 121,
+  "events_with_exactly_four_selected_rows": 121,
+  "events_without_exactly_four_selected_rows": 0,
+  "excluded_event_ids": [
+    "1:119:35596",
+    "1:119:35633",
+    "1:120:35779",
+    "1:120:35938",
+    "1:122:36315",
+    "1:122:36320"
+  ],
+  "expected": {
+    "4e": 62,
+    "4mu": 59,
+    "complete_4e": 56,
+    "complete_4mu": 59,
+    "complete_events": 115,
+    "eligible_events": 121,
+    "event_id_overlap": 0,
+    "missing_4e_events": 6,
+    "missing_electrons": 6,
+    "raw_events": 1000,
+    "selected_lepton_rows": 484
+  },
+  "missing_electrons_per_affected_event": {
+    "1": 6
+  },
+  "missing_official_uncertainty_distinct_4e_events": 6,
+  "missing_official_uncertainty_electrons": 6,
+  "processed_raw_events_audit_events": 1000,
+  "processed_raw_events_truth_eventSummary": 1000,
+  "selected_electron_rows": 248,
+  "selected_event_id_overlap_with_original_fixed_101": 0,
+  "selected_lepton_rows": 484
+}

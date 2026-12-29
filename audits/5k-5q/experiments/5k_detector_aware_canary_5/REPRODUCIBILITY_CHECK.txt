@@ -1,0 +1,17 @@
+Detector-aware canary 5 reproducibility check
+Date: 2026-08-04
+
+The saved ROOT output was postprocessed again in an independent work directory
+using the same pinned truth-lepton table, analytic-gradient table, preflight,
+runtime log, and source files.
+
+Derived files compared: 4
+SHA-256 mismatches: 0
+
+Files compared:
+- selected_lepton_uncertainty_diagnostics.csv
+- pt_projected_event_metrics.csv
+- summary.json
+- REPORT.md
+
+No additional CMS event processing was performed for this check.

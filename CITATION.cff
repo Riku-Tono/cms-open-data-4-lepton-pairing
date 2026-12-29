@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Please cite this release and the CERN Open Data records used in your analysis."
+type: software
+title: "Four-lepton pairing in CMS Open Data: from toy decay models to a generator-ancestry audit"
+version: "3.1.0"
+date-released: "2026-12-29"
+authors:
+  - family-names: Tono
+    given-names: Riku
+repository-code: "https://github.com/Riku-Tono/cms-open-data-4-lepton-pairing"
+url: "https://github.com/Riku-Tono/cms-open-data-4-lepton-pairing/releases/tag/v3.1.0"
+license: MIT
+abstract: >-
+  This software studies how much information about a decay history can be
+  recovered from four observed particles. Artificial decay models separate
+  event classification from the task of pairing the particles. A second
+  study compares the closest-to-Z pairing rule with generator ancestry
+  in 101 same-flavour simulated events from CMS 2012 Open Data. The rule
+  agrees with the generator record in 59 events. The analysis examines
+  all 42 mismatches, identical-lepton interference, the availability of
+  lepton uncertainties and the stability of the pairing decision. In a
+  separate fixed cohort of 16 events, a local quadratic approximation
+  reduces relative error in all 14 cases with both a prediction and a
+  numerical target. Generator labels do not identify a unique observable
+  history. The repository includes analysis code, saved tables, figures,
+  tests and offline checks of the published results.
+keywords:
+  - CMS Open Data
+  - four-lepton pairing
+  - particle physics
+  - generator ancestry
+  - decay kinematics
+  - reproducible research
+  - Monte Carlo simulation

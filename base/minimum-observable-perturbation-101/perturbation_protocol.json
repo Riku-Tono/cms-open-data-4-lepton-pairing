@@ -1,0 +1,32 @@
+{
+  "interpretation": "Artificial numerical perturbation audit; not a CMS resolution or covariance model.",
+  "minimum_search": {
+    "common_pt_fraction_bound": 0.2,
+    "single_lepton_pt_fraction_bound": 0.2,
+    "single_lepton_eta_phi_rad_bound": 0.1,
+    "root_grid_points_per_sign": 180
+  },
+  "flip_rate_trials": {
+    "pt_widths_fraction": [
+      0.001,
+      0.002,
+      0.005,
+      0.01,
+      0.02
+    ],
+    "eta_phi_widths_rad": [
+      0.0005,
+      0.001,
+      0.002,
+      0.005,
+      0.01
+    ],
+    "trials_per_event_width_family": 5000,
+    "seed": 20260803
+  },
+  "rules": {
+    "on_shell_z": "minimize the smaller of the two |m_pair - 91.2 GeV| values",
+    "symmetric_mass_cost": "minimize the sum of log Breit-Wigner denominators for both pair masses",
+    "compact_delta_r": "minimize mean within-pair DeltaR"
+  }
+}

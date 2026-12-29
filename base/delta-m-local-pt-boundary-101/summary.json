@@ -1,0 +1,75 @@
+{
+  "status": "success",
+  "fixed_events": 101,
+  "side_classes": {
+    "both_below_91p2": 79,
+    "straddle_91p2": 22
+  },
+  "delta_m_equals_score_margin_within_1e_10_gev": 79,
+  "baseline_selection_mismatches": 0,
+  "maximum_gradient_step_relative_difference": 2.7579344820232936e-09,
+  "exact_boundary_within_each_lepton_plus_minus_20_percent": {
+    "events": 16,
+    "max_absolute_residual_gev": 1.1368683772161603e-13,
+    "median_exact_to_linear_ratio": 0.9949988285940976,
+    "max_exact_to_linear_ratio_deviation": 0.04145442288218759
+  },
+  "spearman": {
+    "absolute_delta_m_all": {
+      "events": 101.0,
+      "spearman_rho": 0.8387652882935352,
+      "p_unadjusted": 6.931721146343786e-28
+    },
+    "relative_delta_m_all": {
+      "events": 101.0,
+      "spearman_rho": 0.8996039603960395,
+      "p_unadjusted": 2.122068415309978e-37
+    },
+    "absolute_delta_m_both_below": {
+      "events": 79.0,
+      "spearman_rho": 0.9832278481012661,
+      "p_unadjusted": 1.1480358036739066e-58
+    },
+    "absolute_delta_m_straddle": {
+      "events": 22.0,
+      "spearman_rho": 0.8531902879728968,
+      "p_unadjusted": 4.5142615003636955e-07
+    },
+    "score_margin_all": {
+      "events": 101.0,
+      "spearman_rho": 0.9037623762376237,
+      "p_unadjusted": 2.900112879292053e-38
+    }
+  },
+  "targets": [
+    {
+      "event_id": "1:604:181079",
+      "delta_m_gev": 0.881724469403224,
+      "relative_delta_m": 0.0123606902846493,
+      "local_linear_pt_boundary_l2_percent": 1.7479655201449416,
+      "local_distance_rank": 1,
+      "exact_pt_boundary_l2_percent": 1.7478653888103657,
+      "exact_to_linear_distance_ratio": 0.999942715497862
+    },
+    {
+      "event_id": "1:604:181002",
+      "delta_m_gev": 0.9149294419490844,
+      "relative_delta_m": 0.0129997393876036,
+      "local_linear_pt_boundary_l2_percent": 1.8383245417808391,
+      "local_distance_rank": 2,
+      "exact_pt_boundary_l2_percent": 1.8382080677061259,
+      "exact_to_linear_distance_ratio": 0.9999366411794729
+    }
+  ],
+  "input_sha256": {
+    "event_delta_m_101.csv": "DF6903972CAD67C8E915C2541FFC36A1F4F98E7EAECB12F3DDA1B80FAE0C8EEA",
+    "truth_leptons.csv": "22E43C7E1B4C4CB697665804F1275EAA9D3DB9A02C5D21E0C3954DA1BCD18E6E",
+    "rule_selections_101.csv": "44D691E884969E6AC0A456AFB7F2F15F77D0CA14B6ECA5938EDEB6108307AB91"
+  },
+  "limitations": [
+    "For 79 same-side events, Delta m equals the On-shell score margin algebraically.",
+    "The all-event distance is a local linear extrapolation, not an exact global boundary distance.",
+    "Exact nonlinear validation is restricted to local candidates and a per-lepton +/-20% pT box; it is not an exhaustive box search.",
+    "No detector covariance or resolution model is used."
+  ]
+}

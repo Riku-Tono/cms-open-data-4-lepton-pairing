@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "audit_scope": "Stage T pre-execution static preparation only",
+  "stage_t_runner_executed": false,
+  "kernel_imported_or_executed": false,
+  "root_prediction_run_performed": false,
+  "python_ast": {
+    "files_checked": 2,
+    "pass": 2,
+    "fail": 0,
+    "files": {
+      "run_stage_t_targets.py": "PASS",
+      "stage_p_scoring_kernel.py": "PASS"
+    }
+  },
+  "input_manifest": {
+    "path": "stage_t_input_sha256_manifest.csv",
+    "sha256": "4596CE54772ED8B215BA77EE998A560CBCB184696A1C7591CE701954038EF7C9",
+    "size_bytes": 3949,
+    "rows": 17,
+    "unique_roles": 17,
+    "unique_paths": 17,
+    "duplicate_roles": 0,
+    "duplicate_paths": 0,
+    "sha_or_size_mismatches": 0
+  },
+  "contract": {
+    "sha256": "1FFEECD40C131709DC1290B90449E0587E704D86BFAACF64C3C5712262A619D4",
+    "runtime_isolation_audit_sha_matches": true,
+    "forbidden_reference_audit_sha_matches": true,
+    "event_score_hard_cap": 204,
+    "pairing_score_call_hard_cap": 408,
+    "first_forbidden_event_score_evaluation": 205,
+    "wall_clock_hard_cap_seconds": 30.0
+  },
+  "runtime_isolation": {
+    "path": "stage_t_runtime_isolation_audit.json",
+    "sha256": "17D58024DA50D144F1A5503D38CE79FD4CCF9B5E5E6157ABA0B6BFC45840BF91",
+    "status": "PASS",
+    "runtime_local_graph": [
+      "run_stage_t_targets.py",
+      "stage_p_scoring_kernel.py"
+    ],
+    "runner_sha_matches": true,
+    "kernel_sha_matches": true,
+    "prediction_binary_sha_reads_expected": 2,
+    "prediction_semantic_parse_calls": 0,
+    "prediction_read_text_calls": 0,
+    "dynamic_module_loader_calls": 0,
+    "comparison_calls": 0,
+    "disallowed_runtime_imports": []
+  },
+  "forbidden_reference_audit": {
+    "path": "stage_t_forbidden_reference_audit.csv",
+    "sha256": "1BB5F1235AB9E4D6F92CA2DB63513C285A5B308DDDA65744E6BE019EF477712F",
+    "rows": 12,
+    "role_check_duplicates": 0,
+    "missing_required_checks": 0,
+    "non_pass_rows": 0,
+    "nonzero_match_count_rows": 0
+  },
+  "stage_p_seal": {
+    "prediction_binary_sha256": "EFF53FB41D60537E75670413DE9DEE25035FB12A20AEE0223ED446AA2AD5A19E",
+    "prediction_binary_sha_matches_fixed_value": true,
+    "prediction_numerical_content_parsed": false,
+    "files_checked_for_immutability": 24,
+    "sha_mismatches": 0
+  },
+  "preparation_accounting": {
+    "exact_ray_score_evaluations": 0,
+    "targets_generated": 0,
+    "stage_t_result_files_generated": 0,
+    "approval_artifact_present": false
+  },
+  "readme": {
+    "path": "historical/README_en_2026-08-08.md",
+    "sha256": "92C9596B4810D24BD8E0BF3ECF11FF0AE60E910A24E80CEF04C2856BFE73373E",
+    "changed": false
+  },
+  "eta": {
+    "stage_p_observed_seconds_for_20_event_scores": 0.2458,
+    "stage_t_max_event_scores": 204,
+    "simple_extrapolation_seconds": 2.5,
+    "planned_seconds_including_import_io_and_sealing": "3-5",
+    "hard_cap_seconds": 30.0
+  }
+}

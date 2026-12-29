@@ -1,0 +1,23 @@
+Independent availability replication: reproducibility check
+Date: 2026-08-05 (Asia/Tokyo)
+
+Fixed production scope
+- Input: 02A8CA7F-52D9-E211-9260-1CC1DE1D1F80.root
+- Raw events: first 1000
+- Same truth matching and same 4e/4mu selection as the original audit
+- No pT projection and no additional input file
+
+cmsRun
+- Status reported by cmsRun: 0
+- Wall clock: 2:20.74
+- Maximum RSS: 407356 kbytes
+- Output ROOT SHA256: E5E3D96236430BBA01C38A81A8B43943BBBBA9174C2290182D0B99386C468312
+
+Independent postprocessing reproduction
+- The truth and replication postprocessors were rerun into a separate work directory.
+- Compared files: 12
+- SHA256 mismatches: 0
+- Compared truth files: truth_leptons.csv, truth_events.csv, truth_matchings.csv, truth_summary.json
+- Compared replication files: independent_selected_leptons.csv, independent_selected_electrons.csv, independent_kind2_error0_electrons.csv, independent_kind_error_crosstab.csv, independent_seed_kind_crosstab.csv, summary.json, REPORT.md, artifact_sha256.txt
+
+Result: PASS

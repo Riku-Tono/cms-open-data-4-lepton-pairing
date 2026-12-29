@@ -1,0 +1,11 @@
+sample,flavor,stage,events
+Run2012B_DoubleElectron,ee,input,20000
+Run2012B_DoubleElectron,ee,exactly_two,3101
+Run2012B_DoubleElectron,ee,opposite_charge,2398
+Run2012B_DoubleElectron,ee,leading_pt,2148
+Run2012B_DoubleElectron,ee,delta_r,2148
+Run2012B_DoubleMuParked,mumu,input,20000
+Run2012B_DoubleMuParked,mumu,exactly_two,2957
+Run2012B_DoubleMuParked,mumu,opposite_charge,2907
+Run2012B_DoubleMuParked,mumu,leading_pt,2084
+Run2012B_DoubleMuParked,mumu,delta_r,2043

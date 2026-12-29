@@ -1,0 +1,9 @@
+scan_root,exists,files_seen,text_files_semantically_scanned,archives_seen,archive_text_members_scanned,read_or_archive_errors
+source_group_1,true,867,809,18,270,0
+source_group_2,true,929,256,4,158,0
+source_group_3,true,1063,864,4,67,0
+source_group_4,true,3651,2164,20,1350,0
+source_group_5,true,0,0,0,0,0
+source_group_6,true,3864,238,2,46,0
+source_group_7,true,140,140,0,0,0
+source_group_8,true,329,267,9,220,0

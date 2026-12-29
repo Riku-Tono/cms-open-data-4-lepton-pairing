@@ -1,0 +1,13 @@
+Top-10 label canary reproducibility check
+Date: 2026-08-03
+
+The postprocessor was run again in an independent work directory using the
+same saved 10-event ROOT audit output and cmsRun log.
+
+Derived files compared: 12
+Derived file SHA-256 mismatches: 0
+Family-tree files compared: 10
+Family-tree SHA-256 mismatches: 0
+
+No 42-event processing or additional CMS event processing was performed for
+this check.

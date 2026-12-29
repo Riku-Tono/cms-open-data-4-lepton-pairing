@@ -1,0 +1,110 @@
+{
+  "all_event_pass_counts_equal_25": true,
+  "availability_and_direction_classified_separately_from_first_pass": true,
+  "deterministic_rerun_match": true,
+  "effective_score_cap": 5750,
+  "evaluation_5751_started": false,
+  "exact_score_evaluations": 5750,
+  "fixed6_artifact_manifest_entries": [
+    {
+      "actual": "90E95F6C2FB676904A31D6117FF83748B307AEBF0161A8E758161AE66E0ED5A6",
+      "expected": "90E95F6C2FB676904A31D6117FF83748B307AEBF0161A8E758161AE66E0ED5A6",
+      "match": true,
+      "name": "EXECUTION_APPROVAL_2026-08-08.md"
+    },
+    {
+      "actual": "EB9ED9678DBA958120B97104275AD0EF0B0258ECCBAA15C9A6DB0C17B5B4B64F",
+      "expected": "EB9ED9678DBA958120B97104275AD0EF0B0258ECCBAA15C9A6DB0C17B5B4B64F",
+      "match": true,
+      "name": "run_benchmark.py"
+    },
+    {
+      "actual": "2CBCBD26C86DA9E1BFB8EEF1511DA0D3EC0F5BC759ED4BE43B5502273FC0F12F",
+      "expected": "2CBCBD26C86DA9E1BFB8EEF1511DA0D3EC0F5BC759ED4BE43B5502273FC0F12F",
+      "match": true,
+      "name": "score_ledger.jsonl"
+    },
+    {
+      "actual": "004698D303571087D97B2C5DD98E00EBDBFC18BA6FB947A622524F98B0B30BEC",
+      "expected": "004698D303571087D97B2C5DD98E00EBDBFC18BA6FB947A622524F98B0B30BEC",
+      "match": true,
+      "name": "event_summary.csv"
+    },
+    {
+      "actual": "F182C26873CDC2A0AF4BAF76CED1BFF750682FFDCDB2194C7BE162F133688D37",
+      "expected": "F182C26873CDC2A0AF4BAF76CED1BFF750682FFDCDB2194C7BE162F133688D37",
+      "match": true,
+      "name": "jacobian_audit.csv"
+    },
+    {
+      "actual": "EA01B3E52320ECA2C4D2561E2110BFB37943F51B49EB6748E459FF3340C62A82",
+      "expected": "EA01B3E52320ECA2C4D2561E2110BFB37943F51B49EB6748E459FF3340C62A82",
+      "match": true,
+      "name": "stencil_branch_audit.csv"
+    },
+    {
+      "actual": "05B01D144A67B2DC33757328E3A68BB9579E0DA4401EE934015017436C6AE377",
+      "expected": "05B01D144A67B2DC33757328E3A68BB9579E0DA4401EE934015017436C6AE377",
+      "match": true,
+      "name": "covariance_audit.csv"
+    },
+    {
+      "actual": "1775F5A38677011BDFAF67B810585041C7270DCE0645E554F49482FB75ED5B00",
+      "expected": "1775F5A38677011BDFAF67B810585041C7270DCE0645E554F49482FB75ED5B00",
+      "match": true,
+      "name": "candidate_gsf_direction_audit.csv"
+    },
+    {
+      "actual": "B2298B0209D719F80A874634B38EC81F8F22197BE9D13343EF10F41166BFE8F6",
+      "expected": "B2298B0209D719F80A874634B38EC81F8F22197BE9D13343EF10F41166BFE8F6",
+      "match": true,
+      "name": "deterministic_repeat.json"
+    },
+    {
+      "actual": "6C64F09F854B894FF36AF39609EBCA1205D28084937894D71BB01A53B1B018E1",
+      "expected": "6C64F09F854B894FF36AF39609EBCA1205D28084937894D71BB01A53B1B018E1",
+      "match": true,
+      "name": "summary.json"
+    },
+    {
+      "actual": "19EDFBB7F3D1B2F8D969395E2EB4CD4EC75F15F9E6998011C2EAEDC944530BB2",
+      "expected": "19EDFBB7F3D1B2F8D969395E2EB4CD4EC75F15F9E6998011C2EAEDC944530BB2",
+      "match": true,
+      "name": "REPORT.md"
+    }
+  ],
+  "fixed6_file_set_and_sha_unchanged": true,
+  "fixed_reporting_output_rows_match": true,
+  "forbidden_paths_entered": [],
+  "input_sha_unchanged": true,
+  "ledger_contiguous_1_to_5750": true,
+  "manifest_events": 115,
+  "manifest_outside_events": 0,
+  "per_pass_counts": {
+    "deterministic_rerun_2": 2875,
+    "fixed_run_1": 2875
+  },
+  "phase_b_approval_sha256": "BCECB23CC54E502DBCF2389463DA2C726166564D5E0018C51DACE63DA0F4A0E5",
+  "planning_sha_unchanged": true,
+  "row_counts": {
+    "candidate_gsf_direction_audit": 224,
+    "candidate_screening_audit": 2,
+    "channel_summary": 2,
+    "covariance_audit": 575,
+    "direction_gate_file_comparison": 2,
+    "event_results": 115,
+    "event_summary_by_pass": 230,
+    "jacobian_audit": 2760,
+    "local_nonlinear_candidates": 1,
+    "score_ledger": 5750,
+    "screening_yield_summary": 6,
+    "stencil_branch_audit": 5520,
+    "transportability_denominator_cascade": 3
+  },
+  "status": "PASS",
+  "transportability_candidates_subset_of_final_hybrid_QC_PASS_by_channel_and_total": true,
+  "transportability_denominator_cascade_integrity": "PASS",
+  "transportability_denominator_conservation_by_channel_and_total": true,
+  "wall_cap_seconds": 150.0,
+  "wall_seconds": 21.81906310003251
+}

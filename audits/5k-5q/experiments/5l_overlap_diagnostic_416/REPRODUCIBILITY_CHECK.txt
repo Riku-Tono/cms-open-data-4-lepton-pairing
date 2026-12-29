@@ -1,0 +1,17 @@
+416-electron overlap diagnostic: reproducibility check
+Date: 2026-08-05 (Asia/Tokyo)
+
+Scope
+- Existing original fixed101 electron CSV: 168 rows
+- Existing independent-file electron CSV: 248 rows
+- Total: 416 electrons (kind=1: 400; kind=2: 16)
+- No new cmsRun and no additional event processing
+- No electron-level hypothesis test
+
+Independent reproduction
+- The complete diagnostic script was rerun into a separate work directory.
+- Compared files: 12
+- SHA256 mismatches: 0
+- Compared: six analysis CSV files, three PNG figures, summary.json, REPORT.md, and artifact_sha256.txt
+
+Result: PASS

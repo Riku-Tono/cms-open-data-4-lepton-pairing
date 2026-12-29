@@ -1,0 +1,161 @@
+{
+  "status": "success",
+  "linear_distance_sigma": 1.6074064072629093,
+  "point_checks": [
+    {
+      "label": "origin",
+      "g_gev": 1.4069719838753372,
+      "active_pairs": [
+        0,
+        1
+      ],
+      "internal_gaps_gev": [
+        10.672195755351957,
+        33.34723439386177
+      ],
+      "max_component_abs_difference": 1.7408687824627123e-09,
+      "relative_l2_difference": 4.429306196348836e-11,
+      "pass": true
+    },
+    {
+      "label": "half_saved_ray",
+      "g_gev": 0.7021528554709633,
+      "active_pairs": [
+        0,
+        1
+      ],
+      "internal_gaps_gev": [
+        10.003823265143659,
+        33.77167505840874
+      ],
+      "max_component_abs_difference": 1.002060601162924e-09,
+      "relative_l2_difference": 3.18410978058495e-11,
+      "pass": true
+    },
+    {
+      "label": "saved_ray",
+      "g_gev": -9.521272659185342e-13,
+      "active_pairs": [
+        0,
+        1
+      ],
+      "internal_gaps_gev": [
+        9.338259197763996,
+        34.19571056740684
+      ],
+      "max_component_abs_difference": 1.7361364568202475e-09,
+      "relative_l2_difference": 4.6981998246377735e-11,
+      "pass": true
+    }
+  ],
+  "direction_checks": [
+    {
+      "direction": 0,
+      "step": 1e-05,
+      "analytic": 8.714580091094257,
+      "finite_difference": 8.714580090440904,
+      "absolute_difference": 6.533529273156091e-10,
+      "scaled_relative_difference": 7.497239345270088e-11,
+      "pass": true
+    },
+    {
+      "direction": 0,
+      "step": 5e-06,
+      "analytic": 8.714580091094257,
+      "finite_difference": 8.71458008688819,
+      "absolute_difference": 4.20606660611611e-09,
+      "scaled_relative_difference": 4.826470769881943e-10,
+      "pass": true
+    },
+    {
+      "direction": 1,
+      "step": 1e-05,
+      "analytic": 14.967327879081418,
+      "finite_difference": 14.967327879489288,
+      "absolute_difference": 4.078692938946915e-10,
+      "scaled_relative_difference": 2.7250642010296413e-11,
+      "pass": true
+    },
+    {
+      "direction": 1,
+      "step": 5e-06,
+      "analytic": 14.967327879081418,
+      "finite_difference": 14.967327879844559,
+      "absolute_difference": 7.631406617747416e-10,
+      "scaled_relative_difference": 5.098710123150366e-11,
+      "pass": true
+    },
+    {
+      "direction": 2,
+      "step": 1e-05,
+      "analytic": 14.967327879081411,
+      "finite_difference": 14.967327879489288,
+      "absolute_difference": 4.078763993220491e-10,
+      "scaled_relative_difference": 2.725111673948086e-11,
+      "pass": true
+    },
+    {
+      "direction": 2,
+      "step": 5e-06,
+      "analytic": 14.967327879081411,
+      "finite_difference": 14.96732787771293,
+      "absolute_difference": 1.3684804400782014e-09,
+      "scaled_relative_difference": 9.143117938345792e-11,
+      "pass": true
+    },
+    {
+      "direction": 3,
+      "step": 1e-05,
+      "analytic": -25.34173427273394,
+      "finite_difference": -25.34173427264363,
+      "absolute_difference": 9.030998171510873e-11,
+      "scaled_relative_difference": 3.563685923918721e-12,
+      "pass": true
+    },
+    {
+      "direction": 3,
+      "step": 5e-06,
+      "analytic": -25.34173427273394,
+      "finite_difference": -25.341734276906887,
+      "absolute_difference": 4.172946432845492e-09,
+      "scaled_relative_difference": 1.6466696348592704e-10,
+      "pass": true
+    },
+    {
+      "direction": 4,
+      "step": 1e-05,
+      "analytic": -0.5359575969186015,
+      "finite_difference": -0.5359575947494477,
+      "absolute_difference": 2.169153745512631e-09,
+      "scaled_relative_difference": 2.169153745512631e-09,
+      "pass": true
+    },
+    {
+      "direction": 4,
+      "step": 5e-06,
+      "analytic": -0.5359575969186015,
+      "finite_difference": -0.5359576014996037,
+      "absolute_difference": 4.581002244208321e-09,
+      "scaled_relative_difference": 4.581002244208321e-09,
+      "pass": true
+    },
+    {
+      "direction": 5,
+      "step": 1e-05,
+      "analytic": 44.632000929370314,
+      "finite_difference": 44.63200093383079,
+      "absolute_difference": 4.4604746562981745e-09,
+      "scaled_relative_difference": 9.993893535965496e-11,
+      "pass": true
+    },
+    {
+      "direction": 5,
+      "step": 5e-06,
+      "analytic": 44.632000929370314,
+      "finite_difference": 44.632000930278075,
+      "absolute_difference": 9.077609774976736e-10,
+      "scaled_relative_difference": 2.0338791866305374e-11,
+      "pass": true
+    }
+  ]
+}

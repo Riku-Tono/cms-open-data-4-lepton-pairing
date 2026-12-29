@@ -1,0 +1,35 @@
+{
+  "mode": "full",
+  "config": {
+    "base_seed": 20261001,
+    "events_per_class": 3000,
+    "outer_seeds": 10,
+    "boundary_seeds": 20,
+    "bootstrap_replicates": 2000,
+    "rf_trees": 80,
+    "rf_depth": 14,
+    "mass_sigma_fraction": 0.05,
+    "difference_temperature": 0.1
+  },
+  "models": [
+    "fixed_width_toy",
+    "phase_space_amplitude"
+  ],
+  "widths": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.6
+  ],
+  "condition_seed_runs": 280,
+  "event_files": 280,
+  "event_file_bytes": 252507560,
+  "distance_seed_rows": 7560,
+  "total_seconds": 805.8068625000305,
+  "all_criteria_regions": []
+}

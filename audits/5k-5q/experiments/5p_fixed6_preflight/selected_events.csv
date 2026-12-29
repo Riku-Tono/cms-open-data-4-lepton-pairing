@@ -1,0 +1,7 @@
+channel,selection_label,rank_ascending,channel_n,event_id,pt_projected_z,score_margin_gev,side_class,selection_rule
+4e,minimum,1,32,1:604:181002,0.7723563411333689,0.9149294419490844,both_below,ascending_pt_projected_z_then_event_id
+4e,lower_median,16,32,1:608:182255,17.335204296801123,42.34265997086335,straddle_91p2,ascending_pt_projected_z_then_event_id_lower_median_floor_n_plus_1_over_2
+4e,maximum,32,32,1:616:184538,74.51701087043024,50.258490428297065,both_below,ascending_pt_projected_z_then_event_id
+4mu,minimum,1,59,1:608:182137,1.607839727414928,1.4069719838753372,both_below,ascending_pt_projected_z_then_event_id
+4mu,median,30,59,1:604:181053,35.45523814641541,70.0737373177877,straddle_91p2,ascending_pt_projected_z_then_event_id
+4mu,maximum,59,59,1:611:183149,111.12294132932018,61.30389136864764,both_below,ascending_pt_projected_z_then_event_id

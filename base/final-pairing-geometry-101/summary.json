@@ -1,0 +1,57 @@
+{
+  "status": "success",
+  "fixed_events": 101,
+  "valid_pairings_per_event": 2,
+  "agreement_counts": {
+    "generator": {
+      "generator": 101,
+      "on_shell_z": 59,
+      "symmetric": 59,
+      "compact_delta_r": 43
+    },
+    "on_shell_z": {
+      "generator": 59,
+      "on_shell_z": 101,
+      "symmetric": 99,
+      "compact_delta_r": 23
+    },
+    "symmetric": {
+      "generator": 59,
+      "on_shell_z": 99,
+      "symmetric": 101,
+      "compact_delta_r": 23
+    },
+    "compact_delta_r": {
+      "generator": 43,
+      "on_shell_z": 23,
+      "symmetric": 23,
+      "compact_delta_r": 101
+    }
+  },
+  "vote_split_counts": {
+    "4-0": 12,
+    "3-1": 56,
+    "2-2": 33
+  },
+  "classification_counts": {
+    "stable": 65,
+    "rule_dependent": 34,
+    "near_tie": 2
+  },
+  "decision_coordinates": {
+    "x": "(d1_matching0^2 - d1_matching1^2) / 100 GeV^2",
+    "y": "(d2_matching0^2 - d2_matching1^2) / 100 GeV^2",
+    "boundary": "w*x + (1-w)*y = 0"
+  },
+  "analytic_crossing_max_abs_reproduction_error": 0.0,
+  "input_sha256": {
+    "rule_selections_101.csv": "44D691E884969E6AC0A456AFB7F2F15F77D0CA14B6ECA5938EDEB6108307AB91",
+    "pairing_rule_scores_202.csv": "4CB779E3177E2A901D7E03E8DFC37DF5BCA503B4F22155FA318F213FB5214E72",
+    "event_classification_101.csv": "5032164C27187A346E0E92C2A2564D874AF59445C8A93628FD7A99537A57360C"
+  },
+  "next_stage_perturbation_audit_executed": false,
+  "limitations": [
+    "Generator record is an internal reference, not unique physical truth.",
+    "No matrix elements, interference, detector systematics, or backgrounds were calculated."
+  ]
+}

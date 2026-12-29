@@ -1,0 +1,5 @@
+class,count,basis
+A,0,No physical rule error assigned after label audit
+B,0,Unique Z-copy-collapsed label changed from legacy pairing
+C,42,"Internally consistent generator bookkeeping, but no unique physical pairing for identical leptons"
+D,0,All-mother or Z-copy-collapsed label remained ambiguous

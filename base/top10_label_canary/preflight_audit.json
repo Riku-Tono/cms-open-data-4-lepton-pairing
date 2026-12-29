@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "checks": {
+    "fixed_events_exact": true,
+    "fixed_event_count": 10,
+    "fixed_file_exact": true,
+    "fixed_file_url_count": 1,
+    "max_events_10": true,
+    "events_to_process_enabled": true,
+    "no_skip_to_larger_run": true
+  },
+  "config_sha256": "12DC0C7F2D9EAA5CB005683E1D7543AF87CDD1B4C4621FB9BD2CFB3B1D20598D"
+}

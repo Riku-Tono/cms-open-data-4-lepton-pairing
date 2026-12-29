@@ -1,0 +1,36 @@
+{
+  "automatic_substitution_allowed": false,
+  "definition": "artifact-verified target-unseen; does not claim absence from human memory",
+  "events": [
+    "1:120:35923",
+    "1:120:35961"
+  ],
+  "exact_score_evaluations": 0,
+  "exact_target_exposure_rows": 0,
+  "fixed_scan_roots": [
+    "source_group_1",
+    "source_group_2",
+    "source_group_3",
+    "source_group_4",
+    "source_group_5",
+    "source_group_6",
+    "source_group_7",
+    "source_group_8"
+  ],
+  "inventory_sha256": "5CDC2606A82A72A63312AAA4DB16BBEE998CAFF534B0418A9B8E937358631129",
+  "plain_and_archive_candidate_hit_rows": 31,
+  "scan_error_rows": 0,
+  "scan_errors_sha256": "18EA4315E7DE3C316C4A05B4FF6BC9DABEDAC7E959B1B8CC485887C1E0F9E475",
+  "scan_roots_sha256": "DE6959BB8254E69017575AF9FE7A81314BC262268B90B78025893142F4F9469D",
+  "search_keys": [
+    "d_ray",
+    "exact_ray",
+    "ray_distance",
+    "ray_boundary",
+    "ray_scale",
+    "ray_endpoint",
+    "ray_bisection",
+    "delta_ray"
+  ],
+  "status": "PASS"
+}

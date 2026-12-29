@@ -1,0 +1,69 @@
+{
+  "status": "pass",
+  "scope": {
+    "raw_events_processed": 1000,
+    "eligible_same_flavour_events": 121,
+    "channels": {
+      "4e": 62,
+      "4mu": 59
+    },
+    "selected_electrons": 248,
+    "selected_event_id_overlap_with_original": 0,
+    "same_dataset_different_file": true,
+    "different_process_or_real_data": false
+  },
+  "original": {
+    "electron_rate": 0.05952380952380952,
+    "electron_wilson_95": [
+      0.03265010509174169,
+      0.10609091226409445
+    ],
+    "affected_4e_event_rate": 0.23809523809523808,
+    "affected_4e_event_wilson_95": [
+      0.13480964224647127,
+      0.38527543868318304
+    ]
+  },
+  "independent": {
+    "kind2_error0_electrons": 6,
+    "selected_electrons": 248,
+    "electron_rate": 0.024193548387096774,
+    "electron_wilson_95": [
+      0.011134220358494405,
+      0.05176828542778647
+    ],
+    "affected_4e_events": 6,
+    "four_e_events": 62,
+    "affected_4e_event_rate": 0.0967741935483871,
+    "affected_4e_event_wilson_95": [
+      0.045111872023193916,
+      0.19548818612307423
+    ],
+    "kind2_nonzero_electrons": 0,
+    "kind2_with_ecal_driven_seed_true": 0
+  },
+  "comparison": {
+    "electron_rate_difference_independent_minus_original": -0.03533026113671275,
+    "electron_fisher_exact_odds_ratio": 2.5527426160337554,
+    "electron_fisher_exact_two_sided_p": 0.07396497478421821,
+    "event_rate_difference_independent_minus_original": -0.141321044546851,
+    "event_fisher_exact_odds_ratio": 2.9166666666666665,
+    "event_fisher_exact_two_sided_p": 0.05826088422376302,
+    "interpretation_rule": "Failure to reject is not evidence of equal rates; report intervals and scope."
+  },
+  "runtime": {
+    "elapsed_wall_clock": "2:20.74",
+    "maximum_resident_set_kbytes": 407356
+  },
+  "input_sha256": {
+    "root": "E5E3D96236430BBA01C38A81A8B43943BBBBA9174C2290182D0B99386C468312",
+    "truth_events": "193C0A5F35987692F4144B4CA4C382A8C1FED61FB6EE5E2103DDB2A403B54881",
+    "truth_leptons": "4FFE838CCE2C4A1190C6F8DE26BBE005796712B24F2F2EA075653AEAEE6A3ECF",
+    "original_events": "C2779142E8A70251CE222750DC3B80C2676509997957645883580F74148E2982"
+  },
+  "limitations": [
+    "The replication uses a different file from the same H-to-ZZ signal MC dataset and the same reconstruction/selection.",
+    "It does not establish generality across other physics processes, detector conditions, datasets, or real collision data.",
+    "Electron rows are clustered within 4e events; the event-level rate is therefore reported alongside the electron-level rate."
+  ]
+}

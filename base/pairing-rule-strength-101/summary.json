@@ -1,0 +1,37 @@
+{
+  "status": "success",
+  "fixed_events": 101,
+  "pairing_rows": 202,
+  "scan_weights": 501,
+  "scan_rows": 50601,
+  "weight_min": 0.5,
+  "weight_max": 1.0,
+  "weight_step": 0.001,
+  "near_tie_threshold_gev": 1.0,
+  "classification_counts": {
+    "stable": 65,
+    "rule_dependent": 34,
+    "near_tie": 2
+  },
+  "events_with_flip_in_scan": 35,
+  "flip_weight_min": 0.5046800194129067,
+  "flip_weight_median": 0.6595156375160285,
+  "flip_weight_max": 0.9802852576343494,
+  "representatives": {
+    "stable": "1:611:183014",
+    "rule_dependent": "1:604:181083",
+    "near_tie": "1:604:181079"
+  },
+  "generator_record_agreement_at_w0p50": 54,
+  "generator_record_agreement_at_w1p00": 59,
+  "posthoc_max_generator_record_agreement": 60,
+  "input_sha256": {
+    "truth_matchings.csv": "098EE259C5C25ABFBE31E77B92B3F0C7F85F7DE3E5AD6D764598C633EEFEE7BA",
+    "truth_events.csv": "431CD1DABBE8485F6A53EA37E8FE64C122AEABF6498CC497125B3894F3C30D1D"
+  },
+  "limitations": [
+    "Sensitivity scan, not an official CMS pairing rule.",
+    "Generator record is not assumed to be the unique observable physical truth.",
+    "No matrix elements or interference were calculated."
+  ]
+}

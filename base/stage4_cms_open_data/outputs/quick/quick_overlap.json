@@ -1,0 +1,21 @@
+{
+  "definition": {
+    "input": "raw sampled (run, luminosityBlock, event)",
+    "selected": "event with any channel passing object, leading-pT, DeltaR and OSSF stages",
+    "candidate": "event with any channel passing Z windows",
+    "candidate_channel": "candidate event plus reconstructed channel"
+  },
+  "doublemu_doubleelectron": {
+    "input_event_overlap": 0,
+    "selected_event_overlap": 0,
+    "candidate_event_overlap": 0,
+    "candidate_channel_overlap": 0
+  },
+  "within_sample_input_duplicates": {
+    "SMHiggsToZZTo4L": 0,
+    "ZZTo2e2mu": 0,
+    "Run2012B_DoubleMuParked": 0,
+    "Run2012B_DoubleElectron": 0
+  },
+  "data_mc_raw_id_collisions": 0
+}

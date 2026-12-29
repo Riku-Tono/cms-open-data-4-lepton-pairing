@@ -1,0 +1,63 @@
+{
+  "candidate_count": 1,
+  "candidate_count_review_trigger": false,
+  "candidate_event_ids": [
+    "1:119:35599"
+  ],
+  "candidate_rule": "both passes QC PASS AND event repeat match AND finite hybrid d_lin <= 3",
+  "channel_summary": [
+    {
+      "candidates": 0,
+      "channel": "4e",
+      "covariance_failures": 0,
+      "direction_failures": 19,
+      "events": 56,
+      "fail": 19,
+      "hybrid_d_lin_max": 70.01216656658016,
+      "hybrid_d_lin_median": 22.990876062960265,
+      "hybrid_d_lin_min": 4.4556550982574485,
+      "jacobian_failures": 0,
+      "jacobian_max_component_abs_difference_max": 3.719334529250773e-08,
+      "na": 0,
+      "pass": 37,
+      "stencil_switch_events": 0
+    },
+    {
+      "candidates": 1,
+      "channel": "4mu",
+      "covariance_failures": 0,
+      "direction_failures": 0,
+      "events": 59,
+      "fail": 0,
+      "hybrid_d_lin_max": 96.58282951922419,
+      "hybrid_d_lin_median": 35.25178137600357,
+      "hybrid_d_lin_min": 1.8409089177984967,
+      "jacobian_failures": 0,
+      "jacobian_max_component_abs_difference_max": 3.008187121622541e-08,
+      "na": 0,
+      "pass": 59,
+      "stencil_switch_events": 0
+    }
+  ],
+  "cmsrun_execution_performed": false,
+  "deterministic_rerun_match": true,
+  "event_status_counts": {
+    "FAIL": 19,
+    "NA": 0,
+    "PASS": 96
+  },
+  "exact_score_evaluations": 5750,
+  "job_integrity_status": "PASS",
+  "nonlinear_execution_performed": false,
+  "pt_only_ranking_required": false,
+  "runtime": {
+    "numpy": "2.5.0",
+    "pandas": "3.0.3",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+    "scipy": "1.18.0",
+    "uproot": "5.7.5"
+  },
+  "sha_audit_pass": true,
+  "wall_seconds": 21.81906310003251
+}

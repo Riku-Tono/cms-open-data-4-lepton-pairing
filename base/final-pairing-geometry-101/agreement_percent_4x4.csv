@@ -1,0 +1,9 @@
+rule,"Generator
+record*",On-shell Z,"Symmetric
+propagator",Compact ΔR
+"Generator
+record*",100.000,58.416,58.416,42.574
+On-shell Z,58.416,100.000,98.020,22.772
+"Symmetric
+propagator",58.416,98.020,100.000,22.772
+Compact ΔR,42.574,22.772,22.772,100.000

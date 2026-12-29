@@ -1,0 +1,19 @@
+{
+  "events_per_class": 5000,
+  "rf_trees": 100,
+  "base_dataset_seconds": 2.221997500018915,
+  "base_fit_seconds": 0.45003730000462383,
+  "hard_target_dataset_seconds": 2.8833832999807782,
+  "conditional_fit_seconds": 0.9136595000163652,
+  "benchmark_conditional_auc": 0.508383,
+  "benchmark_domain_auc": 0.5211122600000001,
+  "rare_A_10000_seconds": 3.1405643000034615,
+  "rare_B_5000_seconds": 1.3448633000080008,
+  "estimated_full_scan_seconds": 810.7391619995178,
+  "estimated_full_rare_seconds": 237.6315540006908,
+  "estimated_total_seconds": 1048.3707160002086,
+  "estimated_total_minutes": 17.472845266670145,
+  "full_condition_seed_pairs": 210,
+  "full_conditional_models": 210,
+  "full_base_and_rare_models": 10
+}

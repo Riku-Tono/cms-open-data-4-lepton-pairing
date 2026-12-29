@@ -1,0 +1,66 @@
+{
+  "status": "partial",
+  "scope": {
+    "fixed_events": [
+      "1:608:182137",
+      "1:604:180905",
+      "1:608:182396",
+      "1:604:181079",
+      "1:604:181002"
+    ],
+    "processed_events": [
+      "1:604:180905",
+      "1:604:181002",
+      "1:604:181079",
+      "1:608:182137",
+      "1:608:182396"
+    ],
+    "selected_leptons": 20,
+    "metric": "pT-projected only; eta and phi fixed",
+    "cross_lepton_covariance": "assumed zero"
+  },
+  "audits": {
+    "max_candidate_pt_abs_diff_from_saved": 7.105427357601002e-15,
+    "max_candidate_eta_abs_diff_from_saved": 2.220446049250313e-16,
+    "max_candidate_phi_abs_diff_from_saved": 5.551115123125783e-17,
+    "track_available_count": 20,
+    "finite_covariance_count": 20,
+    "usable_projection_count": 19,
+    "electron_candidate_p4_kinds": [
+      1,
+      2
+    ],
+    "max_pt_error_transform_relative_difference": 2.1225265592592856e-16,
+    "unusable_projection_rows": [
+      {
+        "event_id": "1:604:181079",
+        "lepton_slot": 3,
+        "reco_type": 11,
+        "reco_index": 3,
+        "candidate_p4_kind": 2,
+        "candidate_p4_error": 0.0,
+        "corrected_ecal_energy_error": 0.5673566460609436,
+        "track_momentum_error": 999.0,
+        "reason": "stored candidate p4 error is not positive"
+      }
+    ]
+  },
+  "runtime": {
+    "elapsed_wall_clock": "1:29.34",
+    "maximum_resident_set_kbytes": 390864
+  },
+  "input_sha256": {
+    "root": "78831A7ACFEC3411C6ED32361F3A94A242F56F04F894132A0CFA7689A5563809",
+    "truth_leptons": "22E43C7E1B4C4CB697665804F1275EAA9D3DB9A02C5D21E0C3954DA1BCD18E6E",
+    "gradients": "50583235EE24ADFD90E2545F667A21246CF396C5B99ECA4F0EBE69073FA5C319",
+    "preflight": "54A91FB97443FC6C789B9DC43971A923E7C9C21B0A158E0F9ACF96913A4E9078"
+  },
+  "source_sha256": {
+    "work\\detector-aware-canary-5\\configs\\detector_canary_5_cfg.py": "2618B3EB0EAA1C3F3C91254656A7062EE46C96C519BA42C02AB90D094A35AE83",
+    "work\\detector-aware-canary-5\\cmssw\\Stage4\\DetectorAwareCanary5\\plugins\\BuildFile.xml": "E498DB20095C6753A85F52A6F0822F24177155FED13FF2420012DBE047654BE5",
+    "work\\detector-aware-canary-5\\cmssw\\Stage4\\DetectorAwareCanary5\\plugins\\DetectorAwareCanary5Analyzer.cc": "A0B72B059D104EAF91F214660F8FCB7440F3C6B62739427CCC270075FEF4A31B",
+    "work\\detector-aware-canary-5\\run_detector_canary_5.sh": "BA2A08063A79CCE53DD48E85FD039F10A9A109509FBF1C3B73D26057F8319798",
+    "work\\detector-aware-canary-5\\preflight_canary.py": "CE92BA7D720335D306D8C16B26947A07085FAABF14A7A87E7D5558B2C3A57C6B",
+    "work\\detector-aware-canary-5\\postprocess_canary.py": "34144C4271298C330C30573FD3BD005AB58A3E824041EC7950DC7170B1082CD3"
+  }
+}

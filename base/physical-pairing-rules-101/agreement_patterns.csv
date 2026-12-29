@@ -1,0 +1,5 @@
+agreement_pattern,events
+on_shell_z=symmetric_propagator,77
+all_three,22
+on_shell_z=compact_delta_r,1
+symmetric_propagator=compact_delta_r,1

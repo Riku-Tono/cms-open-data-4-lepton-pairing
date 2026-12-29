@@ -1,0 +1,132 @@
+{
+  "stage": "D_higgs_mc_4x1000_transfer_benchmark",
+  "status": "success",
+  "python": "3.14.4",
+  "uproot": "5.7.5",
+  "awkward": "2.12.0",
+  "file_name": "SMHiggsToZZTo4L.root",
+  "url": "root://eospublic.cern.ch//eos/opendata/cms/derived-data/AOD2NanoAODOutreachTool/ForHiggsTo4Leptons/SMHiggsToZZTo4L.root",
+  "fixed_scope_file_count": 1,
+  "expected_num_entries": 299973,
+  "branches": [
+    "Electron_charge",
+    "Electron_dxy",
+    "Electron_dxyErr",
+    "Electron_dz",
+    "Electron_dzErr",
+    "Electron_eta",
+    "Electron_mass",
+    "Electron_pfRelIso03_all",
+    "Electron_phi",
+    "Electron_pt",
+    "event",
+    "luminosityBlock",
+    "MET_phi",
+    "MET_pt",
+    "Muon_charge",
+    "Muon_dxy",
+    "Muon_dxyErr",
+    "Muon_dz",
+    "Muon_dzErr",
+    "Muon_eta",
+    "Muon_mass",
+    "Muon_pfRelIso03_all",
+    "Muon_pfRelIso04_all",
+    "Muon_phi",
+    "Muon_pt",
+    "nElectron",
+    "nMuon",
+    "PV_npvs",
+    "PV_x",
+    "PV_y",
+    "PV_z",
+    "run"
+  ],
+  "branch_count": 32,
+  "intervals": [
+    [
+      0,
+      1000
+    ],
+    [
+      74993,
+      75993
+    ],
+    [
+      149986,
+      150986
+    ],
+    [
+      224979,
+      225979
+    ]
+  ],
+  "total_events": 4000,
+  "time_limit_seconds": 180,
+  "application_payload_limit_bytes": 67108864,
+  "payload_limit_note": "Checked after every completed interval before the next interval; it cannot interrupt a read within an interval, and protocol overhead is not measured",
+  "selection_executed": false,
+  "candidates_built": false,
+  "histograms_created": false,
+  "event_arrays_saved": false,
+  "other_files_opened": false,
+  "completed_intervals": [
+    {
+      "entry_start": 0,
+      "entry_stop": 1000,
+      "events": 1000,
+      "requested_payload_bytes": 6970492,
+      "cumulative_event_requested_payload_bytes": 6970492,
+      "elapsed_seconds": 4.459074,
+      "events_per_second": 224.261786,
+      "diagnostic_total_muons": 1593,
+      "diagnostic_total_electrons": 1369
+    },
+    {
+      "entry_start": 74993,
+      "entry_stop": 75993,
+      "events": 1000,
+      "requested_payload_bytes": 6933763,
+      "cumulative_event_requested_payload_bytes": 13904255,
+      "elapsed_seconds": 3.71589,
+      "events_per_second": 269.114501,
+      "diagnostic_total_muons": 1451,
+      "diagnostic_total_electrons": 1425
+    },
+    {
+      "entry_start": 149986,
+      "entry_stop": 150986,
+      "events": 1000,
+      "requested_payload_bytes": 6941224,
+      "cumulative_event_requested_payload_bytes": 20845479,
+      "elapsed_seconds": 3.221042,
+      "events_per_second": 310.458538,
+      "diagnostic_total_muons": 1489,
+      "diagnostic_total_electrons": 1432
+    },
+    {
+      "entry_start": 224979,
+      "entry_stop": 225979,
+      "events": 1000,
+      "requested_payload_bytes": 6918232,
+      "cumulative_event_requested_payload_bytes": 27763711,
+      "elapsed_seconds": 3.93419,
+      "events_per_second": 254.181898,
+      "diagnostic_total_muons": 1491,
+      "diagnostic_total_electrons": 1349
+    }
+  ],
+  "metadata_application_io": {
+    "num_requested_bytes": 5491,
+    "num_requests": 3,
+    "num_requested_chunks": 3
+  },
+  "final_application_io": {
+    "num_requested_bytes": 27769202,
+    "num_requests": 7,
+    "num_requested_chunks": 131
+  },
+  "event_array_requested_payload_bytes": 27763711,
+  "elapsed_seconds": 21.440037,
+  "events_per_second": 186.566843
+}

@@ -1,0 +1,12 @@
+{
+  "authorization": "approved",
+  "job_name": "prospective-two-event-quadratic-ray-audit-stage-t-v1",
+  "contract_sha256": "1FFEECD40C131709DC1290B90449E0587E704D86BFAACF64C3C5712262A619D4",
+  "input_manifest_sha256": "4596CE54772ED8B215BA77EE998A560CBCB184696A1C7591CE701954038EF7C9",
+  "event_score_hard_cap": 204,
+  "pairing_score_call_hard_cap": 408,
+  "wall_clock_hard_cap_seconds": 30.0,
+  "authorized_stage": "T_exact_target_generation_precomparison",
+  "authorized_by_user_request": true,
+  "authorization_date": "2026-08-09"
+}

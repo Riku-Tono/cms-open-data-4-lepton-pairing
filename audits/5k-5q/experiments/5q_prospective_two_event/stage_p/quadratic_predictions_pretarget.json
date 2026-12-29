@@ -1,0 +1,100 @@
+{
+  "artifact_verified_target_unseen": true,
+  "delta_b_definition": "b_{h/2}-b_h",
+  "deterministic_repeat_match": true,
+  "directional_second_derivative": "b_R=(4*b_{h/2}-b_h)/3",
+  "event_score_evaluations": 20,
+  "fixed_events": [
+    "1:120:35923",
+    "1:120:35961"
+  ],
+  "fixed_steps_sigma": [
+    0.25,
+    0.125
+  ],
+  "pairing_score_calls": 40,
+  "predictions": [
+    {
+      "b_h_gev_per_sigma2": 0.061068899832889656,
+      "b_h_over_2_gev_per_sigma2": 0.06106867971266183,
+      "b_richardson_gev_per_sigma2": 0.06106860633925256,
+      "channel": "4e",
+      "curvature_stability": 3.6044570710338582e-06,
+      "d_lin_sigma": 4.4556550982574485,
+      "d_ray_quadratic_sigma": 4.779493300247918,
+      "delta_b_gev_per_sigma2": -2.2012022782291751e-07,
+      "delta_lin": [
+        -0.012513611494477477,
+        3.661101449798203e-06,
+        8.861399156341989e-06,
+        0.03261200297579804,
+        -2.239869159343612e-06,
+        -1.4931842258385306e-05,
+        -0.2575331843075555,
+        -6.944082759598768e-06,
+        -3.7883062393802354e-05,
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "event_id": "1:120:35923",
+      "g0_gev": 9.59699379137485,
+      "origin_active_pairs": [
+        0,
+        0
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 4.639244869907581,
+      "reason": null,
+      "status": "PREDICTED"
+    },
+    {
+      "b_h_gev_per_sigma2": -0.0014061603574191395,
+      "b_h_over_2_gev_per_sigma2": -0.001406160128681222,
+      "b_richardson_gev_per_sigma2": -0.0014061600524352496,
+      "channel": "4mu",
+      "curvature_stability": 1.6266844409958763e-07,
+      "d_lin_sigma": 4.509850534297044,
+      "d_ray_quadratic_sigma": 4.48742466380629,
+      "delta_b_gev_per_sigma2": 2.2873791749589145e-10,
+      "delta_lin": [
+        0.050313370350035816,
+        -6.0329676536293646e-05,
+        -0.00048103392054186595,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.028351266542470645,
+        -2.235841046602365e-05,
+        0.0002181188266452917,
+        -0.0006593000342320528,
+        -3.5114991163492397e-06,
+        -3.4183578392226615e-06
+      ],
+      "event_id": "1:120:35961",
+      "g0_gev": 2.847160437618882,
+      "origin_active_pairs": [
+        1,
+        0
+      ],
+      "origin_selected_mass_minus_mz_signs": [
+        -1,
+        -1
+      ],
+      "pass": "fixed_run_1",
+      "projected_variance_gev2": 0.3985653898840652,
+      "reason": null,
+      "status": "PREDICTED"
+    }
+  ],
+  "stage": "P_prediction_before_target",
+  "status": "PASS",
+  "target_semantic_parse_counts": {
+    "prediction": 0
+  },
+  "target_values_semantically_parsed": false
+}

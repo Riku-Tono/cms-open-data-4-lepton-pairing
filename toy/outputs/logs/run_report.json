@@ -1,0 +1,185 @@
+{
+  "mode": "full",
+  "seed": 20260802,
+  "events_per_hypothesis": 50000,
+  "n_features": 66,
+  "generation_and_features_seconds": 28.80835350000416,
+  "total_seconds": 340.4805941999948,
+  "generator_diagnostics": {
+    "direct": {
+      "max_conservation_abs_gev": 2.7569058147491887e-12,
+      "max_mass_shell_abs_gev2": 9.604264050722122e-10,
+      "parent_mass_max_abs_gev": 2.2737367544323206e-13
+    },
+    "sequential": {
+      "max_conservation_abs_gev": 3.410605131648481e-13,
+      "max_mass_shell_abs_gev2": 3.637978807091713e-11,
+      "parent_mass_max_abs_gev": 3.410605131648481e-13
+    }
+  },
+  "reconstructed_mass_sanity": {
+    "sequential_truth_pair_mean_gev": 149.999365762266,
+    "sequential_truth_pair_std_gev": 1.5552599366859694,
+    "sequential_truth_fraction_within_5pct_mY": 1.0,
+    "direct_max_fraction_in_any_2gev_bin": 0.008300370875837555,
+    "direct_fully_observed_pairs": 259386
+  },
+  "model_selection": {
+    "rf_validation_auc": 0.9993285299999999,
+    "rf_max_depth": 14
+  },
+  "metrics": [
+    {
+      "model": "physical_cut",
+      "test_auc": 0.8874358000000001,
+      "accuracy": 0.93305,
+      "precision": 0.9944057540815161,
+      "recall": 0.871,
+      "threshold": -46.71587940379455,
+      "tn": 9951,
+      "fp": 49,
+      "fn": 1290,
+      "tp": 8710
+    },
+    {
+      "model": "logistic_regression",
+      "test_auc": 0.9792356900000001,
+      "accuracy": 0.94085,
+      "precision": 0.9099023709902371,
+      "recall": 0.9786,
+      "threshold": 0.4664740871619704,
+      "tn": 9031,
+      "fp": 969,
+      "fn": 214,
+      "tp": 9786
+    },
+    {
+      "model": "random_forest",
+      "test_auc": 0.9992489200000001,
+      "accuracy": 0.9918,
+      "precision": 0.9927855711422846,
+      "recall": 0.9908,
+      "threshold": 0.6944764670566984,
+      "tn": 9928,
+      "fp": 72,
+      "fn": 92,
+      "tp": 9908
+    },
+    {
+      "model": "histogram_likelihood",
+      "test_auc": 0.98549544,
+      "accuracy": 0.92725,
+      "precision": 0.9403277336906112,
+      "recall": 0.9124,
+      "threshold": 0.382214324400447,
+      "tn": 9421,
+      "fp": 579,
+      "fn": 876,
+      "tp": 9124
+    }
+  ],
+  "pairing": {
+    "fully_observed_events": 43655,
+    "truth_pairing_defined": 43655,
+    "min_mass_difference_accuracy": 0.9876302829000114,
+    "min_assumed_mY_accuracy": 0.999816744931852
+  },
+  "ablation": [
+    {
+      "feature_group": "pair_masses_only",
+      "n_features": 27,
+      "test_auc": 0.99857028
+    },
+    {
+      "feature_group": "angles_only",
+      "n_features": 18,
+      "test_auc": 0.94476284
+    },
+    {
+      "feature_group": "event_shapes_only",
+      "n_features": 3,
+      "test_auc": 0.922621335
+    },
+    {
+      "feature_group": "momentum_only",
+      "n_features": 14,
+      "test_auc": 0.90267425
+    },
+    {
+      "feature_group": "all_features",
+      "n_features": 66,
+      "test_auc": 0.9993214800000002
+    },
+    {
+      "feature_group": "without_assumed_mY",
+      "n_features": 65,
+      "test_auc": 0.9992904300000002
+    }
+  ],
+  "sanity_checks": {
+    "label_shuffle_auc_repeats": [
+      0.5010444000760458,
+      0.4931500136940926,
+      0.501688880607997,
+      0.4982041329199355,
+      0.5001172223238193
+    ],
+    "label_shuffle_auc_mean": 0.498840929924378,
+    "label_shuffle_auc_std": 0.003078540695182731,
+    "identical_generator_auc_repeats": [
+      0.487823,
+      0.502921,
+      0.496658,
+      0.491748,
+      0.500405
+    ],
+    "identical_generator_auc_mean": 0.495911,
+    "identical_generator_auc_std": 0.0055252232172103045,
+    "particle_reordering_auc": 0.99926325,
+    "particle_reordering_auc_abs_change": 1.4329999999951326e-05,
+    "train_test_overlap": 0,
+    "forbidden_feature_names": []
+  },
+  "heatmap_auc": [
+    [
+      1.0,
+      0.9999916666666666,
+      0.9999777777777777,
+      0.9993805555555555,
+      0.9988250000000001,
+      0.9998888888888888
+    ],
+    [
+      0.9999722222222222,
+      0.9999555555555556,
+      0.9988027777777778,
+      0.9994277777777778,
+      0.9983361111111111,
+      0.999825
+    ],
+    [
+      1.0,
+      0.9999694444444444,
+      0.9976916666666666,
+      0.9961541666666667,
+      0.9972430555555556,
+      0.9987291666666667
+    ],
+    [
+      0.9999972222222222,
+      0.9999638888888889,
+      0.9979652777777777,
+      0.9979222222222222,
+      0.9916097222222223,
+      0.9961416666666667
+    ],
+    [
+      1.0,
+      0.9988708333333334,
+      0.9993194444444445,
+      0.9972055555555557,
+      0.9951694444444444,
+      0.9951805555555555
+    ]
+  ]
+}

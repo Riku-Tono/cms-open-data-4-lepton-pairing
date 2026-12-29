@@ -1,0 +1,20 @@
+{
+  "deterministic_repeat_match": true,
+  "evaluation_21_started": false,
+  "event_score_evaluations": 20,
+  "event_score_evaluations_expected": 20,
+  "failure_reason": null,
+  "first_forbidden_event_score_evaluation": 21,
+  "input_manifest_sha256": "A2B723D64A7086857A56224233172607EAC35D4A9A9D898D5867B1F21EFEDD5A",
+  "pairing_score_calls": 40,
+  "pairing_score_calls_expected": 40,
+  "prediction_artifact_sealed": true,
+  "prediction_stage_target_semantic_parse_performed": false,
+  "stage": "P_prediction_before_target",
+  "status": "PASS",
+  "target_semantic_parse_counts": {
+    "prediction": 0
+  },
+  "wall_clock_hard_cap_seconds": 15.0,
+  "wall_clock_seconds": 0.24577870000211988
+}

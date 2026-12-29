@@ -1,0 +1,105 @@
+{
+  "status": "pass",
+  "input_sha256": {
+    "original_168_csv": "46923962E4B310ADB0DF533DBA185A766670F6D44C336C6B3BB5ED9E89F4CEA5",
+    "independent_248_csv": "ED45FF9527BCE9CF415771A0F2B8668EDC5F7FDC448D41FEB6453EDC3628B430"
+  },
+  "counts": {
+    "electrons": 416,
+    "kind1": 400,
+    "kind2": 16,
+    "kind1_ecal1_tracker1": 370,
+    "affected_events": 16,
+    "max_kind2_electrons_per_affected_event": 1
+  },
+  "categorical_support": {
+    "seed_counts": [
+      {
+        "kind": 1,
+        "electron_ecal_driven_seed": 1,
+        "electron_tracker_driven_seed": 0,
+        "count": 30
+      },
+      {
+        "kind": 1,
+        "electron_ecal_driven_seed": 1,
+        "electron_tracker_driven_seed": 1,
+        "count": 370
+      },
+      {
+        "kind": 2,
+        "electron_ecal_driven_seed": 0,
+        "electron_tracker_driven_seed": 1,
+        "count": 16
+      }
+    ],
+    "exact_seed_support_overlap_between_kind1_and_kind2": false,
+    "interpretation": "Complete separation by ecalDrivenSeed; continuous overlap cannot remove this structural support violation."
+  },
+  "continuous_overlap_against_closest_kind1_subgroup_central95": {
+    "candidate_pt": [
+      14,
+      16
+    ],
+    "abs_eta": [
+      16,
+      16
+    ],
+    "electron_corrected_ecal_energy": [
+      16,
+      16
+    ],
+    "electron_corrected_ecal_energy_error": [
+      13,
+      16
+    ],
+    "relative_ecal_error": [
+      16,
+      16
+    ],
+    "track_pt": [
+      14,
+      16
+    ],
+    "track_pt_error": [
+      12,
+      16
+    ],
+    "relative_track_pt_error": [
+      14,
+      16
+    ],
+    "candidate_track_pt_ratio": [
+      10,
+      16
+    ],
+    "event_pt_rank": [
+      16,
+      16
+    ]
+  },
+  "kind2_pt_rank_counts": {
+    "1": 3,
+    "2": 5,
+    "3": 3,
+    "4": 5
+  },
+  "nearest_neighbor_distance_rms_iqr_units": {
+    "all_kind1": {
+      "min": 0.15244851515373245,
+      "median": 0.4343596272281559,
+      "max": 3.3499757694411234
+    },
+    "kind1_ecal1_tracker1": {
+      "min": 0.16257384522904886,
+      "median": 0.46323359277883047,
+      "max": 4.425046485811722
+    }
+  },
+  "interpretation_limits": [
+    "The analysis diagnoses observed covariate overlap, not equality of reconstruction-error mechanisms.",
+    "All kind=2 electrons are outside kind=1 support on ecalDrivenSeed, so kind=1 calibration remains category-level extrapolation.",
+    "The 16 kind=2 electrons are clustered one per affected 4e event; electron-level hypothesis tests are not used.",
+    "Original and independent samples are reported separately as well as pooled."
+  ]
+}

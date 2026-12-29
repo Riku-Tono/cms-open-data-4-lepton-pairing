@@ -1,0 +1,7 @@
+feature_group,n_features,test_auc
+pair_masses_only,27,0.99857028
+angles_only,18,0.94476284
+event_shapes_only,3,0.922621335
+momentum_only,14,0.90267425
+all_features,66,0.9993214800000002
+without_assumed_mY,65,0.9992904300000002
