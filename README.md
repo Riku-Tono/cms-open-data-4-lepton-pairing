@@ -1,5 +1,7 @@
 # Four-lepton pairing in CMS Open Data
 
+**Version 3.1.0** · [Zenodo record](https://zenodo.org/records/25770791) · DOI [10.5281/zenodo.25770791](https://doi.org/10.5281/zenodo.25770791)
+
 When four electrons or four muons appear in an event, two opposite-sign pairings are
 possible. How often does choosing the pair closest to the Z mass recover the pairing
 recorded by the event generator? How sensitive is that choice to small changes in
@@ -66,7 +68,8 @@ the compact results. The full ZIP also contains all 280 simulated Stage 3 event 
 ## Citation and data credit
 
 Cite Riku Tono, *Four-lepton pairing in CMS Open Data: from toy decay models to a
-generator-ancestry audit*, version 3.1.0. See [CITATION.cff](CITATION.cff) for the
+generator-ancestry audit*, version 3.1.0, DOI [10.5281/zenodo.25770791](https://doi.org/10.5281/zenodo.25770791).
+See [CITATION.cff](CITATION.cff) for the
 software citation. Please also cite the [CERN Open Data records](RELEASES.md#cern-open-data)
 used in your analysis. This independent work has no endorsement from CMS or CERN.
 The [MIT license](LICENSE) covers this project's software. Upstream data and

@@ -3,6 +3,7 @@ message: "Please cite this release and the CERN Open Data records used in your a
 type: software
 title: "Four-lepton pairing in CMS Open Data: from toy decay models to a generator-ancestry audit"
 version: "3.1.0"
+doi: "10.5281/zenodo.25770791"
 date-released: "2026-12-29"
 authors:
   - family-names: Tono
